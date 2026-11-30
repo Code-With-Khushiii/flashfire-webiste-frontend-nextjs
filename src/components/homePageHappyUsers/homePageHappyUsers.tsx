@@ -388,6 +388,7 @@ export default function HomePageHappyUsers({
                         onClick={() => setPlayingIndex(itemIndex)}
                         fit="cover"
                         quality={85}
+                        unoptimized
                         priority
                         sizes="800px"
                       />
@@ -674,6 +675,7 @@ export default function HomePageHappyUsers({
                         onClick={() => handlePlay(index)}
                         fit="cover"
                         quality={85}
+                        unoptimized
                         priority
                         sizes="800px"
                       />
