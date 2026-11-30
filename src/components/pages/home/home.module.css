@@ -154,3 +154,15 @@
     right: 1rem;
   }
 }
+
+@media (max-width: 768px) {
+  .homeSections h2:not(article h2) {
+    font-size: clamp(1.65rem, 6vw, 2.4rem) !important;
+    line-height: 1.1;
+  }
+
+  .homeSections h2:not(article h2) + p {
+    font-size: clamp(0.94rem, 3.8vw, 1.125rem) !important;
+    line-height: 1.45;
+  }
+}

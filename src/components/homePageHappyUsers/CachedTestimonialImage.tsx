@@ -11,6 +11,7 @@ interface CachedTestimonialImageProps {
   className?: string;
   priority?: boolean;
   sizes?: string;
+  quality?: number;
   onClick?: () => void;
   fit?: "contain" | "cover";
 }
@@ -23,6 +24,7 @@ export default function CachedTestimonialImage({
   className,
   priority = false,
   sizes,
+  quality = 75,
   onClick,
   fit = "contain",
 }: CachedTestimonialImageProps) {
@@ -55,7 +57,7 @@ export default function CachedTestimonialImage({
         className={className}
         priority={priority}
         loading={priority ? "eager" : "lazy"}
-        quality={75}
+        quality={quality}
         sizes={sizes}
         onClick={onClick}
         style={{

@@ -75,9 +75,10 @@
 }
 
 .pricingVideoCard {
+  aspect-ratio: 3 / 5;
   background: #fffaf8;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-  height: 430px;
+  height: auto;
   left: 50%;
   overflow: hidden;
   padding: 8px;
@@ -153,7 +154,7 @@
   }
 
   .pricingVideoCard {
-    height: 420px;
+    height: auto;
     width: 272px;
   }
 }
@@ -164,7 +165,7 @@
   }
 
   .pricingVideoCard {
-    height: min(480px, calc(100vh - 8rem));
+    height: auto;
     max-width: 30rem;
     width: min(76vw, 22rem);
   }

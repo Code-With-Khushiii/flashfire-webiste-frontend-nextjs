@@ -268,7 +268,7 @@
   margin-top: 0.65rem;
   overflow: hidden;
   border-radius: 12px;
-  background: #f2510e;
+  background: #d8d8d8;
 }
 
 .videoFrame iframe {
@@ -287,7 +287,7 @@
   height: 100%;
   overflow: hidden;
   border: 0;
-  background: #f2510e;
+  background: #d8d8d8;
   color: #fff;
   cursor: pointer;
 }
@@ -299,7 +299,8 @@
 
 .videoThumbnail {
   object-fit: cover;
-  object-position: center 72%;
+  object-position: center 35%;
+  mix-blend-mode: multiply;
 }
 
 .videoButton::after {
@@ -336,11 +337,13 @@
 .videoCaption {
   position: absolute;
   z-index: 1;
-  bottom: 1rem;
+  right: 1rem;
+  bottom: 0.8rem;
   left: 1rem;
   color: #fff;
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   font-weight: 700;
+  text-align: center;
   text-shadow: 0 1px 3px rgb(0 0 0 / 45%);
 }
 
