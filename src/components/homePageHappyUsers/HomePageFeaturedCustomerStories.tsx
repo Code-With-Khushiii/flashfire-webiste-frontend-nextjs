@@ -5,7 +5,7 @@ import Image from "next/image";
 import styles from "./homePageFeaturedCustomerStories.module.css";
 
 const FEATURED_VIDEO = "https://www.youtube.com/embed/p41OvikonKo?autoplay=1&rel=0";
-const FEATURED_THUMBNAIL = "/images/thumbnail-anjali.png";
+const FEATURED_THUMBNAIL = "/images/anjali-thumnail.png";
 const REVIEW_ASSETS_BASE = "https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/happy-users-sc%20copy";
 
 type Props = {

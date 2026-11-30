@@ -5,9 +5,9 @@ import { ALL_REVIEW_IMAGES } from "./homePageHappyUsers";
 
 // Video profile images
 const VIDEO_PROFILE_IMAGES = [
-  "/images/thumbnail-anjali.png",
-  "/images/thumbnail-rijul.png",
-  "/images/thumbnail-aryan.png",
+  "/images/anjali-thumnail.png",
+  "/images/rijul-thumbnail.png",
+  "/images/aryan-thumbnail.png",
 ];
 
 const VIDEO_SMALL_PROFILE_IMAGES = [
