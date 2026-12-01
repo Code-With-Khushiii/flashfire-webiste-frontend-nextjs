@@ -132,68 +132,31 @@ export default function PricingCard({
     return paymentLink;
   }, [paymentLink]);
 
-  const maxFeatureCount = useMemo(() => {
-    if (!allPlans || allPlans.length === 0) return features.length;
-    return Math.max(features.length, ...allPlans.map((plan) => plan.features.length));
-  }, [allPlans, features.length]);
-
   const isDarkCard = visualHighlight ?? highlight;
   const cardTextClass = isDarkCard ? "text-white" : "text-[#262626]";
   const mutedTextClass = isDarkCard ? "text-white/78" : "text-[#262626]/70";
-  const dividerClass = isDarkCard ? "border-white/30" : "border-black/35";
-  const tabMainWidth = 154;
-  const tabStepOneLeft = tabMainWidth;
-  const tabStepTwoLeft = tabMainWidth + 16;
-  const tabSquareLeft = tabMainWidth + 40;
-  const tabTotalWidth = tabMainWidth + 68;
 
   return (
-    <div className="group flex h-full w-full flex-col pt-9">
+    <div className="group flex h-full w-full flex-col">
       <div
-        className="relative z-0 ml-1 h-[58px] max-w-[92%] transition-transform duration-300 group-hover:-translate-y-1"
-        style={{ width: tabTotalWidth }}
+        className={`relative flex flex-1 flex-col rounded-[20px] border p-5 sm:p-6 text-left shadow-[0_12px_35px_rgba(35,25,20,0.08)] transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_20px_48px_rgba(35,25,20,0.14)] ${isDarkCard ? "border-[#262626] bg-[#171717]" : "border-[#e9e4e1] bg-white"}`}
       >
-        <div
-          className="absolute left-0 top-0 h-[42px] rounded-tl-[6px] bg-[#262626]"
-          style={{ width: tabMainWidth }}
-        />
-        <div
-          className="absolute top-[12px] h-[46px] w-4 bg-[#262626]"
-          style={{ left: tabStepOneLeft }}
-        />
-        <div
-          className="absolute top-[28px] h-5 w-4 bg-[#262626]"
-          style={{ left: tabStepTwoLeft }}
-        />
-        <div
-          className="absolute top-[12px] h-4 w-4 bg-[#262626]"
-          style={{ left: tabSquareLeft }}
-        />
-        <div
-          className="absolute left-0 top-0 flex h-[42px] items-center px-6"
-          style={{ width: tabMainWidth }}
-        >
-          <span className="truncate text-[15px] font-medium uppercase text-white">
+        <div className="mb-5 flex min-h-9 items-center pr-2">
+          <span className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] ${isDarkCard ? "bg-white/10 text-white" : "bg-[#fff1e9] text-[#e34808]"}`}>
+            <span className="h-1.5 w-1.5 rounded-full bg-[#ff4c00]" />
             {title}
           </span>
         </div>
-      </div>
-      <div
-        className={`relative z-10 -mt-[22px] flex flex-1 flex-col rounded-[14px] border border-black p-5 sm:p-6 text-left shadow-[-5px_6px_0_0_#000] transition-transform duration-300 group-hover:-translate-y-1 ${isDarkCard ? "bg-black" : "bg-white"}`}
-      >
         {tag && (
-          <div
-            className={`absolute right-5 top-5 text-white text-[0.65rem] sm:text-xs font-semibold rounded px-2 sm:px-3 py-1 ${tag === "MOST POPULAR" ? "bg-[#ff4c00]" : "bg-[#262626]"
-              }`}
-          >
+          <div className={`absolute right-5 top-5 rounded-full px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-wide text-white sm:text-[0.65rem] ${tag === "MOST POPULAR" ? "bg-[#ff4c00]" : "bg-[#262626]"}`}>
             {tag}
           </div>
         )}
 
-        <div className="mb-4 pt-6 sm:pt-7">
+        <div className="mb-4 pt-1">
           {/* Old price + Discount tag */}
           {oldPrice && (
-            <div className="flex items-center gap-2 mb-1">
+            <div className="mb-1 flex items-center gap-2">
               <span className={`text-sm line-through ${isDarkCard ? "text-white/45" : "text-gray-400"}`}>
                 {oldPrice}
               </span>
@@ -214,9 +177,7 @@ export default function PricingCard({
           </div>
         </div>
 
-
-
-        <hr className={`mb-5 border-t ${dividerClass}`} />
+        <hr className={`mb-5 border-t ${isDarkCard ? "border-white/20" : "border-[#eee8e5]"}`} />
 
         <ul className="list-none p-0 mb-4 sm:mb-5">
           <li className={`flex items-start gap-3 mb-5 ${cardTextClass}`}>
@@ -268,7 +229,7 @@ export default function PricingCard({
       </p> */}
 
           <button
-            className="border border-black bg-black py-3 sm:py-[0.9rem] px-3 sm:px-4 font-semibold text-sm sm:text-[0.95rem] rounded-md w-full cursor-pointer text-white transition-all duration-300 hover:bg-[#222]"
+            className="border border-[#ff4c00] bg-[#ff4c00] py-3 sm:py-[0.9rem] px-3 sm:px-4 font-bold text-sm sm:text-[0.95rem] rounded-lg w-full cursor-pointer text-white shadow-[0_6px_14px_rgba(255,76,0,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#e94300] hover:shadow-[0_9px_20px_rgba(255,76,0,0.24)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff4c00] focus-visible:ring-offset-2"
             onClick={() => {
               const utmSource = typeof window !== "undefined"
                 ? localStorage.getItem("utm_source") || "WEBSITE"
