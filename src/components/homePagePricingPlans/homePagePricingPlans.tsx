@@ -391,17 +391,19 @@ export default function HomePagePricingPlans() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-[radial-gradient(ellipse_at_top,_rgba(255,241,234,0.9),_transparent_55%),linear-gradient(180deg,#fffaf7_0%,#fff_42%,#fff_100%)] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Space_Grotesk',sans-serif] text-center min-h-fit"
+      className="relative overflow-hidden bg-[#fff7f2] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Space_Grotesk',sans-serif] text-center min-h-fit"
     >
-      <div id="pricing-heading" className="relative mx-auto mb-9 sm:mb-14 w-full max-w-4xl">
-        <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#ffd7c8] bg-white/80 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#e34808] shadow-sm sm:text-xs">
-          <span className="h-1.5 w-1.5 rounded-full bg-[#ff4c00]" />
+      <div
+        id="pricing-heading"
+        className={`relative mx-auto mb-9 sm:mb-12 w-full text-left ${pricingPlans.length >= 4 ? "max-w-[1400px]" : "max-w-[1200px]"}`}
+      >
+        <span className="mb-4 block text-[11px] font-bold uppercase tracking-[0.18em] text-[#9a4a2c] sm:text-xs">
           Simple, transparent pricing
         </span>
-        <h2 className="mx-auto max-w-[900px] text-2xl sm:text-3xl md:text-[2.5rem] lg:text-[3.15rem] font-bold mb-3 sm:mb-4 text-[#202124] leading-tight px-2 capitalize tracking-[-0.035em] text-balance">
+        <h2 className="mb-4 max-w-[560px] text-[2rem] font-extrabold capitalize leading-[1.08] tracking-[-0.035em] text-[#17110f] text-balance sm:text-[2.5rem] lg:text-[3rem]">
           Choose Your Career Acceleration Plan
         </h2>
-        <p className="max-w-[43rem] mx-auto text-[#5e6064] text-sm sm:text-[1.05rem] lg:text-[1.15rem] leading-relaxed px-2">
+        <p className="max-w-[34rem] text-sm leading-relaxed text-[#6f625c] sm:text-[1.05rem]">
           All plans include our AI-powered job matching and application
           automation.
           <strong> Save 150+ hours monthly</strong> while we work for you 24/7.
@@ -440,7 +442,7 @@ export default function HomePagePricingPlans() {
           />
         ))}
       </div>
-      <p className="text-center text-xs sm:text-sm text-[#777] mb-[76px] max-w-[1200px] mx-auto">
+      <p className="text-center text-xs sm:text-sm text-[#7d706a] mb-[76px] max-w-[1200px] mx-auto">
         All plans include applications and recruiter emails sent on your behalf.
       </p>
 
