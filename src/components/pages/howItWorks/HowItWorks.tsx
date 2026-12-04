@@ -208,34 +208,28 @@ const faqs = [
   },
 ];
 
-const shell = "mx-auto w-full max-w-[1180px] px-5 md:px-8";
-const eyebrow = "text-[10px] font-bold uppercase tracking-[0.16em] text-[#9a6a55]";
-const sectionHeading = "text-[1.8rem] font-extrabold leading-[1.12] tracking-[-0.03em] sm:text-[2.35rem]";
-const sectionIntro = "mt-4 max-w-[600px] text-[0.95rem] leading-7 text-[#6f625c]";
+const shell = "mx-auto w-full max-w-[1100px] px-5 sm:px-6 md:px-8";
+const gradientText = "bg-gradient-to-r from-[#d84a22] via-[#f05a23] to-[#ff7a2a] bg-clip-text text-transparent";
+const eyebrow = "text-[11px] font-bold uppercase tracking-[0.14em] text-[#545b65]";
+const sectionHeading = "mx-auto max-w-[800px] text-center font-bold leading-[110%] tracking-[-0.03em] text-[1.75rem] min-[769px]:text-[2.4rem] min-[1025px]:text-[50.84px]";
+const sectionIntro = "mx-auto mt-4 max-w-[640px] text-center text-[15px] font-medium leading-[145%] tracking-[-0.02em] md:text-[20px] md:leading-[139%]";
 const primaryButton =
-  "inline-flex min-h-[48px] items-center bg-[#17110f] px-7 text-sm font-bold text-white transition-colors hover:bg-[#d14310] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d14310] focus-visible:ring-offset-2";
+  "inline-flex min-h-[48px] items-center justify-center gap-2 bg-[#ff5a1f] px-7 text-[15px] font-bold text-white transition-colors hover:bg-[#e04d18] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#ff5a1f] focus-visible:ring-offset-2";
+const frame = "border-[6px] border-[#fcf9f7] bg-[#fcf9f7]";
 
-/** Editorial row: numbered label on the left, section content on the right. */
-function Row({ num, label, id, children }: { num: string; label?: string; id?: string; children: ReactNode }) {
+function Section({ id, children }: { id?: string; children: ReactNode }) {
   return (
-    <section id={id} className={`${shell} grid gap-4 py-12 md:grid-cols-[170px_1fr] md:gap-8 md:py-16`}>
-      <p className={`${eyebrow} md:pt-3`}>
-        {num}
-        {label ? ` — ${label}` : ""}
-      </p>
-      <div className="min-w-0">{children}</div>
+    <section id={id} className={`${shell} py-12 md:py-16 lg:py-20`}>
+      {children}
     </section>
   );
 }
 
 function Feature({ title, desc }: { title: string; desc: string }) {
   return (
-    <div className="border-t border-[#eaddd4] py-5">
-      <h3 className="flex items-center gap-2.5 text-[0.95rem] font-bold">
-        <span className="h-2 w-2 shrink-0 bg-[#d14310]" aria-hidden="true" />
-        {title}
-      </h3>
-      <p className="mt-2 text-sm leading-6 text-[#6f625c]">{desc}</p>
+    <div className="bg-white p-5 md:p-6">
+      <h3 className="text-[20px] font-bold leading-[1.15] tracking-[-0.02em]">{title}</h3>
+      <p className="mt-2 text-[15px] font-medium leading-[1.6] text-[#545b65]">{desc}</p>
     </div>
   );
 }
@@ -326,7 +320,7 @@ export default function HowItWorks() {
   };
 
   return (
-    <div className="min-h-screen bg-[#fdf3ec] text-[#17110f]">
+    <div className="min-h-screen bg-[#fffefd] font-['Satoshi',sans-serif] text-[#02060A]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -337,14 +331,11 @@ export default function HowItWorks() {
         {/* Hero */}
         <section className={`${shell} grid gap-10 py-14 md:py-20 lg:grid-cols-[1.7fr_1fr] lg:gap-14`}>
           <div className="min-w-0">
-            <h1 className="max-w-[720px] text-[2.4rem] font-extrabold leading-[1.05] tracking-[-0.035em] sm:text-[3.2rem] lg:text-[4rem]">
+            <h1 className="max-w-[720px] text-[2.1rem] font-bold leading-[110%] tracking-[-0.03em] sm:text-[2.8rem] lg:text-[3.6rem]">
               Land More Interview{" "}
-              <span className="bg-[linear-gradient(transparent_55%,#ffc9a8_55%,#ffc9a8_92%,transparent_92%)]">
-                Without
-              </span>{" "}
-              Spending Hours <span className="text-[#d14310]">Applying</span>
+              Without Spending Hours <span className={gradientText}>Applying</span>
             </h1>
-            <p className="mt-6 max-w-[560px] text-[0.95rem] leading-7 text-[#6f625c] sm:text-[1.05rem]">
+            <p className="mt-6 max-w-[560px] text-[15px] font-medium leading-[1.6] text-[#545b65] md:text-[18px]">
               FlashFire helps you find relevant jobs, optimize your resume, submit high-quality
               applications, and track every opportunity, so you spend less time applying and more
               time preparing for interviews.
@@ -360,7 +351,7 @@ export default function HowItWorks() {
               </button>
               <button
                 onClick={() => handleTalkToExpertClick("hero_secondary")}
-                className="inline-flex items-center gap-2 border-b border-[#d14310] pb-1 text-sm font-bold transition-colors hover:text-[#d14310]"
+                className="inline-flex items-center gap-2 border-b border-[#ff5a1f] pb-1 text-sm font-bold transition-colors hover:text-[#ff5a1f]"
               >
                 Book a Free Career Call
                 <ArrowRight className="h-4 w-4" />
@@ -368,7 +359,8 @@ export default function HowItWorks() {
             </div>
           </div>
 
-          <div className="min-w-0 border-t border-[#eaddd4] pt-8 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+          <div className={`min-w-0 self-center ${frame}`}>
+            <div className="bg-white p-5 md:p-6">
             <div className="flex items-center justify-between">
               <span className={eyebrow}>Application flow</span>
               <span className={`${eyebrow} inline-flex items-center gap-1.5`}>
@@ -380,18 +372,19 @@ export default function HowItWorks() {
               {flowStats.map((item) => (
                 <div
                   key={item.label}
-                  className="flex items-baseline justify-between gap-4 border-b border-[#eaddd4] py-4"
+                  className="flex items-baseline justify-between gap-4 border-b border-[#f0e2da] py-4"
                 >
-                  <dt className="text-[1.6rem] font-extrabold tracking-[-0.02em]">{item.value}</dt>
-                  <dd className="text-sm text-[#6f625c]">{item.label}</dd>
+                  <dt className="text-[1.6rem] font-bold tracking-[-0.02em]">{item.value}</dt>
+                  <dd className="text-sm text-[#545b65]">{item.label}</dd>
                 </div>
               ))}
             </dl>
+            </div>
           </div>
         </section>
 
         {/* Band */}
-        <div className="overflow-hidden whitespace-nowrap bg-[#17110f] py-3.5 text-white">
+        <div className="overflow-hidden whitespace-nowrap bg-[#ff5a1f] py-3.5 text-white">
           <p className="sr-only">No manual searching. No repetitive forms.</p>
           <div className="flex justify-center gap-6" aria-hidden="true">
             {Array.from({ length: 4 }).map((_, i) => (
@@ -400,44 +393,43 @@ export default function HowItWorks() {
                 className="inline-flex shrink-0 items-center gap-6 text-[11px] font-bold uppercase tracking-[0.12em]"
               >
                 No manual searching.
-                <span className="h-1.5 w-1.5 rotate-45 bg-[#d14310]" />
+                <span className="h-1.5 w-1.5 rotate-45 bg-white" />
                 No repetitive forms.
-                <span className="h-1.5 w-1.5 rotate-45 bg-[#d14310]" />
+                <span className="h-1.5 w-1.5 rotate-45 bg-white" />
               </span>
             ))}
           </div>
         </div>
 
-        {/* 01 - Steps */}
-        <Row num="01">
+        {/* Steps */}
+        <Section>
           <h2 className={sectionHeading}>How FlashFire Helps You Land Interviews</h2>
           <p className={sectionIntro}>
             Your dedicated job search workflow, from resume optimization to interview calls, all
             managed in one place.
           </p>
-          <ol className="mt-8 border-b border-[#b9aaa1]">
+          <ol className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 md:gap-4">
             {steps.map((step, index) => (
-              <li
-                key={step.heading}
-                className="grid grid-cols-[52px_1fr] gap-x-4 border-t border-[#eaddd4] py-6 md:grid-cols-[72px_1fr_1fr] md:gap-x-6"
-              >
-                <span className="text-[1.7rem] font-extrabold leading-none text-[#d14310] md:text-[2rem]">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <div>
+              <li key={step.heading} className={frame}>
+                <div className="h-full bg-white p-5 md:p-6">
+                  <p className="mb-4 text-[22px] font-bold leading-none tracking-[-0.02em] md:text-[28px]">
+                    <span className={gradientText}>\\ STEP {index + 1}</span>
+                  </p>
                   <p className={eyebrow}>{step.tag}</p>
-                  <h3 className="mt-1.5 text-[1.05rem] font-bold leading-snug">{step.heading}</h3>
+                  <h3 className="mb-2 mt-2 text-[20px] font-bold leading-[1.15] tracking-[-0.02em] md:text-[24px]">
+                    {step.heading}
+                  </h3>
+                  <p className="text-[15px] font-medium leading-[1.6] text-[#545b65]">
+                    {step.description}
+                  </p>
                 </div>
-                <p className="col-start-2 mt-2 text-sm leading-6 text-[#6f625c] md:col-start-3 md:mt-0">
-                  {step.description}
-                </p>
               </li>
             ))}
           </ol>
-        </Row>
+        </Section>
 
-        {/* 02 - Demo video */}
-        <Row num="02">
+        {/* Demo video */}
+        <Section>
           <h2 className={sectionHeading}>See Your Entire Job Search Automated</h2>
           <p className={sectionIntro}>
             Watch how FlashFire finds jobs, customizes applications, submits them automatically,
@@ -445,11 +437,11 @@ export default function HowItWorks() {
           </p>
           <button
             onClick={() => handleTalkToExpertClick("demo_cta")}
-            className={`${primaryButton} mt-6`}
+            className={`${primaryButton} mx-auto mt-7 !flex w-fit`}
           >
             Talk to an Expert
           </button>
-          <div className="mt-8 border border-[#eaddd4] bg-white p-2">
+          <div className="mt-10 border-[6px] border-[#fcf9f7] bg-white">
             <video
               className="block aspect-video w-full object-cover"
               controls
@@ -462,126 +454,120 @@ export default function HowItWorks() {
               Your browser does not support the video tag.
             </video>
           </div>
-        </Row>
+        </Section>
 
-        {/* 03 - Features */}
-        <Row num="03">
+        {/* Features */}
+        <Section>
           <h2 className={sectionHeading}>Everything You Need to Land More Interviews</h2>
-          <div className="mt-8 grid gap-x-8 border-b border-[#b9aaa1] sm:grid-cols-2">
+          <div className={`mt-10 grid gap-[6px] sm:grid-cols-2 ${frame}`}>
             {differentiators.map((item) => (
               <Feature key={item.title} title={item.title} desc={item.desc} />
             ))}
           </div>
           <button
             onClick={() => handleTalkToExpertClick("why_flashfire")}
-            className={`${primaryButton} mt-8`}
+            className={`${primaryButton} mx-auto mt-8 !flex w-fit`}
           >
             Talk to an Expert
           </button>
-        </Row>
+        </Section>
 
-        {/* 04 - Why */}
-        <Row num="04" label="Why FlashFire">
+        {/* Why FlashFire */}
+        <Section>
           <h2 className={sectionHeading}>Why Job Seekers Choose FlashFire</h2>
           <p className={sectionIntro}>
             Four ways FlashFire replaces the busywork of a job search with a system that
             actually gets you interviews.
           </p>
-          <div className="mt-8 grid gap-x-8 border-b border-[#b9aaa1] sm:grid-cols-2">
+          <div className={`mt-10 grid gap-[6px] sm:grid-cols-2 ${frame}`}>
             {reasons.map((item) => (
               <Feature key={item.title} title={item.title} desc={item.desc} />
             ))}
           </div>
-        </Row>
+        </Section>
 
-        {/* 05 - Comparison */}
-        <Row num="05">
+        {/* Comparison */}
+        <Section>
           <h2 className={sectionHeading}>
-            Applying on Your Own <span className="text-[#d14310]">vs</span> FlashFire
+            Applying on Your Own <span className="text-[#ff5a1f]">vs</span> FlashFire
           </h2>
-          <table className="mt-8 w-full table-fixed border-collapse text-left text-[0.8rem] sm:text-sm">
+          <table className={`mt-10 w-full table-fixed border-separate border-spacing-[3px] text-left text-[0.8rem] sm:text-sm md:border-spacing-[6px] ${frame} !border-0`}>
             <thead>
-              <tr className="border-b border-[#b9aaa1]">
-                <th scope="col" className={`${eyebrow} py-3 pr-4`}>Applying Alone</th>
-                <th scope="col" className={`${eyebrow} py-3 pl-2 !text-[#17110f]`}>FlashFire</th>
+              <tr>
+                <th scope="col" className="bg-white px-3 py-4 text-[0.85rem] font-bold md:px-6 md:text-lg">Applying Alone</th>
+                <th scope="col" className="bg-[#ff5a1f] px-3 py-4 text-[0.85rem] font-bold text-white md:px-6 md:text-lg">FlashFire</th>
               </tr>
             </thead>
             <tbody>
               {comparisonRows.map((row) => (
-                <tr key={row.alone} className="border-b border-[#eaddd4]">
-                  <td className="py-4 pr-4 text-[#8d7f78]">{row.alone}</td>
-                  <td className="py-4 pl-2 font-semibold">{row.flashfire}</td>
+                <tr key={row.alone}>
+                  <td className="bg-white px-3 py-4 font-medium text-[#545b65] md:px-6">{row.alone}</td>
+                  <td className="bg-[#fffaf7] px-3 py-4 font-medium text-[#24272d] md:px-6">{row.flashfire}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </Row>
+        </Section>
 
-        {/* Results band */}
-        <section className="bg-[#17110f] py-14 text-white md:py-16">
-          <div className={shell}>
-            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff8a5c]">
-              Real Results
-            </p>
-            <h2 className="mt-3 text-[1.6rem] font-extrabold leading-tight tracking-[-0.02em] sm:text-[2rem]">
-              Helping Job Seekers Get More Interviews
-            </h2>
-            <div className="mt-10 grid grid-cols-2 gap-y-8 lg:grid-cols-4">
-              {resultsStats.map((stat) => (
-                <div key={stat.label} className="border-l border-white/10 px-4 sm:px-6">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-white/40">
-                    {stat.tag}
-                  </p>
-                  <p className="mt-2 text-[2.2rem] font-extrabold leading-none tracking-[-0.03em] sm:text-[3rem]">
-                    {stat.value}
-                  </p>
-                  <p className="mt-3 text-xs text-white/60 sm:text-sm">
-                    {stat.label}
-                    {stat.note ? `, ${stat.note}` : ""}
-                  </p>
-                </div>
-              ))}
-            </div>
+        {/* Results */}
+        <Section>
+          <p className="text-center text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff5a1f]">
+            Real Results
+          </p>
+          <h2 className={`${sectionHeading} mt-3`}>Helping Job Seekers Get More Interviews</h2>
+          <div className={`mt-10 grid grid-cols-2 gap-[6px] lg:grid-cols-4 ${frame}`}>
+            {resultsStats.map((stat) => (
+              <div key={stat.label} className="bg-white p-5 text-center md:p-6">
+                <p className={eyebrow}>{stat.tag}</p>
+                <p className={`mt-3 text-[2.2rem] font-bold leading-none tracking-[-0.03em] sm:text-[3rem] ${gradientText}`}>
+                  {stat.value}
+                </p>
+                <p className="mt-3 text-[13px] font-medium text-[#545b65] sm:text-[15px]">
+                  {stat.label}
+                  {stat.note ? `, ${stat.note}` : ""}
+                </p>
+              </div>
+            ))}
           </div>
-        </section>
+        </Section>
 
-        {/* 06 - Who it's for */}
-        <Row num="06">
+        {/* Who it's for */}
+        <Section>
           <h2 className={sectionHeading}>
-            <span className="text-[#d14310]">Who</span> Can Benefit From FlashFire?
+            <span className="text-[#ff5a1f]">Who</span> Can Benefit From FlashFire?
           </h2>
           <p className={sectionIntro}>
             Whether you&apos;re applying for your first job or your next leadership role,
-            FlashFire helps you <strong className="text-[#17110f]">apply smarter</strong> and get{" "}
-            <strong className="text-[#17110f]">more interviews</strong>.
+            FlashFire helps you <strong className="text-[#02060A]">apply smarter</strong> and get{" "}
+            <strong className="text-[#02060A]">more interviews</strong>.
           </p>
           <p className={`${sectionIntro} !mt-1`}>
             This isn&apos;t another job board. It&apos;s an execution engine for people who want
             outcomes.
           </p>
-          <div className="mt-8 text-[1.15rem] font-semibold leading-[1.7] sm:text-[1.5rem]">
+          <div className="mt-8 text-center text-[1.15rem] font-bold leading-[1.7] sm:text-[1.5rem]">
             {personas.map((persona, index) => (
               <Fragment key={persona.num}>
                 <button
                   type="button"
                   onClick={() => setActivePersona(index)}
                   aria-pressed={activePersona === index}
-                  className={`text-left transition-colors hover:text-[#d14310] ${
+                  className={`text-left transition-colors hover:text-[#ff5a1f] ${
                     activePersona === index
-                      ? "text-[#d14310] underline decoration-2 underline-offset-4"
+                      ? "text-[#ff5a1f] underline decoration-2 underline-offset-4"
                       : ""
                   }`}
                 >
                   {persona.title}
                 </button>
-                {index < personas.length - 1 && <span className="mx-2 text-[#d14310]">/</span>}
+                {index < personas.length - 1 && <span className="mx-2 text-[#ff5a1f]">/</span>}
               </Fragment>
             ))}
           </div>
           <p className={sectionIntro} aria-live="polite">
             {personas[activePersona].desc}
           </p>
-        </Row>
+        </Section>
 
         <HomePageHappyUsers
           variant="pricing"
@@ -590,22 +576,22 @@ export default function HowItWorks() {
           ctaLabel="Start Your Job Search"
         />
 
-        {/* 07 - FAQ */}
-        <Row num="07" id="faq">
+        {/* FAQ */}
+        <Section id="faq">
           <h2 className={sectionHeading}>
-            FAQs About Our <span className="text-[#d14310]">AI Job Application</span> Platform
+            FAQs About Our <span className="text-[#ff5a1f]">AI Job Application</span> Platform
             &amp; Auto-Apply Features
           </h2>
           <p className={sectionIntro}>
             We get it, AI job search can sound complex. Here&apos;s everything explained, plain
             and simple.
           </p>
-          <div className="mt-8 border-b border-[#eaddd4]">
+          <div className="mt-10 border-b border-[#f0e2da]">
             {faqs.map((faq, index) => {
               const isActive = activeFaq === index;
 
               return (
-                <div key={faq.q} className="border-t border-[#eaddd4]">
+                <div key={faq.q} className="border-t border-[#f0e2da]">
                   <button
                     type="button"
                     className="flex w-full items-center justify-between gap-4 py-5 text-left text-[0.95rem] font-bold"
@@ -613,50 +599,50 @@ export default function HowItWorks() {
                     aria-expanded={isActive}
                   >
                     <span>{faq.q}</span>
-                    <span className="shrink-0 text-[#d14310]">
+                    <span className="shrink-0 text-[#ff5a1f]">
                       {isActive ? <Minus className="h-4 w-4" /> : <Plus className="h-4 w-4" />}
                     </span>
                   </button>
-                  {isActive && <p className="pb-5 text-sm leading-6 text-[#6f625c]">{faq.a}</p>}
+                  {isActive && <p className="pb-5 text-sm leading-6 text-[#545b65]">{faq.a}</p>}
                 </div>
               );
             })}
           </div>
-        </Row>
+        </Section>
 
         {/* Final CTA */}
-        <section className="bg-[#17110f] py-16 text-white md:py-20">
+        <section className="bg-[#fffaf7] py-16 text-center md:py-20">
           <div className={shell}>
-            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff8a5c]">
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff5a1f]">
               Start Today
             </p>
-            <h2 className="mt-3 max-w-[640px] text-[2rem] font-extrabold leading-[1.08] tracking-[-0.03em] md:text-[3rem]">
+            <h2 className="mx-auto mt-3 max-w-[800px] font-bold leading-[110%] tracking-[-0.03em] text-[1.75rem] min-[769px]:text-[2.4rem] min-[1025px]:text-[50.84px]">
               Ready to Land More Interviews?
             </h2>
-            <p className="mt-4 max-w-[520px] text-[0.95rem] leading-7 text-white/65">
+            <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-[1.6] text-[#545b65] md:text-[18px]">
               Optimize your resume, automate job applications, track every opportunity, and
               prepare for interviews, all from one platform.
             </p>
-            <div className="mt-8 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+            <div className="mt-8 flex flex-col items-center justify-center gap-5 sm:flex-row">
               <button
                 {...getButtonProps()}
                 onClick={() => handleGetStarted("final_cta")}
-                className="inline-flex min-h-[48px] items-center bg-[#d14310] px-7 text-sm font-bold text-white transition-colors hover:bg-[#b93a0d]"
+                className={primaryButton}
               >
                 Get Started Free
               </button>
               <button
                 onClick={() => handleTalkToExpertClick("final_cta")}
-                className="inline-flex items-center gap-2 border-b border-[#d14310] pb-1 text-sm font-bold"
+                className="inline-flex items-center gap-2 border-b border-[#ff5a1f] pb-1 text-sm font-bold"
               >
                 Talk to an Expert
                 <ArrowRight className="h-4 w-4" />
               </button>
             </div>
-            <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
+            <div className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2">
               {["No credit card required", "Free to start", "Quick onboarding"].map((item) => (
-                <span key={item} className="inline-flex items-center gap-1.5 text-xs text-white/70">
-                  <Check className="h-3.5 w-3.5 text-[#ff8a5c]" strokeWidth={3} />
+                <span key={item} className="inline-flex items-center gap-1.5 text-xs font-medium text-[#545b65]">
+                  <Check className="h-3.5 w-3.5 text-[#ff5a1f]" strokeWidth={3} />
                   {item}
                 </span>
               ))}

@@ -391,19 +391,20 @@ export default function HomePagePricingPlans() {
   return (
     <section
       id="pricing"
-      className="relative overflow-hidden bg-[#fff7f2] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Space_Grotesk',sans-serif] text-center min-h-fit"
+      className="relative overflow-hidden bg-[#fffefd] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Satoshi',sans-serif] text-center min-h-fit"
     >
-      <div
-        id="pricing-heading"
-        className={`relative mx-auto mb-9 sm:mb-12 w-full text-left ${pricingPlans.length >= 4 ? "max-w-[1400px]" : "max-w-[1200px]"}`}
-      >
-        <span className="mb-4 block text-[11px] font-bold uppercase tracking-[0.18em] text-[#9a4a2c] sm:text-xs">
+      <div id="pricing-heading" className="relative mx-auto mb-10 w-full max-w-[900px] sm:mb-12">
+        <span className="mb-3 block text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff5a1f] sm:text-xs">
           Simple, transparent pricing
         </span>
-        <h2 className="mb-4 max-w-[560px] text-[2rem] font-extrabold capitalize leading-[1.08] tracking-[-0.035em] text-[#17110f] text-balance sm:text-[2.5rem] lg:text-[3rem]">
-          Choose Your Career Acceleration Plan
+        <h2 className="mx-auto max-w-[800px] font-bold capitalize leading-[110%] tracking-[-0.03em] text-[#02060A] text-balance text-[1.75rem] min-[769px]:text-[2.4rem] min-[1025px]:text-[50.84px]">
+          Choose Your{" "}
+          <span className="bg-gradient-to-r from-[#d84a22] via-[#f05a23] to-[#ff7a2a] bg-clip-text text-transparent">
+            Career Acceleration
+          </span>{" "}
+          Plan
         </h2>
-        <p className="max-w-[34rem] text-sm leading-relaxed text-[#6f625c] sm:text-[1.05rem]">
+        <p className="mx-auto mt-4 max-w-[640px] text-[15px] font-medium leading-[145%] tracking-[-0.02em] text-[#02060A] md:text-[20px] md:leading-[139%]">
           All plans include our AI-powered job matching and application
           automation.
           <strong> Save 150+ hours monthly</strong> while we work for you 24/7.
