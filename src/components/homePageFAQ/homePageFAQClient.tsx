@@ -6,7 +6,17 @@ import { FaPlus, FaTimes } from "react-icons/fa";
 import { questionsData } from "@/src/data/questionsData";
 import { trackButtonClick } from "@/src/utils/PostHogTracking";
 
-export default function HomePageFAQClient() {
+export type HomePageFAQProps = {
+  title?: string;
+  subtitle?: string;
+  questions?: { question: string; answer: string }[];
+};
+
+export default function HomePageFAQClient({
+  title = "FAQs About Our  Job Application Platform",
+  subtitle = "We get it,  job search can sound complex. Here’s everything explained, plain and simple.",
+  questions = questionsData,
+}: HomePageFAQProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
 
   const handleToggle = (index: number) => {
@@ -16,15 +26,12 @@ export default function HomePageFAQClient() {
   return (
     <section id="faq" className={styles.faqSection}>
       <div id="faq-header" className={styles.header}>
-        <h2>FAQs About Our  Job Application Platform</h2>
-        <p>
-          We get it,  job search can sound complex. Here’s everything
-          explained, plain and simple.
-        </p>
+        <h2>{title}</h2>
+        <p>{subtitle}</p>
       </div>
 
       <div className={styles.faqContainer}>
-        {questionsData.map((faq, index) => (
+        {questions.map((faq, index) => (
           <div
             key={index}
             className={`${styles.faqItem} ${

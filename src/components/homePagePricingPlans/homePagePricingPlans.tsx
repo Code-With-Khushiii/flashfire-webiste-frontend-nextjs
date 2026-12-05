@@ -393,28 +393,24 @@ export default function HomePagePricingPlans() {
       id="pricing"
       className="relative overflow-hidden bg-[#fffefd] py-14 sm:py-20 pb-20 sm:pb-24 px-4 sm:px-6 lg:px-8 font-['Satoshi',sans-serif] text-center min-h-fit"
     >
-      <div id="pricing-heading" className="relative mx-auto mb-10 w-full max-w-[900px] sm:mb-12">
-        <span className="mb-3 block text-[11px] font-bold uppercase tracking-[0.16em] text-[#ff5a1f] sm:text-xs">
+      <div id="pricing-heading" className="relative mx-auto mb-12 flex w-full max-w-[1100px] flex-col items-center md:mb-16">
+        <span className="inline-flex h-[30px] items-center justify-center rounded-full border border-[#f3eeea] bg-white px-4 text-[11px] font-bold uppercase leading-none tracking-[0.08em] text-[#ff5a1f]">
           Simple, transparent pricing
         </span>
-        <h2 className="mx-auto max-w-[800px] font-bold capitalize leading-[110%] tracking-[-0.03em] text-[#02060A] text-balance text-[1.75rem] min-[769px]:text-[2.4rem] min-[1025px]:text-[50.84px]">
-          Choose Your{" "}
-          <span className="bg-gradient-to-r from-[#d84a22] via-[#f05a23] to-[#ff7a2a] bg-clip-text text-transparent">
-            Career Acceleration
-          </span>{" "}
-          Plan
+        <h2 className="mt-6 text-balance text-[2.25rem] font-bold leading-[1.02] tracking-[-0.05em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[4rem] xl:text-[4.75rem]">
+          <span className="block">Choose your career</span>
+          <span className="block text-[#ff5a1f]">acceleration plan.</span>
         </h2>
-        <p className="mx-auto mt-4 max-w-[640px] text-[15px] font-medium leading-[145%] tracking-[-0.02em] text-[#02060A] md:text-[20px] md:leading-[139%]">
+        <p className="mt-6 max-w-[680px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] md:text-[20px]">
           All plans include our AI-powered job matching and application
-          automation.
-          <strong> Save 150+ hours monthly</strong> while we work for you 24/7.
+          automation. Save 150+ hours monthly while we work for you 24/7.
         </p>
       </div>
 
       <div
         className={`relative grid grid-cols-1 sm:grid-cols-2 ${
           pricingPlans.length >= 4
-            ? "lg:grid-cols-4 gap-5 xl:gap-6 max-w-[1400px]"
+            ? "lg:grid-cols-4 gap-4 xl:gap-5 max-w-[1280px]"
             : "lg:grid-cols-3 gap-7 xl:gap-9 max-w-[1200px]"
         } mb-6 items-stretch mx-auto`}
       >
@@ -443,7 +439,7 @@ export default function HomePagePricingPlans() {
           />
         ))}
       </div>
-      <p className="text-center text-xs sm:text-sm text-[#7d706a] mb-[76px] max-w-[1200px] mx-auto">
+      <p className="text-center text-xs sm:text-sm text-[#9d9d9d] mb-[76px] max-w-[1200px] mx-auto">
         All plans include applications and recruiter emails sent on your behalf.
       </p>
 
@@ -705,9 +701,9 @@ export default function HomePagePricingPlans() {
       )}
 
       {/* === Risk-Free Section === */}
-      <div className="relative mx-auto mt-12 sm:mt-16 mb-6 sm:mb-8 w-full max-w-[1393px] min-h-[229px] overflow-hidden rounded-[24px] border border-[#f0ddd5] bg-[linear-gradient(135deg,#fff7f2_0%,#fff_52%,#fff4ed_100%)] p-1 shadow-[0_18px_50px_rgba(45,31,23,0.07)]">
+      <div className="relative mx-auto mb-6 mt-12 w-full max-w-[1280px] overflow-hidden rounded-[28px] border border-[#f3eeea] bg-white sm:mb-8 sm:mt-16">
 
-      <div className="flex min-h-[221px] items-center rounded-[20px] border border-[#f7e4dc] bg-white/75 px-5 py-7 sm:px-8 lg:px-[72px] lg:py-[32px]">
+      <div className="flex min-h-[200px] items-center px-5 py-7 sm:px-8 lg:px-[56px] lg:py-[32px]">
         <div className="flex w-full flex-col items-center justify-center gap-8 lg:flex-row lg:justify-between lg:gap-0">
           {/* Left Section */}
           <div className="flex w-full max-w-[720px] flex-col items-center gap-6 sm:flex-row sm:items-center lg:gap-[65px]">
@@ -723,16 +719,16 @@ export default function HomePagePricingPlans() {
             </div>
 
             <div className="text-center sm:text-left">
-              <h3 className="mb-[10px] text-[28px] font-bold leading-none text-[#02060a] sm:text-[32px]">
+              <h3 className="mb-[10px] text-[28px] font-bold leading-none tracking-[-0.04em] text-[#0b0b0b] sm:text-[32px]">
                 100% Risk Free
               </h3>
-              <p className="max-w-[620px] text-[15px] font-medium leading-[1.35] text-[#02060a] sm:text-[17px]">
+              <p className="max-w-[620px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] sm:text-[17px]">
                 If you didn&rsquo;t land interviews, we&rsquo;ll send{" "}
-                <span className="font-bold italic text-[#ff4c00]">
+                <span className="font-bold text-[#ff5a1f]">
                   150-200 more applications,
-                </span>
+                </span>{" "}
                 <br className="hidden sm:block" />
-                <span className="font-bold italic text-[#ff4c00]">
+                <span className="font-bold text-[#ff5a1f]">
                   free of charge.
                 </span>{" "}
                 Because at Flashfire, you only pay for progress.
@@ -741,7 +737,7 @@ export default function HomePagePricingPlans() {
           </div>
 
           {/* Right Section */}
-          <div className="hidden h-[122px] w-px bg-[#7c7c7c] lg:block" />
+          <div className="hidden h-[110px] w-px bg-[#f3eeea] lg:block" />
 
           <div className="flex w-full items-center justify-center gap-[24px] lg:w-auto lg:min-w-[330px] lg:justify-start">
               <div className="relative h-[92px] w-[92px] shrink-0 sm:h-[106px] sm:w-[106px]">
@@ -754,7 +750,7 @@ export default function HomePagePricingPlans() {
               />
             </div>
 
-            <div className="text-left text-[32px] font-bold leading-[1.08] text-[#02060a] sm:text-[36px]">
+            <div className="text-left text-[32px] font-bold leading-[1.02] tracking-[-0.05em] text-[#0b0b0b] sm:text-[36px]">
               <span className="block">
                 Flashfire
               </span>

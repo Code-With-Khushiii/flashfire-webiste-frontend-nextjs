@@ -132,64 +132,52 @@ export default function PricingCard({
     return paymentLink;
   }, [paymentLink]);
 
-  const isDarkCard = visualHighlight ?? highlight;
-  const cardTextClass = "text-[#02060A]";
-  const mutedTextClass = "text-[#545b65]";
-  const topTextClass = isDarkCard ? "text-white" : "text-[#02060A]";
-  const topBgClass = isDarkCard ? "bg-[#ff5a1f]" : "bg-[#fffaf7]";
-  const notchClass = "absolute -top-[9px] h-[18px] w-[18px] rounded-full bg-[#fffefd]";
+  const isFeatured = visualHighlight ?? highlight;
   const checkClass = "mt-[1px] flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff5a1f]";
 
   return (
     <div className="group flex h-full w-full flex-col">
       <div
-        className={`relative flex flex-1 flex-col border-[6px] bg-white text-left transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_16px_40px_rgba(31,20,14,0.08)] ${isDarkCard ? "border-[#ff5a1f]" : "border-[#fcf9f7]"}`}
+        className={`relative flex flex-1 flex-col rounded-[28px] border bg-white p-6 text-left transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-[0_16px_40px_rgba(31,20,14,0.08)] ${isFeatured ? "border-[#ff5a1f] ring-1 ring-[#ff5a1f]" : "border-[#f3eeea]"}`}
       >
-        {/* Ticket stub: plan name and price */}
-        <div className={`px-5 pb-5 pt-5 ${topBgClass}`}>
-          <div className="flex min-h-[24px] items-center justify-between gap-2">
-            <span className={`text-[11px] font-bold uppercase tracking-[0.14em] ${isDarkCard ? "text-white" : "text-[#ff5a1f]"}`}>
+        {/* Plan name and price */}
+        <div className="border-b border-[#f3eeea] pb-5">
+          <div className="flex min-h-[26px] items-center justify-between gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
               {title}
             </span>
             {tag && (
-              <span className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-wide text-white ${isDarkCard ? "bg-white !text-[#ff5a1f]" : "bg-[#02060A]"}`}>
+              <span className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[0.6rem] font-bold uppercase tracking-[0.08em] ${isFeatured ? "bg-[#ff5a1f] text-white" : "bg-[#fff1e9] text-[#ff5a1f]"}`}>
                 {tag}
               </span>
             )}
           </div>
 
           <div className="mt-4 flex flex-wrap items-baseline gap-x-2">
-            <h3 className={`text-[2.35rem] font-extrabold leading-none tracking-[-0.03em] ${topTextClass}`}>
+            <h3 className="text-[3rem] font-bold leading-none tracking-[-0.05em] text-[#0b0b0b]">
               {formattedPrice}
             </h3>
             {oldPrice && (
-              <span className={`text-sm line-through ${isDarkCard ? "text-white/70" : "text-[#8b9099]"}`}>
+              <span className="text-[15px] font-medium text-[#9d9d9d] line-through">
                 {oldPrice}
               </span>
             )}
           </div>
 
-          <p className={`mt-2 text-[0.8rem] font-medium ${isDarkCard ? "text-white/90" : "text-[#545b65]"}`}>
+          <p className="mt-3 text-[14px] font-medium text-[#4a4a4a]">
             {subTitle}
             {oldPrice && discountPercent > 0 ? ` · Save ${discountPercent}%` : ""}
           </p>
         </div>
 
-        {/* Perforation */}
-        <div className="relative" aria-hidden="true">
-          <div className={`border-t border-dashed ${isDarkCard ? "border-[#ffb99d]" : "border-[#f0d5c8]"}`} />
-          <span className={`${notchClass} -left-[10px]`} />
-          <span className={`${notchClass} -right-[10px]`} />
-        </div>
-
-        <div className="flex flex-1 flex-col px-5 pb-5 pt-5">
+        <div className="flex flex-1 flex-col pt-5">
           <ul className="mb-5 list-none space-y-3.5 p-0">
             {inheritsFrom && (
               <li className="flex items-start gap-2.5">
                 <span className={checkClass}>
                   <Check className="h-3 w-3" strokeWidth={3} />
                 </span>
-                <span className={`min-w-0 text-[0.85rem] font-bold leading-snug ${cardTextClass}`}>
+                <span className="min-w-0 text-[0.85rem] font-bold leading-snug text-[#0b0b0b]">
                   Everything in {inheritsFrom.charAt(0) + inheritsFrom.slice(1).toLowerCase()} +
                 </span>
               </li>
@@ -200,10 +188,10 @@ export default function PricingCard({
                   <Check className="h-3 w-3" strokeWidth={3} />
                 </span>
                 <span className="min-w-0">
-                  <strong className={`block text-[0.85rem] font-semibold leading-snug ${cardTextClass}`}>
+                  <strong className="block text-[0.85rem] font-semibold leading-snug text-[#0b0b0b]">
                     {feature.title}
                   </strong>
-                  <span className={`mt-0.5 block text-[0.75rem] leading-snug ${mutedTextClass}`}>
+                  <span className="mt-0.5 block text-[0.75rem] leading-snug text-[#4a4a4a]">
                     {feature.description}
                   </span>
                 </span>
@@ -218,7 +206,7 @@ export default function PricingCard({
       </p> */}
 
           <button
-            className={`w-full cursor-pointer px-4 py-3 text-[15px] font-bold text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff5a1f] focus-visible:ring-offset-2 ${isDarkCard ? "bg-[#ff5a1f] hover:bg-[#e04d18]" : "bg-[#02060A] hover:bg-[#ff5a1f]"}`}
+            className={`inline-flex h-[52px] w-full cursor-pointer touch-manipulation items-center justify-center gap-2.5 rounded-full border px-6 text-[16px] font-medium outline-none transition duration-200 focus-visible:ring-2 focus-visible:ring-[#ff5a1f] focus-visible:ring-offset-2 ${isFeatured ? "border-[#f05a20] bg-[#f05a20] text-white hover:border-[#dd4e16] hover:bg-[#dd4e16]" : "border-[#e9e1dc] bg-white text-[#0b0b0b] hover:border-[#ff5a1f] hover:text-[#ff5a1f]"}`}
             onClick={() => {
               const utmSource = typeof window !== "undefined"
                 ? localStorage.getItem("utm_source") || "WEBSITE"
@@ -271,7 +259,7 @@ export default function PricingCard({
               }
             }}
           >
-            Start Now
+            Start Now <span aria-hidden>→</span>
           </button>
           </div>
         </div>
