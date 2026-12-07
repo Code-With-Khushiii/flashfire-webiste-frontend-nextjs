@@ -4,12 +4,12 @@ import Footer from "@/src/components/footer/footer";
 import Navbar from "@/src/components/navbar/navbar";
 import HomePageFAQ from "@/src/components/homePageFAQ/homePageFAQ";
 import HomePageHappyUsers from "@/src/components/homePageHappyUsers/homePageHappyUsers";
-import { Fragment, useCallback, useState, type ReactNode } from "react";
+import { useCallback, type ReactNode } from "react";
 import { GTagUTM } from "@/src/utils/GTagUTM";
 import { trackButtonClick, trackExternalLink, trackSignupIntent } from "@/src/utils/PostHogTracking";
 import { WHATSAPP_SUPPORT_URL } from "@/src/utils/whatsapp";
 import { useGeoBypass } from "@/src/utils/useGeoBypass";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Briefcase, Check, Clock, Code2, Globe, GraduationCap, Repeat } from "lucide-react";
 
 const steps = [
   {
@@ -73,32 +73,32 @@ const differentiators = [
 
 const personas = [
   {
-    num: "01",
+    icon: Globe,
     title: "International Students (OPT, CPT & H-1B)",
     desc: "Visa-aware matching for OPT, CPT, STEM OPT, and H-1B timelines, so every application is one you can actually accept.",
   },
   {
-    num: "02",
+    icon: Briefcase,
     title: "Professionals Seeking New Opportunities",
     desc: "Candidates targeting new roles across tech, business, and operations.",
   },
   {
-    num: "03",
+    icon: Clock,
     title: "Busy Professionals",
     desc: "People juggling a job search around a demanding schedule who need help staying consistent.",
   },
   {
-    num: "04",
+    icon: Repeat,
     title: "Career Switchers",
     desc: "Anyone repositioning their experience for a new role, industry, or career path.",
   },
   {
-    num: "05",
+    icon: GraduationCap,
     title: "Fresh Graduates",
     desc: "Graduates entering the job market who want a structured, guided application process.",
   },
   {
-    num: "06",
+    icon: Code2,
     title: "Tech Professionals",
     desc: "Engineers and technical candidates targeting roles that match their specific skill set.",
   },
@@ -236,7 +236,6 @@ function Feature({ title, desc }: { title: string; desc: string }) {
 }
 
 export default function HowItWorks() {
-  const [activePersona, setActivePersona] = useState<number>(0);
   const { getButtonProps } = useGeoBypass({
     onBypass: () => {
       // handled globally
@@ -544,31 +543,27 @@ export default function HowItWorks() {
             FlashFire helps you <strong className="text-[#02060A]">apply smarter</strong> and get{" "}
             <strong className="text-[#02060A]">more interviews</strong>.
           </p>
-          <p className={`${sectionIntro} !mt-1`}>
+          <ul className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 md:gap-4 lg:grid-cols-3">
+            {personas.map(({ icon: Icon, title, desc }) => (
+              <li
+                key={title}
+                className="flex gap-4 rounded-[28px] border border-[#f3eeea] bg-white p-5 transition duration-200 hover:border-[#ffd5c4] sm:flex-col sm:gap-5 md:p-7"
+              >
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#fff1eb] text-[#ff5a1f]">
+                  <Icon className="h-6 w-6" strokeWidth={1.8} aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <h3 className="text-[18px] font-bold leading-[1.2] tracking-[-0.02em] md:text-[22px]">
+                    {title}
+                  </h3>
+                  <p className="mt-2 text-[15px] font-medium leading-[1.6] text-[#545b65]">{desc}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="mx-auto mt-8 max-w-[640px] text-center text-[15px] font-bold leading-[1.6] md:text-[18px]">
             This isn&apos;t another job board. It&apos;s an execution engine for people who want
             outcomes.
-          </p>
-          <div className="mt-8 text-center text-[1.15rem] font-bold leading-[1.7] sm:text-[1.5rem]">
-            {personas.map((persona, index) => (
-              <Fragment key={persona.num}>
-                <button
-                  type="button"
-                  onClick={() => setActivePersona(index)}
-                  aria-pressed={activePersona === index}
-                  className={`text-left transition-colors hover:text-[#ff5a1f] ${
-                    activePersona === index
-                      ? "text-[#ff5a1f] underline decoration-2 underline-offset-4"
-                      : ""
-                  }`}
-                >
-                  {persona.title}
-                </button>
-                {index < personas.length - 1 && <span className="mx-2 text-[#ff5a1f]">/</span>}
-              </Fragment>
-            ))}
-          </div>
-          <p className={sectionIntro} aria-live="polite">
-            {personas[activePersona].desc}
           </p>
         </Section>
 
