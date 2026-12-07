@@ -1,6 +1,6 @@
 "use client"
 
-import { memo, useMemo, useState } from "react"
+import { memo, useMemo } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
@@ -12,25 +12,11 @@ import {
   FaChartBar,
   FaFileAlt,
   FaLinkedin,
-  FaPlus,
-  FaTimes,
   FaWhatsapp,
 } from "react-icons/fa"
-import {
-  ArrowRight,
-  Bot,
-  BriefcaseBusiness,
-  Flame,
-  Globe,
-  GraduationCap,
-  MapPin,
-  Phone,
-  Rocket,
-  Target,
-  Users,
-} from "lucide-react"
+import { ArrowRight, Flame, Globe, GraduationCap, Target } from "lucide-react"
 import { questionsData } from "@/src/data/questionsData"
-import faqStyles from "@/src/components/homePageFAQ/homePageFAQ.module.css"
+import HomePageFAQClient from "@/src/components/homePageFAQ/homePageFAQClient"
 import FlashfireLogo from "@/src/components/FlashfireLogo"
 import { trackButtonClick, trackSignupIntent } from "@/src/utils/PostHogTracking"
 import { getEUCountryName, getLocalePrefix, stripLocalePrefix, localizeHref } from "@/src/utils/locale";
@@ -53,14 +39,14 @@ const features: FeatureItem[] = [
   {
     title: "Dynamic Resume Optimization",
     description:
-      "We build your base resume from scratch and tailor it for each job, making it ATS-friendly and recruiter-visible.we also provide you with a personalized job strategy for US, Canada, UK, Australia & Europe roles.",
+      "We build your base resume from scratch and tailor it for each job, making it ATS-friendly and recruiter-visible. We also provide you with a personalized job strategy for US, Canada, UK, Australia & Europe roles.",
     icon: FaFileAlt,
     href: "/features/ats-resume-optimizer",
   },
   {
     title: "LinkedIn Profile Optimization",
     description:
-      "We professionally optimize your LinkedIn profile to boost recruiter visibility and align with your job search goals.it also includes a personalized job strategy for US, Canada, UK, Australia & Europe roles.",
+      "We professionally optimize your LinkedIn profile to boost recruiter visibility and align with your job search goals. It also includes a personalized job strategy for US, Canada, UK, Australia & Europe roles.",
     icon: FaLinkedin,
     href: "/features/linkedin-profile-optimization-tool",
   },
@@ -93,32 +79,24 @@ const steps = [
     subtitle: "You share your goals.",
     description:
       "Tell us what you are aiming for, your dream role, location, and experience. We learn your story so we can find the right opportunities for you.",
-    image: "/images/step1.png",
-    icon: Users,
   },
   {
     id: 2,
     subtitle: "We build your winning profile.",
     description:
       "We create ATS-optimized resumes and optimize LinkedIn profiles so your applications pass filters and rank higher in recruiter searches.",
-    image: "/images/step2.png",
-    icon: BriefcaseBusiness,
   },
   {
     id: 3,
     subtitle: "Flashfire AI Applies for Jobs Automatically on Your Behalf",
     description:
       "Our AI job application tool automatically submits targeted applications to 1000+ curated roles using role-specific resumes and custom answers.",
-    image: "/images/step3.png",
-    icon: Bot,
   },
   {
     id: 4,
     subtitle: "You start getting interview calls.",
     description:
       "As applications go out, you start getting real calls from real recruiters. We track, follow up, and optimize every step so you can focus on preparing.",
-    image: "/images/step4.png",
-    icon: Phone,
   },
 ]
 
@@ -143,12 +121,23 @@ const personas = [
   },
 ]
 
-const personaIcons = [GraduationCap, Globe, Flame, Target, MapPin]
+const personaIcons = [GraduationCap, Globe, Flame, Target]
+
+const eyebrowClass =
+  "inline-flex min-h-[30px] items-center justify-center rounded-full border border-[#f3eeea] bg-white px-4 text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]"
+const headingClass =
+  "text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px]"
+const introClass =
+  "mx-auto mt-4 max-w-[680px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] md:text-[20px]"
+const primaryButtonClass =
+  "inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white outline-none transition duration-200 hover:bg-[#dd4e16] focus-visible:ring-2 focus-visible:ring-[#ff5a1f] focus-visible:ring-offset-2"
+const cardClass = "rounded-[24px] border border-[#f3eeea] bg-white"
+const iconClass =
+  "flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#fff1e9] text-[#ff5a1f]"
 
 function Features() {
   const pathname = usePathname()
   const router = useRouter()
-  const [activeFaq, setActiveFaq] = useState<number | null>(null)
 
   const prefix = getLocalePrefix(pathname)
 
@@ -185,10 +174,6 @@ function Features() {
         : personas,
     [euCountry]
   )
-
-  const handleFaqToggle = (index: number) => {
-    setActiveFaq(activeFaq === index ? null : index)
-  }
 
   const handleWhatsAppClick = () => {
     const phoneNumber = "919817349846"
@@ -309,7 +294,7 @@ function Features() {
   }
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-[#fffefd] font-['Satoshi',sans-serif] text-[#0b0b0b]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
@@ -319,315 +304,192 @@ function Features() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 
-      <header className="relative isolate overflow-hidden border-b border-black/5 bg-white px-4 py-14 font-['Space_Grotesk',sans-serif] sm:px-6 md:py-24 lg:px-8">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="text-center lg:text-left">
-            <span className="inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-2 text-xs font-extrabold text-[#ff4c00]">
-              <Rocket className="h-3.5 w-3.5" />
-              AI-Powered Job Automation Platform
-            </span>
-            <h1 className="mt-6 text-3xl font-black leading-[1.05] tracking-tight text-black sm:text-4xl md:text-5xl lg:text-6xl">
-              AI-Powered Job Search & Job Search Automation That Gets Interviews
-            </h1>
-            <p className="mx-auto mt-6 max-w-xl text-base font-medium leading-7 text-[#384154] md:text-lg lg:mx-0">
-              Flashfire is an AI-powered job search platform that automates your entire job search, from resume optimization to intelligent job applications-helping job seekers apply smarter and get interview calls faster.
-            </p>
-            <button
-              onClick={handleGetStarted}
-              className="mt-8 rounded-md bg-[#ff4c00] px-8 py-4 text-sm font-extrabold text-white shadow-[0_4px_0_black] transition hover:-translate-y-0.5 hover:bg-black"
-            >
-              Get Me Interview {"->"}
+      <header className="px-5 pb-12 pt-16 text-center md:pb-16 md:pt-24">
+        <div className="mx-auto flex max-w-[1100px] flex-col items-center">
+          <span className={eyebrowClass}>AI-Powered Job Automation Platform</span>
+          <h1 className="mt-6 max-w-[1000px] text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] min-[480px]:text-[2.8rem] md:text-[4rem] xl:text-[4.5rem]">
+            AI-Powered Job Search & Job Search Automation That Gets{" "}
+            <span className="text-[#ff5a1f]">Interviews</span>
+          </h1>
+          <p className="mt-6 max-w-[720px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] md:text-[20px]">
+            Flashfire is an AI-powered job search platform that automates your entire job search, from resume optimization to intelligent job applications, helping job seekers apply smarter and get interview calls faster.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-5">
+            <button type="button" onClick={handleGetStarted} className={primaryButtonClass}>
+              Get Me Interview <span aria-hidden>→</span>
             </button>
-          </div>
-
-          <div className="relative mx-auto hidden h-[340px] w-full max-w-md lg:block">
-            {steps.slice(0, 3).map((step, index) => {
-              const placements = [
-                "left-0 top-2 -rotate-6",
-                "right-0 top-24 rotate-3",
-                "left-16 bottom-0 rotate-1",
-              ]
-              return (
-                <div
-                  key={step.id}
-                  className={`absolute w-56 rounded-2xl border border-black/10 bg-white p-4 shadow-[0_20px_40px_rgba(0,0,0,0.12)] ${placements[index]}`}
-                >
-                  <Image
-                    src={step.image}
-                    alt={`Step ${step.id}: ${step.subtitle}`}
-                    width={200}
-                    height={200}
-                    className="h-24 w-full object-contain"
-                  />
-                  <p className="mt-2 text-xs font-black text-[#ff4c00]">
-                    Step {String(step.id).padStart(2, "0")}
-                  </p>
-                  <p className="text-xs font-semibold leading-snug text-[#111827]">{step.subtitle}</p>
-                </div>
-              )
-            })}
+            <a
+              href="#feature"
+              className="inline-flex items-center gap-2 text-[15px] font-semibold hover:text-[#ff5a1f]"
+            >
+              Explore features <span aria-hidden>→</span>
+            </a>
           </div>
         </div>
       </header>
 
-      <div className="font-['Space_Grotesk',sans-serif]">
-        <section id="feature" className="bg-white px-4 py-14 sm:px-6 md:py-24 lg:px-8">
-          <header className="mx-auto mb-14 max-w-4xl text-center">
-            <h2 className="text-3xl font-black leading-tight tracking-tight text-[#111827] sm:text-4xl md:text-5xl">
-              Why Choose Flashfire AI Powered Job Search Tools?
-            </h2>
-            <p className="mx-auto mt-6 max-w-3xl text-base font-medium leading-7 text-[#4b5565] md:text-lg">
-              Flashfire combines an AI-powered job search with intelligent job search automation to help you apply only to the most relevant roles and convert applications into real interview calls.
-            </p>
-          </header>
+      <section id="feature" className="scroll-mt-24 px-5 py-12 md:py-20">
+        <div className="mx-auto max-w-[800px] text-center">
+          <h2 className={headingClass}>
+            Why Choose Flashfire <span className="text-[#ff5a1f]">AI Powered</span> Job Search Tools?
+          </h2>
+          <p className={introClass}>
+            Flashfire combines an AI-powered job search with intelligent job search automation to help you apply only to the most relevant roles and convert applications into real interview calls.
+          </p>
+        </div>
 
-          <div className="mx-auto max-w-5xl divide-y divide-black/10 border-y border-black/10">
-            {featureItems.map((feature, index) => {
-              const IconComponent = feature.icon
-              return (
-                <Link
-                  key={feature.title}
-                  href={getHref(feature.href)}
-                  className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#ff4c00]"
-                >
-                  <article className="flex flex-col items-start gap-4 py-6 sm:flex-row sm:items-center sm:gap-6 sm:py-8">
-                    <span className="text-2xl font-black text-black/10 transition group-hover:text-[#ff4c00] sm:text-3xl">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-[#fff0e9] text-[#ff4c00] transition group-hover:bg-[#ff4c00] group-hover:text-white">
-                      <IconComponent className="text-xl" />
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="text-base font-black leading-tight text-[#111827] sm:text-xl">
-                        {feature.title}
-                      </h3>
-                      <p className="mt-1 max-w-2xl text-sm font-medium leading-6 text-[#4b5565]">
-                        {feature.description}
-                      </p>
-                    </div>
-                    <ArrowRight className="hidden h-5 w-5 flex-shrink-0 text-[#ff4c00] opacity-0 transition group-hover:translate-x-1 group-hover:opacity-100 sm:block" />
-                  </article>
-                </Link>
-              )
-            })}
-          </div>
-        </section>
-
-        <section className="bg-[#fffaf7] px-4 py-14 sm:px-6 md:py-24 lg:px-8">
-          <div className="mx-auto max-w-6xl">
-            <div className="mx-auto max-w-2xl text-center">
-              <h2 className="text-3xl font-black leading-tight tracking-tight text-[#172031] sm:text-4xl md:text-5xl">
-                How Our AI Job Application Software Works
-              </h2>
-              <p className="mx-auto mt-4 max-w-sm text-sm font-medium leading-5 text-[#677083]">
-                From profile setup to interview calls - four simple steps to your dream job.
-              </p>
-            </div>
-
-            <div className="mx-auto mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {steps.map((step) => {
-                const StepIcon = step.icon
-                return (
-                  <article
-                    key={step.id}
-                    className="relative flex flex-col rounded-2xl border border-black/5 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
-                  >
-                    <Image
-                      src={step.image}
-                      alt={`Step ${step.id}: ${step.subtitle}`}
-                      width={44}
-                      height={44}
-                      className="absolute right-5 top-5 h-9 w-9 object-contain opacity-80"
-                    />
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff4c00]">
-                      <StepIcon className="h-5 w-5" strokeWidth={2.4} />
-                    </div>
-                    <h3 className="mt-4 text-base font-black leading-tight text-[#111827]">
-                      {step.subtitle}
-                    </h3>
-                    <p className="mt-2 text-xs font-medium leading-5 text-[#4b5565]">
-                      {step.description}
-                    </p>
-                  </article>
-                )
-              })}
-            </div>
-          </div>
-        </section>
-
-        <section className="relative overflow-hidden bg-white px-4 py-14 sm:px-6 md:px-12 md:py-24">
-          <div
-            className="pointer-events-none absolute inset-x-0 top-0 -z-0 h-72"
-            style={{
-              background:
-                "radial-gradient(60% 100% at 50% 0%, rgba(255,76,0,0.06) 0%, rgba(255,76,0,0) 70%)",
-            }}
-          />
-          <div className="relative mx-auto max-w-5xl">
-            <div className="mx-auto max-w-2xl text-center">
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-[#ff4c00]">
-                Built For You
-              </span>
-              <h2 className="mt-4 text-3xl font-black leading-tight text-[#111827] sm:text-4xl md:text-5xl">
-                <span className="text-[#ff4c00]">Who</span> Is This AI Job Application Software For?
-              </h2>
-              <p className="mt-5 text-sm font-medium leading-7 text-black/60 sm:text-base">
-                Flashfire is designed for students and job seekers who want to apply at scale, save time, and finally get real interview calls instead of silence.
-                This isn&apos;t another job board. It&apos;s an execution engine for people who want outcomes.
-              </p>
-            </div>
-
-            <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2">
-              {personaItems.map((item, index) => {
-                const PersonaIcon = personaIcons[index]
-                return (
-                  <div
-                    key={item.title}
-                    className="group relative overflow-hidden rounded-2xl border border-black/10 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)] sm:p-7"
-                  >
-                    <span className="relative flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
-                      <PersonaIcon className="h-5 w-5" />
-                    </span>
-                    <h3 className="relative mt-4 text-lg font-black leading-tight text-[#111827]">
-                      {item.title}
-                    </h3>
-                    <p className="relative mt-2 text-sm font-medium leading-6 text-black/60">
-                      {item.desc}
-                    </p>
-                  </div>
-                )
-              })}
-            </div>
-          </div>
-        </section>
-
-        <div className="h-14 bg-white md:h-32" aria-hidden="true" />
-
-        <section id="faq" className={`${faqStyles.faqSection} relative z-10 bg-[#f9e8e0] py-16`}>
-          <div id="faq-header" className={faqStyles.header}>
-            <h2>Question? We Got You Answers.</h2>
-            <p>
-              We get it,  job search can sound complex. Here&apos;s everything explained, plain and simple.
-            </p>
-          </div>
-
-          <div className={`${faqStyles.faqContainer} text-left !rounded-none`}>
-            {faqData.map((faq, index) => (
-              <div
-                key={faq.question}
-                className={`${faqStyles.faqItem} ${activeFaq === index ? faqStyles.active : ""}`}
+        <div className="mx-auto mt-10 grid max-w-[1100px] grid-cols-1 gap-5 md:mt-14 md:grid-cols-2 lg:grid-cols-3">
+          {featureItems.map((feature) => {
+            const IconComponent = feature.icon
+            return (
+              <Link
+                key={feature.title}
+                href={getHref(feature.href)}
+                className={`group flex flex-col p-7 transition duration-200 hover:-translate-y-1 hover:border-[#ffd2bd] hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#ff5a1f] ${cardClass}`}
               >
-                <button className={faqStyles.faqQuestion} onClick={() => handleFaqToggle(index)}>
-                  <span>{faq.question}</span>
-                  <span className={faqStyles.icon}>
-                    {activeFaq === index ? <FaTimes /> : <FaPlus />}
-                  </span>
-                </button>
-
-                {activeFaq === index && (
-                  <div className={`${faqStyles.faqAnswer} text-left`}>
-                    <p>{faq.answer}</p>
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mb-12 flex justify-center px-4 py-12 sm:px-6 md:mb-20 md:py-16 lg:px-8">
-          <div className="mx-auto flex w-full max-w-[80rem] items-stretch justify-between gap-4 overflow-hidden border border-[#f1e4df] bg-[rgba(251,240,235,1)] p-3 max-[1024px]:flex-col max-[1024px]:items-center max-[1024px]:p-8 max-[768px]:p-6 max-[480px]:p-5">
-            <div className="relative flex flex-1 flex-col justify-center overflow-hidden bg-white p-8 text-left max-[1024px]:p-6 max-[1024px]:text-center max-[768px]:p-5">
-              <h3 className="mb-3 text-[1.6rem] font-bold text-[#111] max-[480px]:text-[1.2rem]">
-                Still Confused?
-              </h3>
-              <p className="mb-5 text-[1rem] font-bold leading-[1.5] text-[#333] max-[480px]:text-[0.9rem]">
-                Feel free to post your queries <br /> over our WhatsApp Support.
-              </p>
-              <button
-                type="button"
-                className="relative z-10 w-fit cursor-pointer rounded-[0.5rem] border-0 border-b-[3px] border-b-black bg-[#ff4c00] px-[1.6rem] py-[0.9rem] font-semibold text-white shadow-[0_0.2rem_0_#000] transition-all duration-300 hover:border-b-[5px] hover:bg-[#e24300] max-[1024px]:mx-auto"
-                onClick={handleWhatsAppClick}
-              >
-                Connect on WhatsApp
-              </button>
-              <div className="pointer-events-none absolute right-[-8rem] top-1/2 -translate-y-1/2 text-[18rem] text-[rgba(251,240,235,1)] opacity-90 max-[1024px]:hidden">
-                <FaWhatsapp />
-              </div>
-            </div>
-
-            <div className="relative flex flex-[1.3] items-center overflow-hidden bg-black p-8 max-[1024px]:mt-6 max-[1024px]:w-full max-[1024px]:text-center max-[768px]:flex-col max-[768px]:items-center max-[768px]:p-6">
-              <div className="relative z-10 flex w-[65%] flex-col items-start justify-start text-left max-[1024px]:w-full max-[1024px]:items-center max-[1024px]:text-center">
-                <p className="mb-3 text-[0.75rem] font-semibold text-[#fffaf8]">
-                  HELPING 1000+ JOB SEEKERS
+                <span className={iconClass}>
+                  <IconComponent className="text-xl" />
+                </span>
+                <h3 className="mt-5 text-[20px] font-bold leading-tight tracking-[-0.02em]">
+                  {feature.title}
+                </h3>
+                <p className="mt-3 text-[15px] font-medium leading-[1.6] text-[#4a4a4a]">
+                  {feature.description}
                 </p>
-                <blockquote className="mb-4 text-[1.6rem] font-bold italic leading-tight text-[#eee] max-[1024px]:text-[1.2rem] max-[768px]:text-[1rem]">
-                  &quot;I&apos;ve seen brilliant people lose hope. Flashfire exists so they
-                  don&apos;t have to.&quot;
-                </blockquote>
-                <div className="flex items-center justify-start gap-4 text-left max-[1024px]:justify-center max-[1024px]:text-center">
-                  <div>
-                    <p className="text-[0.95rem] font-semibold text-white">Adit Jain</p>
-                    <p className="text-[0.8rem] text-[#aaa]">Partner</p>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <FlashfireLogo
-                      variant="white"
-                      width={24}
-                      height={24}
-                      className="brightness-100"
-                    />
-                    <p className="font-semibold text-white">Flashfire</p>
-                  </div>
+                <span className="mt-auto inline-flex items-center gap-2 pt-6 text-[14px] font-semibold text-[#ff5a1f]">
+                  Learn more
+                  <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+                </span>
+              </Link>
+            )
+          })}
+        </div>
+      </section>
+
+      <section className="px-5 py-12 md:py-20">
+        <div className="mx-auto max-w-[800px] text-center">
+          <h2 className={headingClass}>
+            How Our AI Job Application <span className="text-[#ff5a1f]">Software Works</span>
+          </h2>
+          <p className={introClass}>
+            From profile setup to interview calls - four simple steps to your dream job.
+          </p>
+        </div>
+
+        <ol className="mx-auto mt-10 grid max-w-[900px] grid-cols-1 gap-5 md:mt-14 md:grid-cols-2">
+          {steps.map((step) => (
+            <li key={step.id} className={`p-7 md:p-8 ${cardClass}`}>
+              <span className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
+                Step {String(step.id).padStart(2, "0")}
+              </span>
+              <h3 className="mt-4 text-[20px] font-bold leading-tight tracking-[-0.02em]">
+                {step.subtitle}
+              </h3>
+              <p className="mt-3 text-[15px] font-medium leading-[1.6] text-[#4a4a4a]">
+                {step.description}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="px-5 py-12 md:py-20">
+        <div className="mx-auto flex max-w-[800px] flex-col items-center text-center">
+          <span className={eyebrowClass}>Built For You</span>
+          <h2 className={`mt-5 ${headingClass}`}>
+            <span className="text-[#ff5a1f]">Who</span> Is This AI Job Application Software For?
+          </h2>
+          <p className={introClass}>
+            Flashfire is designed for students and job seekers who want to apply at scale, save time, and finally get real interview calls instead of silence.
+            This isn&apos;t another job board. It&apos;s an execution engine for people who want outcomes.
+          </p>
+        </div>
+
+        <div className="mx-auto mt-10 grid max-w-[900px] grid-cols-1 gap-5 md:mt-14 md:grid-cols-2">
+          {personaItems.map((item, index) => {
+            const PersonaIcon = personaIcons[index]
+            return (
+              <div key={item.title} className={`flex items-start gap-4 p-6 md:p-7 ${cardClass}`}>
+                <span className={iconClass}>
+                  <PersonaIcon className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="text-[18px] font-bold leading-tight tracking-[-0.02em]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 text-[15px] font-medium leading-[1.6] text-[#4a4a4a]">
+                    {item.desc}
+                  </p>
                 </div>
               </div>
+            )
+          })}
+        </div>
+      </section>
 
-              <div className="absolute inset-y-0 right-4 flex w-[34%] items-start justify-center overflow-hidden max-[1024px]:relative max-[1024px]:inset-auto max-[1024px]:mx-auto max-[1024px]:mt-5 max-[1024px]:h-[360px] max-[1024px]:w-full max-[1024px]:items-start max-[1024px]:justify-center max-[480px]:h-[320px]">
-                <Image
-                  src="https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/adit-jain.png"
-                  alt="Adit Jain"
-                  width={260}
-                  height={480}
-                  className="mx-auto h-[140%] w-auto max-w-none -translate-y-16 object-contain object-top brightness-100 contrast-105 max-[1024px]:h-[165%] max-[1024px]:max-w-none max-[1024px]:-translate-y-28 max-[480px]:h-[185%] max-[480px]:-translate-y-24"
-                  loading="lazy"
-                  unoptimized
-                />
-                <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/50 via-black/30 to-transparent" />
-              </div>
-            </div>
-          </div>
-        </section>
+      <HomePageFAQClient title="Question? We Got You Answers." questions={faqData} />
 
-        <div className="relative mt-8 overflow-hidden bg-[#fffaf7] px-4 py-16 md:mt-16 md:py-28">
-          <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ff4c00]/12 blur-[120px]" />
-            <div
-              className="absolute inset-0 opacity-[0.35]"
-              style={{
-                backgroundImage: "radial-gradient(circle, rgba(17,24,39,0.08) 1px, transparent 1px)",
-                backgroundSize: "26px 26px",
-              }}
+      <section className="px-5 py-12 md:py-20">
+        <div className="mx-auto grid max-w-[1100px] grid-cols-1 gap-5 lg:grid-cols-[1fr_1.4fr]">
+          <div className={`relative flex flex-col items-center justify-center overflow-hidden p-8 text-center lg:items-start lg:text-left ${cardClass}`}>
+            <FaWhatsapp
+              aria-hidden
+              className="pointer-events-none absolute -bottom-10 -right-10 text-[14rem] text-[#fff3ed]"
             />
-            <Rocket className="absolute -right-6 -top-6 h-40 w-40 text-[#ff4c00]/[0.06] sm:h-56 sm:w-56" />
-          </div>
-
-          <div className="relative z-10 mx-auto max-w-3xl text-center">
-            <h2 className="mb-4 text-3xl font-black text-[#111827] sm:text-4xl md:text-5xl">
-              Ready to move from applying to interviewing?
-            </h2>
-            <p className="mb-8 text-base text-[#4b5565] md:text-xl">
-              Flashfire bridges the gap with smart automation.
+            <h3 className="relative text-[1.75rem] font-bold tracking-[-0.03em]">Still Confused?</h3>
+            <p className="relative mt-3 max-w-[300px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] md:text-[17px]">
+              Feel free to post your queries over our WhatsApp Support.
             </p>
-            <button
-              type="button"
-              onClick={handleGetStarted}
-              className="group inline-flex items-center gap-2 rounded-full bg-[#ff4c00] px-8 py-4 text-lg font-semibold text-white shadow-[0_10px_30px_rgba(255,76,0,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-black"
-            >
-              Get Started Today
-              <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
+            <button type="button" onClick={handleWhatsAppClick} className={`relative mt-7 ${primaryButtonClass}`}>
+              Connect on WhatsApp
             </button>
           </div>
+
+          <div className="flex flex-col overflow-hidden rounded-[24px] bg-[#0b0b0b] text-center sm:flex-row sm:text-left">
+            <div className="flex flex-1 flex-col justify-center p-8">
+              <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
+                Helping 1000+ job seekers
+              </p>
+              <blockquote className="mt-4 text-[1.35rem] font-bold leading-[1.3] tracking-[-0.02em] text-white md:text-[1.7rem]">
+                &quot;I&apos;ve seen brilliant people lose hope. Flashfire exists so they
+                don&apos;t have to.&quot;
+              </blockquote>
+              <div className="mt-6 flex items-center justify-center gap-5 sm:justify-start">
+                <div>
+                  <p className="text-[15px] font-semibold text-white">Adit Jain</p>
+                  <p className="text-[13px] text-[#9d9d9d]">Partner</p>
+                </div>
+                <div className="flex items-center gap-2">
+                  <FlashfireLogo variant="white" width={24} height={24} />
+                  <p className="font-semibold text-white">Flashfire</p>
+                </div>
+              </div>
+            </div>
+            <div className="relative h-[300px] w-full shrink-0 overflow-hidden sm:h-auto sm:min-h-[320px] sm:w-[38%]">
+              <Image
+                src="https://pub-4518f8276e4445ffb4ae9629e58c26af.r2.dev/adit-jain.png"
+                alt="Adit Jain"
+                fill
+                sizes="(max-width: 640px) 100vw, 260px"
+                className="object-contain object-bottom sm:object-cover sm:object-top"
+                unoptimized
+              />
+            </div>
+          </div>
         </div>
-      </div>
+      </section>
+
+      <section className="px-5 pb-16 pt-12 md:pb-24 md:pt-16">
+        <div className={`mx-auto flex max-w-[1100px] flex-col items-center px-6 py-12 text-center md:py-20 ${cardClass}`}>
+          <h2 className={`max-w-[700px] ${headingClass}`}>
+            Ready to move from applying to <span className="text-[#ff5a1f]">interviewing?</span>
+          </h2>
+          <p className={introClass}>Flashfire bridges the gap with smart automation.</p>
+          <button type="button" onClick={handleGetStarted} className={`mt-8 ${primaryButtonClass}`}>
+            Get Started Today <span aria-hidden>→</span>
+          </button>
+        </div>
+      </section>
     </div>
   )
 }
