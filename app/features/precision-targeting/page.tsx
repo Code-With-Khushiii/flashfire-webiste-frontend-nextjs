@@ -175,18 +175,18 @@ export default function PrecisionTargetingPage() {
       <Navbar />
       <div className="bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white py-24">
+        <section className="relative py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-6xl mx-auto px-6 text-center">
 
     {/* Eyebrow */}
-    <span className="inline-block mb-5 text-sm font-semibold tracking-wide text-[#ff4c00]">
+    <span className="inline-block mb-5 text-sm font-semibold tracking-wide text-[#ff5a1f]">
       PRECISION TARGETING
     </span>
 
     {/* Main Heading */}
-    <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-[#0b1220] mb-6">
+    <h1 className="mb-6 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[3.5rem] xl:text-[4.25rem]">
       Apply to Jobs That <br />
-      <span className="text-[#ff4c00]">Actually Match</span> Your Profile
+      <span className="text-[#ff5a1f]">Actually Match</span> Your Profile
     </h1>
 
     {/* Subheading */}
@@ -206,7 +206,7 @@ export default function PrecisionTargetingPage() {
       ].map((item) => (
         <span
           key={item}
-          className="px-4 py-2 rounded-full bg-white border border-[#ffd6c4] text-[#0b1220]"
+          className="px-4 py-2 rounded-full bg-white border border-[#ffd6c4] text-[#0b0b0b]"
         >
           ✓ {item}
         </span>
@@ -218,25 +218,25 @@ export default function PrecisionTargetingPage() {
       <button
         {...getButtonProps()}
         onClick={handleGetMeInterview}
-        className="bg-white border-2 border-black px-6 sm:px-8 py-3 sm:py-4 font-bold text-black text-base sm:text-lg hover:bg-[#f9e8e0] transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+        className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
         style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
       >
         Get Me Interview →
       </button>
       <button
         onClick={handleHowItWorks}
-        className="border-2 border-[#ff4c00] text-[#ff4c00] bg-transparent hover:bg-[#fff2ea] px-6 sm:px-8 py-3 sm:py-4 font-semibold text-base sm:text-lg transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+        className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
       >
         How It Works
       </button>
     </div>
   </div>
 </section>
-<section className="py-24 bg-white">
+<section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-6xl mx-auto px-6">
     <div className="text-center mb-16">
-      <h2 className="text-4xl md:text-5xl font-extrabold">
-        Who Is Precision Targeting <span className="text-[#ff4c00]">For?</span>
+      <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        Who Is Precision Targeting <span className="text-[#ff5a1f]">For?</span>
       </h2>
     </div>
 
@@ -248,22 +248,22 @@ export default function PrecisionTargetingPage() {
       ].map((item, i) => (
         <div key={i} className="bg-[#fff7f2] rounded-xl p-8 border border-[#ffd6c4]">
           <h3 className="text-lg font-bold mb-3">{item.title}</h3>
-          <p className="text-gray-600 text-sm">{item.desc}</p>
+          <p className="text-[#4a4a4a] text-sm">{item.desc}</p>
         </div>
       ))}
     </div>
   </div>
 </section>
-<section className="py-24 bg-[#fff7f2]">
+<section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-6xl mx-auto px-6">
-    <h2 className="text-4xl md:text-5xl font-extrabold text-center mb-16">
-      Precision AI Job Targeting vs <span className="text-[#ff4c00]">Mass Applying</span>
+    <h2 className="text-center mb-16 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+      Precision AI Job Targeting vs <span className="text-[#ff5a1f]">Mass Applying</span>
     </h2>
 
     <div className="grid md:grid-cols-2 gap-10">
-      <div className="bg-white rounded-2xl border border-red-200 p-8">
+      <div className="bg-white rounded-[24px] border border-red-200 p-8">
         <h3 className="text-xl font-bold mb-6 text-red-600">Mass Applying</h3>
-        <ul className="space-y-4 text-gray-600">
+        <ul className="space-y-4 text-[#4a4a4a]">
           <li>❌ Low ATS match</li>
           <li>❌ High rejection rate</li>
           <li>❌ Time wasted on poor-fit roles</li>
@@ -271,9 +271,9 @@ export default function PrecisionTargetingPage() {
         </ul>
       </div>
 
-      <div className="bg-white rounded-2xl border border-[#ffd6c4] p-8">
-        <h3 className="text-xl font-bold mb-6 text-[#ff4c00]">Precision Targeting</h3>
-        <ul className="space-y-4 text-gray-700">
+      <div className="bg-white rounded-[24px] border border-[#ffd6c4] p-8">
+        <h3 className="text-xl font-bold mb-6 text-[#ff5a1f]">Precision Targeting</h3>
+        <ul className="space-y-4 text-[#4a4a4a]">
           <li>✅ High skill & ATS match</li>
           <li>✅ Better interview conversion</li>
           <li>✅ Focused, quality applications</li>
@@ -284,18 +284,18 @@ export default function PrecisionTargetingPage() {
   </div>
 </section>
 {/* ================= HOW IT WORKS ================= */}
-<section id="how-it-works" className="py-28 bg-white">
+<section id="how-it-works" className="py-28 bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-7xl mx-auto px-6">
 
     {/* Header */}
     <div className="text-center max-w-3xl mx-auto mb-20">
-      <span className="text-sm font-semibold tracking-wide text-[#ff4c00]">
+      <span className="text-sm font-semibold tracking-wide text-[#ff5a1f]">
         HOW IT WORKS
       </span>
-      <h2 className="mt-4 text-4xl md:text-5xl font-extrabold text-[#0b1220]">
+      <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
         Precision targeting,
         <br />
-        <span className="text-[#ff4c00]">
+        <span className="text-[#ff5a1f]">
           done the right way
         </span>
       </h2>
@@ -332,14 +332,14 @@ export default function PrecisionTargetingPage() {
       ].map((item) => (
         <div
           key={item.step}
-          className="bg-[#fff7f2] border border-[#ffd6c4] rounded-2xl p-1 hover:-translate-y-1 transition"
+          className="bg-[#fff7f2] border border-[#ffd6c4] rounded-[24px] p-1 hover:-translate-y-1 transition"
         >
           <div className="bg-white rounded-xl p-8 h-full">
             <div className="flex items-center gap-4 mb-4">
-              <div className="w-10 h-10 rounded-full bg-[#ff4c00] text-white font-bold flex items-center justify-center">
+              <div className="w-10 h-10 rounded-full bg-[#ff5a1f] text-white font-bold flex items-center justify-center">
                 {item.step}
               </div>
-              <h3 className="text-xl font-extrabold text-[#0b1220]">
+              <h3 className="text-xl font-bold text-[#0b0b0b]">
                 {item.title}
               </h3>
             </div>
@@ -353,15 +353,15 @@ export default function PrecisionTargetingPage() {
   </div>
 </section>
 
-<section className="py-32 bg-[#fff7f2] text-white relative overflow-hidden">
+<section className="py-32 text-white relative overflow-hidden bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-7xl mx-auto px-6">
 
     {/* ===== Section Header ===== */}
     <div className="text-center mb-20">
-      <h2 className="text-4xl md:text-5xl text-black font-extrabold mb-6">
-        Real Results from <span className="text-[#ff4c00]">Precision Targeting</span>
+      <h2 className="mb-6 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        Real Results from <span className="text-[#ff5a1f]">Precision Targeting</span>
       </h2>
-      <p className="text-lg text-gray-900 max-w-3xl mx-auto">
+      <p className="text-lg text-[#0b0b0b] max-w-3xl mx-auto">
         Our AI-driven targeting strategy focuses your effort where it matters most —
         leading to measurable improvements in interviews, efficiency, and outcomes.
       </p>
@@ -377,12 +377,12 @@ export default function PrecisionTargetingPage() {
       ].map((stat, i) => (
         <div
           key={i}
-          className="bg-white/5 backdrop-blur rounded-2xl p-10 text-center border border-white/10 hover:border-[#ff4c00]/40 transition"
+          className="bg-white/5 backdrop-blur rounded-[24px] p-10 text-center border border-white/10 hover:border-[#ff5a1f]/40 transition"
         >
-          <p className="text-5xl font-extrabold text-[#ff4c00] mb-4">
+          <p className="text-5xl font-bold text-[#ff5a1f] mb-4">
             {stat.value}
           </p>
-          <p className="text-sm md:text-base text-gray-900">
+          <p className="text-sm md:text-base text-[#0b0b0b]">
             {stat.label}
           </p>
         </div>

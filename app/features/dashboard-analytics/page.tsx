@@ -362,21 +362,21 @@ export default function DashboardAnalyticsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaDashboard) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
-      <main className="relative min-h-screen overflow-x-hidden bg-white text-[#111827]">
+      <main className="relative min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
 
         {/* ================= HERO: split layout with dashboard mockup ================= */}
-        <section className="relative overflow-hidden">
+        <section className="relative overflow-hidden bg-[#fffefd]">
           <div className="absolute inset-0 bg-gradient-to-br from-[#fff1ea] via-white to-[#fff7f3]" />
           <div className="relative mx-auto grid max-w-[1240px] gap-14 px-4 py-20 sm:py-28 lg:grid-cols-2 lg:items-center">
             <div className="max-w-[560px]">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#ff4c00]/20 bg-[#fff0e8] px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 Job Search Analytics
               </span>
-              <h1 className="mt-6 text-[34px] font-extrabold leading-[1.14] text-black sm:text-[52px]">
+              <h1 className="mt-6 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 Track Your Job Search Performance in{" "}
-                <span className="text-[#ff4c00]">One Dashboard</span>
+                <span className="text-[#ff5a1f]">One Dashboard</span>
               </h1>
-              <p className="mt-6 text-[17px] font-medium leading-8 text-gray-600">
+              <p className="mt-6 text-[17px] font-medium leading-8 text-[#4a4a4a]">
                 FlashFire gives you a complete view of your job search by tracking applications,
                 interviews, response rates, and recruiter activity so you can make smarter decisions
                 and improve your interview chances.
@@ -386,7 +386,7 @@ export default function DashboardAnalyticsPage() {
                 <button
                   {...getButtonProps()}
                   onClick={handleGetMeInterview}
-                  className="inline-flex h-[52px] items-center justify-center gap-2 rounded-xl bg-[#ff4c00] px-7 text-[14px] font-bold text-white shadow-[0_3px_0_black] transition hover:opacity-90"
+                  className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 >
                   Track My Job Search
                   <ArrowRight size={14} />
@@ -394,7 +394,7 @@ export default function DashboardAnalyticsPage() {
                 <button
                   type="button"
                   onClick={handleHowItWorks}
-                  className="inline-flex h-[52px] items-center justify-center rounded-xl border border-gray-200 bg-white px-6 text-[14px] font-bold text-gray-700 transition hover:bg-gray-50"
+                  className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
                 >
                   See How It Works
                 </button>
@@ -403,34 +403,34 @@ export default function DashboardAnalyticsPage() {
 
             {/* Dashboard mockup card */}
             <div className="flex justify-center lg:justify-end">
-              <div className="w-full max-w-[440px] overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
-                <div className="border-b bg-gray-50 px-6 py-5">
+              <div className="w-full max-w-[440px] overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white">
+                <div className="border-b border-[#f3eeea] px-6 py-5">
                   <p className="text-base font-semibold text-black">Your Job Search — At a Glance</p>
-                  <p className="mt-1 text-sm text-gray-500">Updated automatically as you apply.</p>
+                  <p className="mt-1 text-sm text-[#4a4a4a]">Updated automatically as you apply.</p>
                 </div>
-                <div className="grid grid-cols-2 gap-4 border-b px-6 py-6">
+                <div className="grid grid-cols-2 gap-4 border-b border-[#f3eeea] px-6 py-6">
                   {[
                     { label: "Applications", value: "128", icon: <Send size={16} /> },
                     { label: "Interviews", value: "14", icon: <Users size={16} /> },
                     { label: "Response Rate", value: "34%", icon: <TrendingUpIcon /> },
                     { label: "Interview Rate", value: "11%", icon: <Target size={16} /> },
                   ].map((stat) => (
-                    <div key={stat.label} className="rounded-2xl bg-[#fff7f3] p-4">
-                      <div className="flex items-center gap-2 text-[#ff4c00]">
+                    <div key={stat.label} className="rounded-[24px] bg-[#fff7f3] p-4">
+                      <div className="flex items-center gap-2 text-[#ff5a1f]">
                         {stat.icon}
                         <span className="text-[11px] font-bold uppercase tracking-wide">{stat.label}</span>
                       </div>
-                      <p className="mt-2 text-2xl font-extrabold text-black">{stat.value}</p>
+                      <p className="mt-2 text-2xl font-bold text-black">{stat.value}</p>
                     </div>
                   ))}
                 </div>
                 <div className="flex items-end gap-2 px-6 py-6">
                   {[40, 65, 50, 80, 60, 95, 70].map((h, i) => (
-                    <div key={i} className="flex-1 rounded-t-md bg-gradient-to-t from-[#ff4c00] to-[#ff7a33]" style={{ height: `${h}px` }} />
+                    <div key={i} className="flex-1 rounded-t-md bg-gradient-to-t from-[#ff5a1f] to-[#ff7a33]" style={{ height: `${h}px` }} />
                   ))}
                 </div>
-                <div className="border-t bg-[#fffaf6] px-6 py-4 text-sm text-gray-600">
-                  <BarChart3 className="mr-2 inline text-[#ff4c00]" size={16} />
+                <div className="border-t border-[#f3eeea] px-6 py-4 text-sm text-[#4a4a4a]">
+                  <BarChart3 className="mr-2 inline text-[#ff5a1f]" size={16} />
                   Response rate up 9% this month
                 </div>
               </div>
@@ -439,36 +439,36 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= FEATURES: bento grid ================= */}
-        <section className="px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1100px]">
             <div className="mb-14 max-w-[640px]">
-              <h2 className="text-[32px] font-extrabold leading-[1.1] text-black sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Everything You Need to Measure Your Job Search
               </h2>
-              <p className="mt-5 text-[17px] font-medium leading-8 text-gray-600">
+              <p className="mt-5 text-[17px] font-medium leading-8 text-[#4a4a4a]">
                 Monitor every application, interview, recruiter interaction, and response so you
                 always know what&apos;s working and where to improve.
               </p>
             </div>
 
             <div className="grid gap-5">
-              <article className="rounded-3xl border border-[#ff4c00]/20 bg-[#fff7f3] p-8 sm:flex sm:items-start sm:gap-8">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#ff4c00] text-white">
+              <article className="rounded-[24px] border border-[#ff5a1f]/20 bg-[#fff7f3] p-8 sm:flex sm:items-start sm:gap-8">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[24px] bg-[#ff5a1f] text-white">
                   <CheckCircle size={22} strokeWidth={2.5} />
                 </span>
                 <div className="mt-6 sm:mt-0">
                   <h3 className="text-xl font-bold text-black">{featureCards[0].title}</h3>
-                  <p className="mt-3 max-w-[560px] text-[15px] leading-7 text-gray-600">{featureCards[0].desc}</p>
+                  <p className="mt-3 max-w-[560px] text-[15px] leading-7 text-[#4a4a4a]">{featureCards[0].desc}</p>
                 </div>
               </article>
               <div className="grid gap-5 sm:grid-cols-2">
                 {featureCards.slice(1).map((item) => (
-                  <article key={item.title} className="rounded-3xl border border-gray-200 bg-white p-8 shadow-sm">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#fff0e8] text-[#ff4c00]">
+                  <article key={item.title} className="rounded-[24px] border border-[#f3eeea] bg-white p-8">
+                    <span className="flex h-12 w-12 items-center justify-center rounded-[24px] bg-[#fff0e8] text-[#ff5a1f]">
                       <CheckCircle size={20} strokeWidth={2.5} />
                     </span>
                     <h3 className="mt-6 text-lg font-bold text-black">{item.title}</h3>
-                    <p className="mt-3 text-[14px] leading-7 text-gray-600">{item.desc}</p>
+                    <p className="mt-3 text-[14px] leading-7 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 ))}
               </div>
@@ -477,13 +477,13 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= BENEFITS: numbered list rows ================= */}
-        <section className="bg-[#fffaf6] px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1100px] gap-14 lg:grid-cols-[380px_1fr] lg:items-start">
             <div>
-              <h2 className="text-[32px] font-extrabold leading-[1.15] text-black sm:text-[40px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Turn Job Search Data Into Better Decisions
               </h2>
-              <p className="mt-6 text-[16px] font-medium leading-8 text-gray-600">
+              <p className="mt-6 text-[16px] font-medium leading-8 text-[#4a4a4a]">
                 Stop guessing what works. Use real job search insights to refine your strategy and
                 increase your chances of getting interviews.
               </p>
@@ -491,13 +491,13 @@ export default function DashboardAnalyticsPage() {
 
             <div className="space-y-4">
               {benefitCards.map((item, index) => (
-                <div key={item.title} className="flex items-start gap-5 rounded-2xl bg-white p-6 shadow-sm">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ff4c00]/10 text-sm font-extrabold text-[#ff4c00]">
+                <div key={item.title} className="flex items-start gap-5 rounded-[24px] bg-white p-6">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f]/10 text-sm font-bold text-[#ff5a1f]">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <div>
                     <h3 className="text-[16px] font-bold text-black">{item.title}</h3>
-                    <p className="mt-1.5 text-[14px] leading-6 text-gray-600">{item.desc}</p>
+                    <p className="mt-1.5 text-[14px] leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -506,13 +506,13 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= AUDIENCE: pill chip grid ================= */}
-        <section className="px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1100px]">
             <div className="mb-12 text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.1] text-black sm:text-[34px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Who Benefits From Job Search Analytics?
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Whether you&apos;re applying to ten jobs or hundreds, FlashFire helps you
                 understand your progress and improve your job search with real insights.
               </p>
@@ -522,14 +522,14 @@ export default function DashboardAnalyticsPage() {
               {audienceCards.map((item) => (
                 <div
                   key={item.title}
-                  className="flex items-start gap-4 rounded-2xl border border-gray-200 p-5 transition hover:border-[#ff4c00]/40 hover:bg-[#fff7f3]"
+                  className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] p-5 transition hover:border-[#ff5a1f]/40 hover:bg-[#fff7f3]"
                 >
-                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#ff4c00]/10 text-[#ff4c00]">
+                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/10 text-[#ff5a1f]">
                     <CheckCircle size={15} strokeWidth={3} />
                   </span>
                   <div>
                     <p className="text-[14px] font-bold leading-6 text-black">{item.title}</p>
-                    <p className="mt-1 text-[13px] leading-6 text-gray-600">{item.desc}</p>
+                    <p className="mt-1 text-[13px] leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -538,27 +538,27 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= HOW IT WORKS: horizontal stepper ================= */}
-        <section id="how-it-works" className="bg-[#fff7f3] px-4 py-20 sm:py-28">
+        <section id="how-it-works" className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1100px]">
             <div className="mb-16 text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.12] text-black sm:text-[36px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Improve Your Job Search in 4 Simple Steps
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Track your progress, understand your results, and continuously improve every
                 stage of your job search.
               </p>
             </div>
 
             <div className="relative grid gap-10 md:grid-cols-4">
-              <div className="absolute left-0 right-0 top-5 hidden h-px bg-[#ff4c00]/25 md:block" />
+              <div className="absolute left-0 right-0 top-5 hidden h-px bg-[#ff5a1f]/25 md:block" />
               {steps.map((step) => (
                 <div key={step.title} className="relative flex flex-col items-start">
-                  <span className="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#ff4c00] text-[13px] font-extrabold text-white">
+                  <span className="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#ff5a1f] text-[13px] font-bold text-white">
                     {step.number}
                   </span>
-                  <h3 className="mt-5 text-[15px] font-extrabold leading-tight text-black">{step.title}</h3>
-                  <p className="mt-3 text-[13px] leading-6 text-gray-600">{step.desc}</p>
+                  <h3 className="mt-5 text-[15px] font-bold leading-tight text-black">{step.title}</h3>
+                  <p className="mt-3 text-[13px] leading-6 text-[#4a4a4a]">{step.desc}</p>
                 </div>
               ))}
             </div>
@@ -566,16 +566,16 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= COMPARISON: side-by-side checklists ================= */}
-        <section className="px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1000px]">
             <div className="mb-12 text-center">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#ff4c00]/20 bg-[#fff0e8] px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 Comparison
               </span>
-              <h2 className="mt-5 text-[26px] font-extrabold leading-tight text-black sm:text-[32px]">
+              <h2 className="mt-5 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Job Search Analytics Beats Tracking Applications in Spreadsheets
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Spreadsheets help you record applications. FlashFire helps you understand what&apos;s
                 actually working.
               </p>
@@ -583,23 +583,23 @@ export default function DashboardAnalyticsPage() {
 
             <div className="relative grid gap-6 sm:grid-cols-2">
               <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 sm:flex">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-[11px] font-extrabold uppercase tracking-wide text-gray-400 shadow-md">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[11px] font-bold uppercase tracking-wide text-gray-400">
                   vs
                 </span>
               </div>
 
-              <div className="rounded-3xl border border-gray-200 bg-white p-7 shadow-sm transition-shadow duration-300 hover:shadow-md sm:p-8">
+              <div className="rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-400">
                     <XCircle size={17} />
                   </span>
-                  <h3 className="text-sm font-extrabold uppercase tracking-wide text-gray-400">Spreadsheet</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-gray-400">Spreadsheet</h3>
                 </div>
                 <ul>
                   {comparisonRows.map((row) => (
                     <li
                       key={row.spreadsheet}
-                      className="flex items-center gap-3 border-b border-gray-100 py-3.5 text-[14px] font-medium text-gray-500 last:border-0"
+                      className="flex items-center gap-3 border-b border-[#f3eeea] py-3.5 text-[14px] font-medium text-[#4a4a4a] last:border-0"
                     >
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
                         <XCircle size={14} className="text-gray-400" />
@@ -610,21 +610,21 @@ export default function DashboardAnalyticsPage() {
                 </ul>
               </div>
 
-              <div className="relative overflow-hidden rounded-3xl border-2 border-[#ff4c00]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 shadow-[0_10px_30px_rgba(255,76,0,0.08)] transition-shadow duration-300 hover:shadow-[0_14px_40px_rgba(255,76,0,0.14)] sm:p-8">
+              <div className="relative overflow-hidden rounded-[24px] border-2 border-[#ff5a1f]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff4c00] text-white shadow-sm">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f] text-white">
                     <CheckCircle size={17} />
                   </span>
-                  <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#ff4c00]">FlashFire</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-[#ff5a1f]">FlashFire</h3>
                 </div>
                 <ul>
                   {comparisonRows.map((row) => (
                     <li
                       key={row.flashfire}
-                      className="flex items-center gap-3 border-b border-[#ff4c00]/10 py-3.5 text-[14px] font-extrabold text-black last:border-0"
+                      className="flex items-center gap-3 border-b border-[#ff5a1f]/10 py-3.5 text-[14px] font-bold text-black last:border-0"
                     >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff4c00]/15">
-                        <CheckCircle size={14} className="text-[#ff4c00]" />
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/15">
+                        <CheckCircle size={14} className="text-[#ff5a1f]" />
                       </span>
                       {row.flashfire}
                     </li>
@@ -636,16 +636,16 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= PROBLEM: side-by-side checklists ================= */}
-        <section className="bg-[#fffaf6] px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1000px]">
             <div className="mb-12 text-center">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#ff4c00]/20 bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 The Problem
               </span>
-              <h2 className="mt-5 text-[26px] font-extrabold leading-tight text-black sm:text-[32px]">
+              <h2 className="mt-5 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Most Job Seekers Don&apos;t Know What&apos;s Working
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Many job seekers send dozens of applications without understanding why some
                 receive interviews while others don&apos;t.
               </p>
@@ -653,23 +653,23 @@ export default function DashboardAnalyticsPage() {
 
             <div className="relative grid gap-6 sm:grid-cols-2">
               <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 sm:flex">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-gray-200 bg-white text-[11px] font-extrabold uppercase tracking-wide text-gray-400 shadow-md">
+                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[11px] font-bold uppercase tracking-wide text-gray-400">
                   vs
                 </span>
               </div>
 
-              <div className="rounded-3xl border border-gray-200 bg-white p-7 shadow-sm transition-shadow duration-300 hover:shadow-md sm:p-8">
+              <div className="rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
                   <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-400">
                     <XCircle size={17} />
                   </span>
-                  <h3 className="text-sm font-extrabold uppercase tracking-wide text-gray-400">Without FlashFire</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-gray-400">Without FlashFire</h3>
                 </div>
                 <ul>
                   {problemRows.map((row) => (
                     <li
                       key={row.without}
-                      className="flex items-center gap-3 border-b border-gray-100 py-3.5 text-[14px] font-medium text-gray-500 last:border-0"
+                      className="flex items-center gap-3 border-b border-[#f3eeea] py-3.5 text-[14px] font-medium text-[#4a4a4a] last:border-0"
                     >
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
                         <XCircle size={14} className="text-gray-400" />
@@ -680,21 +680,21 @@ export default function DashboardAnalyticsPage() {
                 </ul>
               </div>
 
-              <div className="relative overflow-hidden rounded-3xl border-2 border-[#ff4c00]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 shadow-[0_10px_30px_rgba(255,76,0,0.08)] transition-shadow duration-300 hover:shadow-[0_14px_40px_rgba(255,76,0,0.14)] sm:p-8">
+              <div className="relative overflow-hidden rounded-[24px] border-2 border-[#ff5a1f]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
                 <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff4c00] text-white shadow-sm">
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f] text-white">
                     <CheckCircle size={17} />
                   </span>
-                  <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#ff4c00]">With FlashFire</h3>
+                  <h3 className="text-sm font-bold uppercase tracking-wide text-[#ff5a1f]">With FlashFire</h3>
                 </div>
                 <ul>
                   {problemRows.map((row) => (
                     <li
                       key={row.withFlashfire}
-                      className="flex items-center gap-3 border-b border-[#ff4c00]/10 py-3.5 text-[14px] font-extrabold text-black last:border-0"
+                      className="flex items-center gap-3 border-b border-[#ff5a1f]/10 py-3.5 text-[14px] font-bold text-black last:border-0"
                     >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff4c00]/15">
-                        <CheckCircle size={14} className="text-[#ff4c00]" />
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/15">
+                        <CheckCircle size={14} className="text-[#ff5a1f]" />
                       </span>
                       {row.withFlashfire}
                     </li>
@@ -706,25 +706,25 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= RESULT METRICS: stat strip ================= */}
-        <section className="px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1100px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[32px] font-extrabold leading-[1.1] text-black sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 See Your Job Search Progress Clearly
               </h2>
-              <p className="mx-auto mt-5 max-w-[720px] text-[17px] font-medium leading-8 text-gray-600">
+              <p className="mx-auto mt-5 max-w-[720px] text-[17px] font-medium leading-8 text-[#4a4a4a]">
                 Track meaningful metrics that help you improve your job search instead of simply
                 counting applications.
               </p>
             </div>
 
-            <div className="grid grid-cols-2 divide-x divide-y divide-gray-200 overflow-hidden rounded-3xl border border-gray-200 lg:grid-cols-4 lg:divide-y-0">
+            <div className="grid grid-cols-2 divide-x divide-y divide-gray-200 overflow-hidden rounded-[24px] border border-[#f3eeea] lg:grid-cols-4 lg:divide-y-0">
               {resultMetrics.map((label) => (
                 <div key={label} className="flex flex-col items-center justify-center gap-3 bg-white px-4 py-10 text-center">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#ff4c00]/10 text-[#ff4c00]">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-[24px] bg-[#ff5a1f]/10 text-[#ff5a1f]">
                     <CheckCircle size={19} strokeWidth={3} />
                   </span>
-                  <p className="text-[15px] font-extrabold leading-6 text-black">{label}</p>
+                  <p className="text-[15px] font-bold leading-6 text-black">{label}</p>
                 </div>
               ))}
             </div>
@@ -732,39 +732,39 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= DESIGNED FOR: accordion with connecting spine ================= */}
-        <section className="bg-[#fff7f3] px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1100px] gap-12 lg:grid-cols-[380px_1fr] lg:items-start">
             <div>
-              <h2 className="max-w-[390px] text-[30px] font-extrabold leading-[1.3] text-black sm:text-[34px]">
+              <h2 className="max-w-[390px] text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Designed for Job Seekers Who Want Measurable Progress
               </h2>
-              <p className="mt-6 max-w-[390px] text-[14px] leading-7 text-gray-600">
+              <p className="mt-6 max-w-[390px] text-[14px] leading-7 text-[#4a4a4a]">
                 FlashFire&apos;s job search analytics dashboard is built for candidates who want
                 visibility into their job application tracking and real improvement in interview
                 outcomes.
               </p>
-              <p className="mt-5 max-w-[390px] text-[14px] leading-7 text-gray-600">
+              <p className="mt-5 max-w-[390px] text-[14px] leading-7 text-[#4a4a4a]">
                 Instead of guessing, you see clear signals - what converts, what doesn&apos;t, and
                 where to focus next.
               </p>
             </div>
 
             <div className="relative space-y-4">
-              <div className="pointer-events-none absolute left-4 top-2 bottom-2 w-px bg-[#ff4c00]/25" />
+              <div className="pointer-events-none absolute left-4 top-2 bottom-2 w-px bg-[#ff5a1f]/25" />
               {designedFor.map((item, index) => {
                 const isOpen = activeDesignedForIndex === index;
                 return (
                   <div key={item.number} className="flex items-start gap-4">
                     <span
-                      className={`relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[13px] font-extrabold ${
-                        isOpen ? "bg-[#ff4c00] text-white" : "bg-white text-[#ff4c00] ring-1 ring-[#ff4c00]/30"
+                      className={`relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[13px] font-bold ${
+                        isOpen ? "bg-[#ff5a1f] text-white" : "bg-white text-[#ff5a1f] ring-1 ring-[#ff5a1f]/30"
                       }`}
                     >
                       {item.number}
                     </span>
                     <article
-                      className={`min-w-0 flex-1 overflow-hidden rounded-2xl border transition-all duration-300 ${
-                        isOpen ? "border-[#ff4c00]/30 bg-white shadow-md" : "border-gray-200 bg-white hover:border-[#ff4c00]/30"
+                      className={`min-w-0 flex-1 overflow-hidden rounded-[24px] border transition-all duration-300 ${
+                        isOpen ? "border-[#ff5a1f]/30 bg-white " : "border-[#f3eeea] bg-white hover:border-[#ff5a1f]/30"
                       }`}
                     >
                       <button
@@ -773,13 +773,13 @@ export default function DashboardAnalyticsPage() {
                         onClick={() => handleDesignedForToggle(index)}
                         className="flex min-h-[48px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-black"
                       >
-                        <span className="text-[14px] font-extrabold leading-tight">{item.title}</span>
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-gray-200 text-[18px] leading-none text-gray-500">
+                        <span className="text-[14px] font-bold leading-tight">{item.title}</span>
+                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#f3eeea] text-[18px] leading-none text-[#4a4a4a]">
                           {isOpen ? "-" : "+"}
                         </span>
                       </button>
                       {isOpen && (
-                        <p className="px-5 pb-5 text-[13px] leading-6 text-gray-600">{item.desc}</p>
+                        <p className="px-5 pb-5 text-[13px] leading-6 text-[#4a4a4a]">{item.desc}</p>
                       )}
                     </article>
                   </div>
@@ -790,22 +790,22 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= CTA ================= */}
-        <section className="px-4 py-20 sm:py-28">
+        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-[1100px]">
-            <div className="relative overflow-hidden rounded-[40px] bg-[#fff1ea] px-8 py-16 text-center shadow-[0_10px_40px_rgba(0,0,0,0.06)] md:px-16 md:py-20">
-              <div className="absolute -top-20 -left-20 h-72 w-72 rounded-full bg-[#ff4c00]/10 blur-3xl" />
-              <div className="absolute -bottom-20 -right-20 h-72 w-72 rounded-full bg-[#ff4c00]/10 blur-3xl" />
-              <h2 className="relative text-[28px] font-extrabold leading-[1.15] text-black sm:text-[40px]">
-                Ready to Improve Your <span className="text-[#ff4c00]">Job Search?</span>
+            <div className="relative overflow-hidden rounded-[40px] bg-[#fff1ea] px-8 py-16 text-center md:px-16 md:py-20">
+              <div className="absolute -top-20 -left-20 h-72 w-72 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
+              <div className="absolute -bottom-20 -right-20 h-72 w-72 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
+              <h2 className="relative text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+                Ready to Improve Your <span className="text-[#ff5a1f]">Job Search?</span>
               </h2>
-              <p className="relative mx-auto mt-5 max-w-[560px] text-[15px] leading-7 text-gray-600">
+              <p className="relative mx-auto mt-5 max-w-[560px] text-[15px] leading-7 text-[#4a4a4a]">
                 Track your applications, measure your progress, and use real insights to make every
                 job application more effective.
               </p>
               <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="relative mt-9 inline-flex h-[52px] items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-8 text-[14px] font-bold text-white shadow-[0_4px_0_black] transition-all duration-200 hover:-translate-y-0.5"
+                className="relative mt-9 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
               >
                 Track My Job Search
                 <ArrowRight size={16} />

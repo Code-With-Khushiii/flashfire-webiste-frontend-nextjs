@@ -193,13 +193,13 @@ export default function JobApplicationAutomationPage() {
     return (
       <>
         <Navbar />
-        <main className="min-h-screen bg-white text-[#0f172a] font-['Space_Grotesk',sans-serif]">
-          <section className="min-h-[100vh] flex items-center bg-[#fff6f4]">
+        <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+          <section className="min-h-[100vh] flex items-center bg-[#fffefd]">
             <div className="mx-auto max-w-6xl px-6 text-center">
-              <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-[#0b0b0b] leading-tight">
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 You're not competing with people.
                 <br />
-                <span className="text-[#ff4c00]">You're competing with AI.</span>
+                <span className="text-[#ff5a1f]">You're competing with AI.</span>
               </h1>
             </div>
           </section>
@@ -274,18 +274,18 @@ export default function JobApplicationAutomationPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <Navbar />
-      <main className="min-h-screen bg-white text-[#0f172a] font-['Space_Grotesk',sans-serif]">
+      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero */}
-        <section className="min-h-[95vh] -mt-20 flex items-center bg-[#fff6f4]">
+        <section className="min-h-[95vh] -mt-20 flex items-center bg-[#fffefd]">
           <div className="mx-auto max-w-6xl px-6 text-center">
 
-            <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold text-[#0b0b0b] leading-tight">
+            <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
               You're not competing with people.
               <br />
-              <span className="text-[#ff4c00]">You're competing with AI.</span>
+              <span className="text-[#ff5a1f]">You're competing with AI.</span>
             </h1>
 
-            <p className="mt-6 text-lg text-[#6b7280] max-w-3xl mx-auto">
+            <p className="mt-6 text-lg text-[#4a4a4a] max-w-3xl mx-auto">
               Roles get hundreds of applications in minutes.
               AI applies first, tailors better, and never gets tired.
               Flashfire keeps you ahead.
@@ -295,7 +295,7 @@ export default function JobApplicationAutomationPage() {
               <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="bg-white border-2 border-black px-6 sm:px-8 py-3 sm:py-4 font-bold text-black text-base sm:text-lg hover:bg-[#f9e8e0] transition-colors rounded-lg inline-flex items-center justify-center"
+                className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
               >
                 Get Me Interview →
@@ -311,7 +311,7 @@ export default function JobApplicationAutomationPage() {
               ].map((item) => (
                 <div
                   key={item}
-                  className="bg-black border-2 border-white rounded-lg px-6 py-4 font-semibold text-white"
+                  className="bg-white border border-[#f3eeea] rounded-[24px] px-6 py-4 font-semibold text-[#0b0b0b]"
                 >
                   {item}
                 </div>
@@ -321,14 +321,14 @@ export default function JobApplicationAutomationPage() {
         </section>
 
         {/* ================= AI JOB HUNTER IN ACTION ================= */}
-        <section id="how-it-works" className="py-28 bg-[#fff6f4]">
+        <section id="how-it-works" className="py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-7xl px-6">
 
             <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#0b0b0b]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Flashfire AI Job Automation Platform, Working 24/7 for You
               </h2>
-              <p className="mt-4 text-lg text-[#6b7280] max-w-3xl mx-auto">
+              <p className="mt-4 text-lg text-[#4a4a4a] max-w-3xl mx-auto">
                 While others manually apply and wait, your AI scans, applies,
                 and optimizes continuously — without burnout. We also send follow-up emails to recruiters on your behalf, so your application doesn&apos;t sit unread.
               </p>
@@ -351,13 +351,13 @@ export default function JobApplicationAutomationPage() {
               ].map((item) => (
                 <div
                   key={item.title}
-                  className="bg-white border border-[#ffd7c4] rounded-2xl p-8 shadow-sm hover:shadow-md transition"
+                  className="bg-white border border-[#ffd7c4] rounded-[24px] p-8 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] transition"
                 >
-                  <div className="w-10 h-1.5 bg-[#ff4c00] rounded-full mb-4" />
+                  <div className="w-10 h-1.5 bg-[#ff5a1f] rounded-full mb-4" />
                   <h3 className="text-xl font-bold text-[#0b0b0b] mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-[#6b7280] leading-relaxed">
+                  <p className="text-[#4a4a4a] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -368,27 +368,27 @@ export default function JobApplicationAutomationPage() {
 
 
         {/* ================= BEFORE/AFTER COMPARISON ================= */}
-        <section className="py-28 bg-white">
+        <section className="py-28 bg-[#fffefd]">
           <div className="mx-auto max-w-7xl px-6">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#0b0b0b] mb-4">
+              <h2 className="mb-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Manual Job Search vs Flashfire Automated Job Application System
               </h2>
-              <p className="text-lg text-[#6b7280] max-w-2xl mx-auto">
+              <p className="text-lg text-[#4a4a4a] max-w-2xl mx-auto">
                 See the difference Flashfire makes in your job search journey
               </p>
             </div>
             <div className="w-full overflow-x-auto -mx-4 sm:mx-0 px-4 sm:px-0">
-              <div className="max-w-6xl mx-auto bg-white rounded-xl md:rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+              <div className="max-w-6xl mx-auto bg-white rounded-xl md:rounded-[24px] border border-[#f3eeea] overflow-hidden">
                 <table className="w-full border-collapse text-left">
                   <thead>
                     <tr className="bg-gray-100">
-                      <th className="py-2 md:py-5 px-2 md:px-6 text-left text-[10px] sm:text-xs md:text-sm font-medium text-gray-600 w-[50%] sm:w-auto" />
-                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-[#ff4c00] border-l border-gray-200 whitespace-nowrap">
+                      <th className="py-2 md:py-5 px-2 md:px-6 text-left text-[10px] sm:text-xs md:text-sm font-medium text-[#4a4a4a] w-[50%] sm:w-auto" />
+                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-[#ff5a1f] border-l border-[#f3eeea] whitespace-nowrap">
                         <span className="hidden sm:inline">Before FLASHFIRE</span>
                         <span className="sm:hidden">Before</span>
                       </th>
-                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-green-600 border-l border-gray-200 whitespace-nowrap">
+                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-green-600 border-l border-[#f3eeea] whitespace-nowrap">
                         <span className="hidden sm:inline">After FLASHFIRE</span>
                         <span className="sm:hidden">After</span>
                       </th>
@@ -421,21 +421,21 @@ export default function JobApplicationAutomationPage() {
                         caption: "Higher interview conversion rates within weeks",
                       },
                     ].map((item, index) => (
-                      <tr key={index} className="border-t border-gray-200">
+                      <tr key={index} className="border-t border-[#f3eeea]">
                         <td className="py-2 md:py-5 px-2 md:px-6">
-                          <div className="text-[11px] sm:text-sm md:text-base font-semibold text-gray-900 leading-tight">
+                          <div className="text-[11px] sm:text-sm md:text-base font-semibold text-[#0b0b0b] leading-tight">
                             {item.title}
                           </div>
-                          <div className="mt-0.5 sm:mt-1 text-[9px] sm:text-xs md:text-sm text-gray-500 leading-snug">
+                          <div className="mt-0.5 sm:mt-1 text-[9px] sm:text-xs md:text-sm text-[#4a4a4a] leading-snug">
                             {item.caption}
                           </div>
                         </td>
-                        <td className="py-2 md:py-5 px-1.5 md:px-6 text-center border-l border-gray-200">
-                          <svg className="text-[#ff4c00] text-sm sm:text-lg md:text-xl mx-auto w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <td className="py-2 md:py-5 px-1.5 md:px-6 text-center border-l border-[#f3eeea]">
+                          <svg className="text-[#ff5a1f] text-sm sm:text-lg md:text-xl mx-auto w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 20 20">
                             <path fillRule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clipRule="evenodd" />
                           </svg>
                         </td>
-                        <td className="py-2 md:py-5 px-1.5 md:px-6 text-center border-l border-gray-200">
+                        <td className="py-2 md:py-5 px-1.5 md:px-6 text-center border-l border-[#f3eeea]">
                           <div className="w-5 h-5 sm:w-6 sm:h-6 md:w-7 md:h-7 mx-auto rounded-full bg-green-600 flex items-center justify-center">
                             <svg className="text-white text-[8px] sm:text-xs md:text-sm w-3 h-3 sm:w-4 sm:h-4" fill="currentColor" viewBox="0 0 20 20">
                               <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
@@ -448,7 +448,7 @@ export default function JobApplicationAutomationPage() {
                 </table>
               </div>
               <div className="mt-6 md:mt-12 text-center max-w-3xl mx-auto px-4">
-                <p className="text-xs sm:text-sm md:text-base sm:text-lg font-semibold text-gray-900">
+                <p className="text-xs sm:text-sm md:text-base sm:text-lg font-semibold text-[#0b0b0b]">
                   Stop applying blindly. Start getting interviews strategically.
                 </p>
               </div>
@@ -457,22 +457,22 @@ export default function JobApplicationAutomationPage() {
         </section>
         {/* ================= WHY JOB HUNTING BREAKS ================= */}
       
-<section className="py-32 bg-[#fff6f4]">
+<section className="py-32 bg-[#fffefd]">
   <div className="mx-auto max-w-7xl px-6">
 
     {/* SECTION HEADER */}
     <div className="text-center mb-20">
-      <span className="inline-block mb-4 text-sm font-semibold tracking-wider text-[#ff4c00]">
+      <span className="inline-block mb-4 text-sm font-semibold tracking-wider text-[#ff5a1f]">
         THE PROBLEM WITH MODERN JOB SEARCH
       </span>
 
-      <h2 className="text-4xl md:text-5xl font-extrabold text-[#0b0b0b]">
+      <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
         Why job hunting breaks down
         <br />
-        <span className="text-[#ff4c00]">and how AI fixes it</span>
+        <span className="text-[#ff5a1f]">and how AI fixes it</span>
       </h2>
 
-      <p className="mt-6 max-w-3xl mx-auto text-lg text-[#6b7280]">
+      <p className="mt-6 max-w-3xl mx-auto text-lg text-[#4a4a4a]">
         Effort alone no longer wins interviews.
         The market now rewards speed, relevance, and scale.
       </p>
@@ -486,7 +486,7 @@ export default function JobApplicationAutomationPage() {
 
       {/* LEFT — WHY IT FAILS */}
       <div>
-        <h3 className="text-xl font-extrabold text-[#0b0b0b] mb-8">
+        <h3 className="text-xl font-bold text-[#0b0b0b] mb-8">
           Why traditional job hunting fails
         </h3>
 
@@ -499,10 +499,10 @@ export default function JobApplicationAutomationPage() {
           ].map((item) => (
             <div
               key={item}
-              className="flex items-start gap-4 bg-white border border-[#e5e7eb] rounded-xl p-5"
+              className="flex items-start gap-4 bg-white border border-[#f3eeea] rounded-xl p-5"
             >
               <span className="mt-1 h-2.5 w-2.5 rounded-full bg-[#9ca3af]" />
-              <p className="text-[#374151] font-medium leading-relaxed">
+              <p className="text-[#4a4a4a] font-medium leading-relaxed">
                 {item}
               </p>
             </div>
@@ -512,7 +512,7 @@ export default function JobApplicationAutomationPage() {
 
       {/* RIGHT — AI SOLUTION */}
       <div>
-        <h3 className="text-xl font-extrabold text-[#0b0b0b] mb-8">
+        <h3 className="text-xl font-bold text-[#0b0b0b] mb-8">
           How AI changes the game
         </h3>
 
@@ -527,8 +527,8 @@ export default function JobApplicationAutomationPage() {
               key={item}
               className="flex items-start gap-4 bg-white border border-[#ffd7c4] rounded-xl p-5"
             >
-              <span className="mt-1 h-2.5 w-2.5 rounded-full bg-[#ff4c00]" />
-              <p className="text-[#374151] font-medium leading-relaxed">
+              <span className="mt-1 h-2.5 w-2.5 rounded-full bg-[#ff5a1f]" />
+              <p className="text-[#4a4a4a] font-medium leading-relaxed">
                 {item}
               </p>
             </div>

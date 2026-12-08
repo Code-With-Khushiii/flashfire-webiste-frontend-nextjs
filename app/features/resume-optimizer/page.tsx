@@ -35,16 +35,16 @@ type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
 
 const Button = ({ variant = "default", size = "md", className = "", ...props }: ButtonProps) => {
   const base =
-    "inline-flex items-center justify-center rounded-full font-medium transition shadow-sm focus:outline-none focus:ring-2 focus:ring-offset-1"
+    "inline-flex items-center justify-center rounded-full font-medium transition  focus:outline-none focus:ring-2 focus:ring-offset-1"
   const variants: Record<string, string> = {
-    default: "bg-[#ff4c00] text-white hover:bg-[#e24400] focus:ring-[#ff4c00]/80",
-    outline: "border border-[#ffb692] text-[#0f172a] hover:bg-[#fff2ea] focus:ring-[#ff4c00]/70",
+    default: "bg-[#ff5a1f] text-white hover:bg-[#dd4e16] focus:ring-[#ff5a1f]/80",
+    outline: "border border-[#ffb692] text-[#0b0b0b] hover:bg-[#fff2ea] focus:ring-[#ff5a1f]/70",
   }
   const sizes: Record<string, string> = {
     md: "px-4 py-2 text-sm",
     lg: "px-5 py-3 text-base",
   }
-  return <button className={`${base} ${variants[variant]} ${sizes[size]} ${className}`} {...props} />
+  return <button className={`inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]`} {...props} />
 }
 
 const Badge = ({
@@ -58,8 +58,8 @@ const Badge = ({
 }) => {
   const styles =
     variant === "secondary"
-      ? "bg-[#fff2ea] text-[#0f172a] border border-[#ffd7c4]"
-      : "bg-[#ff4c00] text-white border border-[#ff4c00]"
+      ? "bg-[#fff2ea] text-[#0b0b0b] border border-[#ffd7c4]"
+      : "bg-white text-[#ff5a1f] border border-[#f3eeea] uppercase tracking-[0.08em] font-bold"
   return (
     <span className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold ${styles} ${className}`}>
       {children}
@@ -68,7 +68,7 @@ const Badge = ({
 }
 
 const Card = ({ className = "", children }: { className?: string; children: React.ReactNode }) => {
-  const baseClasses = "rounded-2xl border border-[#ffd7c4] bg-white/95 shadow-[0_10px_30px_rgba(255,76,0,0.08)] backdrop-blur-sm transition hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(255,76,0,0.12)]";
+  const baseClasses = "rounded-[24px] border border-[#ffd7c4] bg-white/95  backdrop-blur-sm transition hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]";
   const finalClassName = className ? `${baseClasses} ${className}`.trim() : baseClasses;
   return (
     <div className={finalClassName}>
@@ -86,11 +86,11 @@ const CardContent = ({ className = "", children }: { className?: string; childre
 )
 
 const CardTitle = ({ className = "", children }: { className?: string; children: React.ReactNode }) => (
-  <h3 className={`font-semibold text-lg text-[#0f172a] ${className}`}>{children}</h3>
+  <h3 className={`font-semibold text-lg text-[#0b0b0b] ${className}`}>{children}</h3>
 )
 
 const CardDescription = ({ className = "", children }: { className?: string; children: React.ReactNode }) => (
-  <p className={`text-sm text-[#4b5563] ${className}`}>{children}</p>
+  <p className={`text-sm text-[#4a4a4a] ${className}`}>{children}</p>
 )
 
 export default function Page() {
@@ -374,9 +374,9 @@ export default function Page() {
       />
       <Navbar />
 
-      <main className="min-h-screen bg-[#fff7f2] text-[#0f172a]">
+      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-[#fffaf7]">
+        <section className="relative overflow-hidden bg-[#fffefd]">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_15%,rgba(255,76,0,0.12),transparent_45%)]" />
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_65%,rgba(255,182,146,0.22),transparent_50%)]" />
 
@@ -385,17 +385,17 @@ export default function Page() {
               {/* Left Column */}
               <div className="space-y-8">
                 <div className="inline-flex">
-                  <Badge className="bg-primary/10 text-primary border-primary/20 hover:bg-primary/20">
+                  <Badge className="">
                     <Sparkles className="size-3 mr-1" />
                     Free ATS Resume Optimizer
                   </Badge>
                 </div>
 
                 <div className="space-y-4">
-                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance">
-                    Get Your Resume <span className="text-primary">ATS-Ready</span> in Minutes
+                  <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
+                    Get Your Resume <span className="text-[#ff5a1f]">ATS-Ready</span> in Minutes
                   </h1>
-                  <p className="text-lg sm:text-xl text-[#374151] text-pretty leading-relaxed">
+                  <p className="text-lg sm:text-xl text-[#4a4a4a] text-pretty leading-relaxed">
                     We optimize your base resume for each and every role and job description, ensuring it's perfectly tailored to pass ATS filters and land more interviews.
                   </p>
                 </div>
@@ -404,7 +404,7 @@ export default function Page() {
                   <button
                     {...getButtonProps()}
                     onClick={handleGetMeInterview}
-                    className="bg-white border-2 border-black px-6 sm:px-8 py-3 sm:py-4 font-bold text-black text-base sm:text-lg hover:bg-[#f9e8e0] transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+                    className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                     style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
                   >
                     Get Me Interview →
@@ -412,7 +412,7 @@ export default function Page() {
                   <button
                   onClick={handleHowItWorks}
                   
-                    className="  border-2 border-[#ff4c00] text-[#ff4c00] bg-transparent hover:bg-[#fff2ea] px-6 sm:px-8 py-3 sm:py-4 font-semibold text-base sm:text-lg transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+                    className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
                   >
                     How It Works
                   </button>
@@ -420,11 +420,11 @@ export default function Page() {
 
                 <div className="flex items-center gap-6 pt-2 flex-wrap">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-5 text-primary" />
+                    <CheckCircle className="size-5 text-[#ff5a1f]" />
                     <span className="text-sm font-medium">No signup required</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Shield className="size-5 text-primary" />
+                    <Shield className="size-5 text-[#ff5a1f]" />
                     <span className="text-sm font-medium">100% secure</span>
                   </div>
                 </div>
@@ -433,12 +433,12 @@ export default function Page() {
               {/* Right Column - Score Preview Card */}
               <div className="relative">
                 <div className="absolute inset-0 bg-primary/10 blur-3xl rounded-full translate-y-8" />
-                <Card className="relative shadow-xl border-2">
+                <Card className="relative border-2">
                   <CardHeader className="bg-[#fff4ec] border-b border-[#ffd7c4]">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center gap-3">
-                        <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center">
-                          <BarChart className="size-6 text-primary" />
+                        <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center">
+                          <BarChart className="size-6 text-[#ff5a1f]" />
                         </div>
                         <div>
                           <CardTitle className="text-xl">Resume Strength</CardTitle>
@@ -446,8 +446,8 @@ export default function Page() {
                         </div>
                       </div>
                       <div className="text-right">
-                        <p className="text-xs font-medium text-[#374151] uppercase tracking-wider">Score</p>
-                        <p className="text-4xl font-bold text-primary">{score}</p>
+                        <p className="text-xs font-medium text-[#4a4a4a] uppercase tracking-wider">Score</p>
+                        <p className="text-4xl font-bold text-[#ff5a1f]">{score}</p>
                       </div>
                     </div>
                   </CardHeader>
@@ -456,7 +456,7 @@ export default function Page() {
                     <div>
                       <div className="flex items-center justify-between mb-3">
                         <p className="text-sm font-semibold">ATS Compatibility</p>
-                        <p className="text-sm font-medium text-primary">{score}%</p>
+                        <p className="text-sm font-medium text-[#ff5a1f]">{score}%</p>
                       </div>
                       <div className="h-2 bg-[#ffe9dd] rounded-full overflow-hidden">
                         <div
@@ -473,7 +473,7 @@ export default function Page() {
                           (item) => (
                             <div key={item} className="flex items-center gap-2 text-sm">
                               <CheckCircle className="size-4 text-emerald-500 shrink-0" />
-                              <span className="text-[#374151]">{item}</span>
+                              <span className="text-[#4a4a4a]">{item}</span>
                             </div>
                           ),
                         )}
@@ -483,7 +483,7 @@ export default function Page() {
                         <CardHeader className="pb-3">
                           <CardTitle className="text-sm">Improvements</CardTitle>
                         </CardHeader>
-                        <CardContent className="space-y-2 text-xs text-[#374151]">
+                        <CardContent className="space-y-2 text-xs text-[#4a4a4a]">
                           <div className="flex items-start gap-2">
                             <AlertCircle className="size-3 text-amber-500 shrink-0 mt-0.5" />
                             <span>Add industry keywords</span>
@@ -503,7 +503,7 @@ export default function Page() {
                 </Card>
 
                 <div className="absolute -bottom-4 -left-4 hidden lg:block">
-                  <Badge className="bg-primary text-primary-foreground shadow-lg px-4 py-2 text-sm">
+                  <Badge className="bg-primary text-primary-foreground px-4 py-2 text-sm">
                     <Zap className="size-3 mr-1" />
                     ATS-ready in minutes
                   </Badge>
@@ -514,13 +514,13 @@ export default function Page() {
         </section>
 
         {/* Features Section */}
-        <section id="features" className="py-18 sm:py-24">
+        <section id="features" className="py-18 sm:py-24 bg-[#fffefd]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center space-y-4 mb-16">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">
-                Why Job Seekers Love Our Best Free <span className="text-primary">ATS Resume Checker Tool</span>
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+                Why Job Seekers Love Our Best Free <span className="text-[#ff5a1f]">ATS Resume Checker Tool</span>
               </h2>
-              <p className="text-lg text-[#374151] max-w-2xl mx-auto text-balance">
+              <p className="text-lg text-[#4a4a4a] max-w-2xl mx-auto text-balance">
                 ATS-friendly, recruiter-ready, and focused on real improvements that get results.
               </p>
             </div>
@@ -528,8 +528,8 @@ export default function Page() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <Card className="group">
                 <CardHeader>
-                  <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                    <Target className="size-6 text-primary" />
+                  <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <Target className="size-6 text-[#ff5a1f]" />
                   </div>
                   <CardTitle>Role-Specific Optimization</CardTitle>
                   <CardDescription>
@@ -537,17 +537,17 @@ export default function Page() {
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-2 text-sm text-[#374151]">
+                  <div className="space-y-2 text-sm text-[#4a4a4a]">
                     <div className="flex items-center gap-2">
-                      <CheckCircle className="size-4 text-primary" />
+                      <CheckCircle className="size-4 text-[#ff5a1f]" />
                       <span>JD-matched keywords and skills</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CheckCircle className="size-4 text-primary" />
+                      <CheckCircle className="size-4 text-[#ff5a1f]" />
                       <span>ATS-friendly formatting</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <CheckCircle className="size-4 text-primary" />
+                      <CheckCircle className="size-4 text-[#ff5a1f]" />
                       <span>Customized for every application</span>
                     </div>
                   </div>
@@ -556,25 +556,25 @@ export default function Page() {
 
               <Card className="group">
                 <CardHeader>
-                  <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                    <Award className="size-6 text-primary" />
+                  <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <Award className="size-6 text-[#ff5a1f]" />
                   </div>
                   <CardTitle>Recruiter-Ready Results</CardTitle>
                   <CardDescription>
                     Clean, impactful structure that hiring managers can skim quickly while staying ATS-compliant
                   </CardDescription>
                 </CardHeader>
-                <CardContent className="space-y-2 text-sm text-[#374151]">
+                <CardContent className="space-y-2 text-sm text-[#4a4a4a]">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>1-page optimized format</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>Impactful, quantified achievements</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>Perfect spelling & grammar</span>
                   </div>
                 </CardContent>
@@ -582,25 +582,25 @@ export default function Page() {
 
               <Card className="group">
                 <CardHeader>
-                  <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-                    <TrendingUp className="size-6 text-primary" />
+                  <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                    <TrendingUp className="size-6 text-[#ff5a1f]" />
                   </div>
                   <CardTitle>Real Improvements That Get Results</CardTitle>
                   <CardDescription>
                     ATS-friendly, recruiter-ready, and focused on real improvements that get results
                   </CardDescription>
                 </CardHeader>
-                <CardContent className="space-y-2 text-sm text-[#374151]">
+                <CardContent className="space-y-2 text-sm text-[#4a4a4a]">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>Measurable improvements</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>Keyword optimization</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="size-4 text-primary" />
+                    <CheckCircle className="size-4 text-[#ff5a1f]" />
                     <span>Format consistency</span>
                   </div>
                 </CardContent>
@@ -610,11 +610,11 @@ export default function Page() {
         </section>
 
         {/* Checks Section */}
-        <section className="py-18 sm:py-24 bg-[#fff0e6]">
+        <section className="py-18 sm:py-24 bg-[#fffefd]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center space-y-4 mb-16">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">What Our ATS Scanner Checks</h2>
-              <p className="text-lg text-[#374151] max-w-2xl mx-auto text-balance">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">What Our ATS Scanner Checks</h2>
+              <p className="text-lg text-[#4a4a4a] max-w-2xl mx-auto text-balance">
                 Comprehensive analysis across 30+ criteria to ensure your resume passes ATS filters and impresses hiring
                 managers.
               </p>
@@ -668,10 +668,10 @@ export default function Page() {
                   desc: "Covers summary, skills, experience, and education coherently.",
                 },
               ].map((item, idx) => (
-                <Card key={idx} className="hover:shadow-md transition-shadow">
+                <Card key={idx} className="hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] transition-shadow">
                   <CardHeader>
-                    <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-3">
-                      <item.icon className="size-5 text-primary" />
+                    <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center mb-3">
+                      <item.icon className="size-5 text-[#ff5a1f]" />
                     </div>
                     <CardTitle className="text-lg">{item.title}</CardTitle>
                     <CardDescription className="text-sm leading-relaxed">{item.desc}</CardDescription>
@@ -683,11 +683,11 @@ export default function Page() {
         </section>
 
         {/* How It Works */}
-        <section id="how-it-works" className="py-18 sm:py-24">
+        <section id="how-it-works" className="py-18 sm:py-24 bg-[#fffefd]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center space-y-4 mb-16">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">How Our ATS Resume Optimizer Works in 5 Simple Steps</h2>
-              <p className="text-lg text-[#374151] max-w-2xl mx-auto text-balance">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">How Our ATS Resume Optimizer Works in 5 Simple Steps</h2>
+              <p className="text-lg text-[#4a4a4a] max-w-2xl mx-auto text-balance">
                 Get your resume optimized for each job in five simple steps. Fast, easy, and effective.
               </p>
             </div>
@@ -728,12 +728,12 @@ export default function Page() {
                 if (item.step === 5) {
                   return (
                     <div key={item.step} className="md:col-span-2 flex justify-center">
-                      <Card className="hover:shadow-md transition-shadow md:max-w-xl w-full">
+                      <Card className="hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] transition-shadow md:max-w-xl w-full">
                         <CardHeader>
                           <Badge className="w-fit mb-4">Step {item.step}</Badge>
                           <div className="flex items-start gap-4">
-                            <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
-                              <item.icon className="size-5 text-primary" />
+                            <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center shrink-0">
+                              <item.icon className="size-5 text-[#ff5a1f]" />
                             </div>
                             <div className="space-y-2">
                               <CardTitle className="text-xl">{item.title}</CardTitle>
@@ -748,13 +748,13 @@ export default function Page() {
                 return (
                   <Card 
                     key={item.step} 
-                    className="hover:shadow-md transition-shadow"
+                    className="hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] transition-shadow"
                   >
                     <CardHeader>
                       <Badge className="w-fit mb-4">Step {item.step}</Badge>
                       <div className="flex items-start gap-4">
-                        <div className="size-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
-                          <item.icon className="size-5 text-primary" />
+                        <div className="size-12 rounded-xl bg-[#fff1e9] border border-[#f3eeea] text-[#ff5a1f] flex items-center justify-center shrink-0">
+                          <item.icon className="size-5 text-[#ff5a1f]" />
                         </div>
                         <div className="space-y-2">
                           <CardTitle className="text-xl">{item.title}</CardTitle>
@@ -770,19 +770,19 @@ export default function Page() {
         </section>
 
         {/* Why Flashfire Is More Than a Basic ATS Resume Checker */}
-        <section id="why-more-than-ats-checker" className="py-18 sm:py-24 bg-[#fff9f7]">
+        <section id="why-more-than-ats-checker" className="py-18 sm:py-24 bg-[#fffefd]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-3xl mx-auto space-y-4">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance text-[#0f172a]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Flashfire Is More Than a Basic ATS Resume Checker
               </h2>
-              <p className="text-lg text-[#374151] leading-relaxed text-balance">
+              <p className="text-lg text-[#4a4a4a] leading-relaxed text-balance">
                 Flashfire isn&apos;t just an{" "}
-                <span className="font-semibold text-[#ff4c00]">ATS resume checker tool</span>
+                <span className="font-semibold text-[#ff5a1f]">ATS resume checker tool</span>
                 . It&apos;s a full{" "}
-                <span className="font-semibold text-[#ff4c00]">AI resume optimizer</span>{" "}
+                <span className="font-semibold text-[#ff5a1f]">AI resume optimizer</span>{" "}
                 and{" "}
-                <span className="font-semibold text-[#ff4c00]">ATS resume optimizer</span>{" "}
+                <span className="font-semibold text-[#ff5a1f]">ATS resume optimizer</span>{" "}
                 that scans your resume, understands job requirements, and automatically optimizes content to improve ATS ranking and recruiter visibility.
               </p>
             </div>

@@ -325,19 +325,19 @@ export default function CoverLetterPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
-      <main className="min-h-screen overflow-x-hidden bg-white text-[#111827]">
+      <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero */}
-        <section className="bg-[#fff8f2] px-4 pb-16 pt-16 sm:pb-20 sm:pt-24">
+        <section className="px-4 pb-16 pt-16 sm:pb-20 sm:pt-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1180px] items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 <Sparkles size={12} />
                 Personalized Cover Letters
               </span>
-              <h1 className="mt-6 text-[32px] font-extrabold leading-[1.15] text-[#111827] sm:text-[46px] sm:leading-[1.12]">
+              <h1 className="mt-6 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 Create Job-Specific Cover Letters That Improve Interview Chances
               </h1>
-              <p className="mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#596273] sm:text-[16px]">
+              <p className="mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#4a4a4a] sm:text-[16px]">
                 Create personalized cover letters tailored to every job description. Highlight
                 your most relevant skills, improve keyword matching, and send applications with
                 confidence.
@@ -347,14 +347,14 @@ export default function CoverLetterPage() {
                 <button
                   {...getButtonProps()}
                   onClick={handleGetMeInterview}
-                  className="inline-flex h-[48px] items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-7 text-[13px] font-extrabold text-white shadow-[0_10px_30px_rgba(255,76,0,0.25)] transition duration-300 hover:-translate-y-0.5 hover:bg-black"
+                  className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 >
                   Create My Cover Letter
                   <ArrowRight size={15} />
                 </button>
               </div>
 
-              <div className="mt-9 grid max-w-[480px] grid-cols-2 gap-x-4 gap-y-3 text-[12px] font-semibold text-[#4b5565]">
+              <div className="mt-9 grid max-w-[480px] grid-cols-2 gap-x-4 gap-y-3 text-[12px] font-semibold text-[#4a4a4a]">
                 {[
                   "Personalized for every job",
                   "ATS-friendly formatting",
@@ -362,7 +362,7 @@ export default function CoverLetterPage() {
                   "Easy to edit and customize",
                 ].map((item) => (
                   <span key={item} className="inline-flex items-center gap-2">
-                    <Shield size={13} className="shrink-0 text-[#ff4c00]" />
+                    <Shield size={13} className="shrink-0 text-[#ff5a1f]" />
                     {item}
                   </span>
                 ))}
@@ -374,16 +374,16 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Everything you need */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[600px] text-center">
-              <span className="inline-flex rounded-full border border-black/10 bg-[#f9fafb] px-4 py-1 text-[11px] font-bold text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 How it works
               </span>
-              <h2 className="mt-4 text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Everything You Need to Write Better Cover Letters
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Create professional cover letters that match every job application without
                 starting from scratch each time.
               </p>
@@ -395,13 +395,13 @@ export default function CoverLetterPage() {
                 return (
                   <article
                     key={item.title}
-                    className="group rounded-2xl border border-black/10 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                    className="group rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                       <Icon size={20} />
                     </span>
-                    <h3 className="text-[17px] font-extrabold leading-tight text-[#111827]">{item.title}</h3>
-                    <p className="mt-3 text-[14px] font-medium leading-6 text-[#6b7280]">{item.desc}</p>
+                    <h3 className="text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-3 text-[14px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -410,20 +410,20 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Why cover letters fail vs FlashFire */}
-        <section className="bg-[#f9fafb] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[600px] text-center">
-              <span className="inline-flex rounded-full border border-black/10 bg-white px-4 py-1 text-[11px] font-bold uppercase text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 The problem with modern job search
               </span>
-              <h2 className="mt-4 text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Most Cover Letters Don&apos;t Get Responses
               </h2>
             </div>
 
             <div className="grid gap-5 md:grid-cols-2">
-              <div className="rounded-2xl border border-black/10 bg-white p-7 sm:p-9">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#f9fafb] px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-[#9ca3af]">
+              <div className="rounded-[24px] border border-[#f3eeea] bg-white p-7 sm:p-9">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#f9fafb] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#9ca3af]">
                   <XCircle size={14} />
                   Generic Cover Letters
                 </div>
@@ -435,15 +435,15 @@ export default function CoverLetterPage() {
                     "Recruiters quickly recognize copied content.",
                     "Valuable opportunities get missed.",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[14px] font-medium leading-6 text-[#6b7280]">
+                    <li key={item} className="flex items-start gap-3 text-[14px] font-medium leading-6 text-[#4a4a4a]">
                       <XCircle size={16} className="mt-0.5 shrink-0 text-[#d1d5db]" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-l-4 border-black/10 border-l-[#ff4c00] bg-white p-7 shadow-sm sm:p-9">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-[#ff4c00]">
+              <div className="rounded-[24px] border border-l-4 border-[#f3eeea] border-l-[#ff5a1f] bg-white p-7 sm:p-9">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
                   <Check size={14} strokeWidth={3} />
                   With FlashFire
                 </div>
@@ -455,8 +455,8 @@ export default function CoverLetterPage() {
                     "Saves hours of manual editing",
                     "Helps create stronger first impressions",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[14px] font-semibold leading-6 text-[#111827]">
-                      <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff4c00]" />
+                    <li key={item} className="flex items-start gap-3 text-[14px] font-semibold leading-6 text-[#0b0b0b]">
+                      <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff5a1f]" />
                       {item}
                     </li>
                   ))}
@@ -467,13 +467,13 @@ export default function CoverLetterPage() {
         </section>
 
         {/* 3 simple steps — split layout with mockups */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1000px]">
             <div className="mx-auto mb-14 max-w-[600px] text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Create a Personalized Cover Letter in 3 Simple Steps
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 ATS-friendly, recruiter-ready, and focused on real improvements that get results.
               </p>
             </div>
@@ -485,12 +485,12 @@ export default function CoverLetterPage() {
                   className="grid items-center gap-8 sm:grid-cols-2 sm:gap-12"
                 >
                   <div className={index % 2 === 1 ? "sm:order-2" : ""}>
-                    <span className="text-[13px] font-bold text-[#ff4c00]">
+                    <span className="text-[13px] font-bold text-[#ff5a1f]">
                       Step {String(index + 1).padStart(2, "0")}
                     </span>
                     <p className="mt-2 text-[11px] font-bold uppercase tracking-wide text-[#9ca3af]">{step.eyebrow}</p>
-                    <h3 className="mt-3 text-[22px] font-extrabold leading-tight text-[#111827]">{step.title}</h3>
-                    <p className="mt-3 max-w-[420px] text-[15px] font-medium leading-7 text-[#6b7280]">{step.desc}</p>
+                    <h3 className="mt-3 text-[22px] font-bold leading-tight text-[#0b0b0b]">{step.title}</h3>
+                    <p className="mt-3 max-w-[420px] text-[15px] font-medium leading-7 text-[#4a4a4a]">{step.desc}</p>
                   </div>
                   <div className={index % 2 === 1 ? "sm:order-1" : ""}>
                     <StepVisual type={step.visual} />
@@ -502,10 +502,10 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Why job seekers use FlashFire */}
-        <section className="bg-[#fff8f2] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-12 max-w-[560px] text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Job Seekers Use FlashFire
               </h2>
             </div>
@@ -515,13 +515,13 @@ export default function CoverLetterPage() {
                 return (
                   <article
                     key={item.title}
-                    className="group flex flex-col items-center rounded-2xl border border-black/10 bg-white p-7 text-center shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.08)]"
+                    className="group flex flex-col items-center rounded-[24px] border border-[#f3eeea] bg-white p-7 text-center transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                    <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                       <Icon size={20} />
                     </span>
-                    <h3 className="text-[15px] font-extrabold leading-tight text-[#111827]">{item.title}</h3>
-                    <p className="mt-2 text-[13px] font-medium leading-6 text-[#6b7280]">{item.desc}</p>
+                    <h3 className="text-[15px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-2 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -530,12 +530,12 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Who is this for */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[860px] text-center">
-            <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               Who Is This Cover Letter Builder For?
             </h2>
-            <p className="mx-auto mt-4 max-w-[520px] text-[14px] font-medium leading-6 text-[#7a8290]">
+            <p className="mx-auto mt-4 max-w-[520px] text-[14px] font-medium leading-6 text-[#4a4a4a]">
               Whether you&apos;re applying for your first job or your next leadership role,
               FlashFire helps you write stronger cover letters with less effort.
             </p>
@@ -543,9 +543,9 @@ export default function CoverLetterPage() {
               {audienceLabels.map((item) => (
                 <span
                   key={item}
-                  className="group inline-flex items-center gap-2 rounded-full border border-black/10 bg-white px-5 py-2.5 text-[13px] font-bold text-[#111827] transition duration-300 hover:-translate-y-0.5 hover:border-[#ff4c00]/40 hover:shadow-[0_10px_24px_rgba(255,76,0,0.1)]"
+                  className="group inline-flex items-center gap-2 rounded-full border border-[#f3eeea] bg-white px-5 py-2.5 text-[13px] font-bold text-[#0b0b0b] transition duration-300 hover:-translate-y-0.5 hover:border-[#ff5a1f]/40 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <CheckCircle size={14} strokeWidth={2.5} className="text-[#ff4c00]" />
+                  <CheckCircle size={14} strokeWidth={2.5} className="text-[#ff5a1f]" />
                   {item}
                 </span>
               ))}
@@ -554,31 +554,31 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Comparison table */}
-        <section className="bg-[#f9fafb] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
-            <h2 className="mb-10 text-center text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+            <h2 className="mb-10 text-center text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               FlashFire vs Generic Cover Letter Templates
             </h2>
-            <div className="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-sm">
-              <div className="grid grid-cols-2 border-b border-black/10 bg-[#f9fafb]">
-                <div className="border-r border-black/10 p-3 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#9ca3af] sm:p-5 sm:text-[12px]">
+            <div className="overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white">
+              <div className="grid grid-cols-2 border-b border-[#f3eeea] bg-[#f9fafb]">
+                <div className="border-r border-[#f3eeea] p-3 text-center text-[11px] font-bold uppercase tracking-wide text-[#9ca3af] sm:p-5 sm:text-[12px]">
                   Generic Templates
                 </div>
-                <div className="p-3 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#ff4c00] sm:p-5 sm:text-[12px]">
+                <div className="p-3 text-center text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f] sm:p-5 sm:text-[12px]">
                   FlashFire
                 </div>
               </div>
               {comparisonRows.map((row, index) => (
                 <div
                   key={row.generic}
-                  className={`grid grid-cols-2 ${index !== comparisonRows.length - 1 ? "border-b border-black/10" : ""}`}
+                  className={`grid grid-cols-2 ${index !== comparisonRows.length - 1 ? "border-b border-[#f3eeea]" : ""}`}
                 >
-                  <div className="flex items-start gap-2 border-r border-black/10 p-3 text-[12px] font-medium leading-5 text-[#6b7280] sm:items-center sm:p-5 sm:text-[13px]">
+                  <div className="flex items-start gap-2 border-r border-[#f3eeea] p-3 text-[12px] font-medium leading-5 text-[#4a4a4a] sm:items-center sm:p-5 sm:text-[13px]">
                     <XCircle size={16} className="mt-0.5 shrink-0 text-[#d1d5db] sm:mt-0" />
                     {row.generic}
                   </div>
-                  <div className="flex items-start gap-2 p-3 text-[12px] font-extrabold leading-5 text-[#111827] sm:items-center sm:p-5 sm:text-[13px]">
-                    <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff4c00] sm:mt-0" />
+                  <div className="flex items-start gap-2 p-3 text-[12px] font-bold leading-5 text-[#0b0b0b] sm:items-center sm:p-5 sm:text-[13px]">
+                    <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff5a1f] sm:mt-0" />
                     {row.flashfire}
                   </div>
                 </div>
@@ -588,14 +588,14 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Audience detail list */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1080px] gap-10 md:grid-cols-[1fr_1.15fr] md:items-start">
             <div className="text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Create Better Cover Letters
-                <span className="text-[#ff4c00]"> in 3 Simple Steps</span>
+                <span className="text-[#ff5a1f]"> in 3 Simple Steps</span>
               </h2>
-              <p className="mx-auto mt-5 max-w-[420px] text-[15px] font-medium leading-7 text-[#6b7280]">
+              <p className="mx-auto mt-5 max-w-[420px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Create personalized, job-specific cover letters in minutes. Simply upload your
                 resume, add the job description, and let FlashFire help you write a stronger
                 application.
@@ -606,14 +606,14 @@ export default function CoverLetterPage() {
               {audience.map((item) => (
                 <article
                   key={item.title}
-                  className="flex items-start gap-4 rounded-2xl border border-black/10 bg-white p-5 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(255,76,0,0.08)]"
+                  className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] bg-white p-5 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff4c00]">
+                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff5a1f]">
                     <CheckCircle size={16} />
                   </span>
                   <div>
-                    <p className="text-[14px] font-extrabold leading-5 text-[#111827] sm:text-[15px]">{item.title}</p>
-                    <p className="mt-1 text-[13px] font-medium leading-5 text-[#6b7280]">{item.desc}</p>
+                    <p className="text-[14px] font-bold leading-5 text-[#0b0b0b] sm:text-[15px]">{item.title}</p>
+                    <p className="mt-1 text-[13px] font-medium leading-5 text-[#4a4a4a]">{item.desc}</p>
                   </div>
                 </article>
               ))}
@@ -622,17 +622,17 @@ export default function CoverLetterPage() {
         </section>
 
         {/* Closing CTA */}
-        <section className="bg-[#fff8f2] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
-            <div className="relative overflow-hidden rounded-[28px] bg-[#ff4c00] px-6 py-14 text-center sm:px-12 sm:py-16">
+            <div className="relative overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-6 py-14 text-center sm:px-12 sm:py-16">
               <div className="pointer-events-none absolute inset-0">
-                <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-white/10 sm:h-56 sm:w-56" />
+                <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-[#fff3ed] sm:h-56 sm:w-56" />
               </div>
               <div className="relative mx-auto max-w-[620px]">
-                <h2 className="text-[28px] font-extrabold leading-[1.2] text-white sm:text-[38px]">
+                <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                   Ready to Create Better Cover Letters?
                 </h2>
-                <p className="mx-auto mt-5 max-w-[480px] text-[15px] font-medium leading-7 text-white/85">
+                <p className="mx-auto mt-5 max-w-[480px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                   Build personalized cover letters for every application, save hours of manual
                   writing, and apply with confidence.
                 </p>
@@ -640,7 +640,7 @@ export default function CoverLetterPage() {
                   <button
                     {...getButtonProps()}
                     onClick={handleGetMeInterview}
-                    className="inline-flex h-[48px] items-center justify-center gap-2 rounded-full bg-white px-8 text-[13px] font-extrabold text-[#ff4c00] transition duration-300 hover:-translate-y-0.5 hover:bg-black hover:text-white"
+                    className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                   >
                     Create My Cover Letter
                     <ArrowRight size={14} />
@@ -699,12 +699,12 @@ function HeroLetterMockup() {
           background: "radial-gradient(60% 60% at 50% 40%, rgba(255,76,0,0.1) 0%, rgba(255,76,0,0) 70%)",
         }}
       />
-      <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-[0_24px_60px_rgba(17,24,39,0.1)] sm:p-8">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-6 sm:p-8">
         <div className="mb-6 flex items-center justify-between">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff4c00]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff5a1f]">
             <FileText size={18} />
           </div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#fff0e9] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#ff4c00]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#fff0e9] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#ff5a1f]">
             <Sparkles size={10} />
             AI Generated
           </span>
@@ -718,16 +718,16 @@ function HeroLetterMockup() {
           <div className="h-2.5 rounded bg-[#eef0f3]" />
           <div className="h-2.5 w-4/5 rounded bg-[#eef0f3]" />
         </div>
-        <div className="mt-4 rounded-lg border border-[#ff4c00]/15 bg-[#fff0e9] px-3 py-2.5">
-          <div className="h-2.5 w-3/4 rounded bg-[#ff4c00]/25" />
+        <div className="mt-4 rounded-lg border border-[#ff5a1f]/15 bg-[#fff0e9] px-3 py-2.5">
+          <div className="h-2.5 w-3/4 rounded bg-[#ff5a1f]/25" />
         </div>
         <div className="mt-4 space-y-2">
           <div className="h-2.5 rounded bg-[#eef0f3]" />
           <div className="h-2.5 w-5/6 rounded bg-[#eef0f3]" />
         </div>
-        <div className="mt-6 flex items-center gap-2 border-t border-black/5 pt-5">
-          <CheckCircle size={14} className="text-[#ff4c00]" />
-          <span className="text-[11px] font-semibold text-[#6b7280]">Matched to job description</span>
+        <div className="mt-6 flex items-center gap-2 border-t border-[#f3eeea] pt-5">
+          <CheckCircle size={14} className="text-[#ff5a1f]" />
+          <span className="text-[11px] font-semibold text-[#4a4a4a]">Matched to job description</span>
         </div>
       </div>
     </div>
@@ -737,8 +737,8 @@ function HeroLetterMockup() {
 function StepVisual({ type }: { type: string }) {
   if (type === "match") {
     return (
-      <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
           <Target size={14} />
           Matching your background
         </div>
@@ -746,9 +746,9 @@ function StepVisual({ type }: { type: string }) {
           <div className="h-3 w-full rounded bg-[#eef0f3]" />
           <div className="h-3 w-5/6 rounded bg-[#eef0f3]" />
           <div className="h-3 w-full rounded bg-[#eef0f3]" />
-          <div className="flex items-center gap-2 rounded-lg border border-[#ff4c00]/15 bg-[#fff0e9] px-3 py-3">
-            <CheckCircle size={16} className="shrink-0 text-[#ff4c00]" />
-            <div className="h-2.5 w-2/3 rounded bg-[#ff4c00]/25" />
+          <div className="flex items-center gap-2 rounded-lg border border-[#ff5a1f]/15 bg-[#fff0e9] px-3 py-3">
+            <CheckCircle size={16} className="shrink-0 text-[#ff5a1f]" />
+            <div className="h-2.5 w-2/3 rounded bg-[#ff5a1f]/25" />
           </div>
         </div>
       </div>
@@ -757,8 +757,8 @@ function StepVisual({ type }: { type: string }) {
 
   if (type === "generate") {
     return (
-      <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
           <Sparkles size={14} />
           Final cover letter
         </div>
@@ -774,9 +774,9 @@ function StepVisual({ type }: { type: string }) {
   }
 
   return (
-    <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
+    <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
       <div className="flex items-center gap-3 sm:gap-4">
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] sm:h-12 sm:w-12">
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] sm:h-12 sm:w-12">
           <FileText size={22} />
         </div>
         <div className="flex-1">

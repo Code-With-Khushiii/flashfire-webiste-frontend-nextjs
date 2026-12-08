@@ -30,12 +30,12 @@ import { GTagUTM } from "@/src/utils/GTagUTM"
 import { useGeoBypass } from "@/src/utils/useGeoBypass"
 import { localizeHref, stripLocalePrefix } from "@/src/utils/locale";
 
-const ORANGE = "#ff4c00"
+const ORANGE = "#ff5a1f"
 
 const IconBox = ({ children, light = false }: { children: React.ReactNode; light?: boolean }) => (
   <div
     className={`flex size-11 items-center justify-center rounded-xl ${
-      light ? "bg-white/15 text-white" : "bg-[#fff0e9] text-[#ff4c00]"
+      light ? "bg-white/15 text-white" : "bg-[#fff0e9] text-[#ff5a1f]"
     }`}
   >
     {children}
@@ -52,16 +52,16 @@ const SectionHeader = ({
   className?: string
 }) => (
   <div className={`mx-auto max-w-[720px] text-center ${className}`}>
-    <h2 className="text-[30px] font-black leading-[0.96] tracking-normal text-[#10182c] sm:text-[40px]">
+    <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
       {title}
     </h2>
-    <p className="mx-auto mt-4 max-w-[590px] text-[14px] font-medium leading-6 text-[#566070]">{description}</p>
+    <p className="mx-auto mt-4 max-w-[590px] text-[14px] font-medium leading-6 text-[#4a4a4a]">{description}</p>
   </div>
 )
 
 const CheckLine = ({ children }: { children: React.ReactNode }) => (
-  <li className="flex items-center gap-3 text-[14px] font-medium text-[#566070]">
-    <CheckCircle className="size-4 shrink-0 text-[#ff4c00]" />
+  <li className="flex items-center gap-3 text-[14px] font-medium text-[#4a4a4a]">
+    <CheckCircle className="size-4 shrink-0 text-[#ff5a1f]" />
     <span>{children}</span>
   </li>
 )
@@ -77,8 +77,8 @@ const FeatureImagePreview = ({
   width: number
   height: number
 }) => (
-  <div className="flex h-full min-h-[230px] items-center rounded-2xl border border-[#ffd8ca] bg-[#fff7f3] p-3 shadow-[0_14px_26px_rgba(255,76,0,0.06)] sm:p-4">
-    <div className="w-full overflow-hidden rounded-xl border border-[#eadbd4] bg-white">
+  <div className="flex h-full min-h-[230px] items-center rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] p-3 sm:p-4">
+    <div className="w-full overflow-hidden rounded-xl border border-[#f3eeea] bg-white">
       <Image
         src={src}
         alt={alt}
@@ -530,10 +530,10 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar />
 
-      <main className="min-h-screen bg-white text-[#10182c]">
-        <section className="relative overflow-hidden bg-[#fff1eb]">
+      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+        <section className="relative overflow-hidden bg-[#fffefd]">
           <div className="pointer-events-none absolute inset-0">
-            <div className="absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-[#ff4c00]/10 blur-3xl" />
+            <div className="absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
             <div
               className="absolute inset-0 opacity-[0.3]"
               style={{
@@ -545,14 +545,14 @@ export default function Page() {
           <div className="relative mx-auto grid min-h-[520px] max-w-[1280px] place-items-center px-5 py-20 sm:py-24 lg:min-h-[650px]">
             <div className="relative w-full">
               <div className="relative z-10 mx-auto max-w-[620px] text-center">
-                <span className="inline-flex items-center rounded-full bg-[#ff4c00] px-4 py-1.5 text-[11px] font-bold text-white">
+                <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                   <Sparkles className="mr-1.5 size-3" />
                   Free ATS Resume Optimizer
                 </span>
-                <h1 className="mt-7 text-[40px] font-black leading-[1.03] tracking-normal text-[#10182c] sm:text-[58px]">
+                <h1 className="mt-7 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                   ATS Resume Optimizer That Helps You Pass ATS Screening
                 </h1>
-                <p className="mx-auto mt-6 max-w-[600px] text-[17px] font-medium leading-8 text-[#566070]">
+                <p className="mx-auto mt-6 max-w-[600px] text-[17px] font-medium leading-8 text-[#4a4a4a]">
                   Flashfire is an AI resume optimizer and resume scanner for ATS that analyzes your resume against job
                   descriptions, identifies ATS issues, and improves keyword matching to increase shortlisting chances.
                 </p>
@@ -561,7 +561,7 @@ export default function Page() {
                 <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="flex-1 sm:flex-none h-14 whitespace-nowrap rounded-[8px] border-2 border-black bg-white px-4 text-[14px] font-black text-black transition hover:bg-[#fff8f5]"
+                className="flex-1 sm:flex-none inline-flex h-[56px] min-w-0 sm:min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-4 sm:px-9 text-[15px] sm:text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 style={{ boxShadow: `0 4px 0 0 ${ORANGE}` }}
               >
                 Get Me Interview <span className="ml-2">&rarr;</span>
@@ -569,13 +569,13 @@ export default function Page() {
 
               <button
                 onClick={handleHowItWorks}
-                className="flex-1 sm:flex-none h-14 whitespace-nowrap rounded-[8px] border-2 border-[#ff4c00] bg-transparent px-4 text-[14px] font-black text-[#ff4c00] transition hover:bg-white"
+                className="flex-1 sm:flex-none inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-4 sm:px-9 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
               >
                 How It Works
               </button>
                 </div>
 
-                <div className="mt-8 flex flex-wrap items-center justify-center gap-8 text-[13px] font-bold text-[#10182c]">
+                <div className="mt-8 flex flex-wrap items-center justify-center gap-8 text-[13px] font-bold text-[#0b0b0b]">
                   <span className="inline-flex items-center gap-2">
                     <CheckCircle className="size-4" />
                     No signup required
@@ -588,27 +588,27 @@ export default function Page() {
               </div>
 
               <div className="mx-auto mt-12 grid max-w-[640px] gap-4 sm:grid-cols-2 xl:mt-0 xl:block xl:max-w-none">
-                <div className="rounded-2xl border-l-4 border-l-[#ff4c00] border-y border-r border-[#ffd8ca] bg-white p-4 shadow-[0_16px_32px_rgba(255,76,0,0.1)] xl:absolute xl:left-0 xl:top-24 xl:w-[220px] xl:-rotate-3 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_20px_40px_rgba(255,76,0,0.16)] 2xl:left-2 2xl:w-[245px]">
+                <div className="rounded-[24px] border-l-4 border-l-[#ff5a1f] border-y border-r border-[#f3eeea] bg-white p-4 xl:absolute xl:left-0 xl:top-24 xl:w-[220px] xl:-rotate-3 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] 2xl:left-2 2xl:w-[245px]">
                   <div className="flex items-center gap-3">
-                    <div className="flex size-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00]">
+                    <div className="flex size-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f]">
                       <BarChart className="size-5" />
                     </div>
                     <div>
-                      <p className="text-[12px] font-black">Resume Strength</p>
-                      <p className="text-[11px] font-medium text-[#566070]">James Steele - Product Engineer</p>
+                      <p className="text-[12px] font-bold">Resume Strength</p>
+                      <p className="text-[11px] font-medium text-[#4a4a4a]">James Steele - Product Engineer</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="rounded-2xl border border-[#ffb199] bg-gradient-to-br from-white to-[#fff1eb] px-9 py-5 text-center shadow-[0_20px_40px_rgba(255,76,0,0.16)] xl:absolute xl:left-16 xl:top-64 xl:z-20 xl:w-[155px] xl:rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 2xl:left-28 2xl:top-60 2xl:w-[160px]">
-                  <p className="text-[10px] font-black uppercase text-[#566070]">Score</p>
-                  <p className="text-[38px] font-black leading-none text-[#ff4c00]">{score}</p>
-                  <p className="mt-2 text-[12px] font-black">ATS Compatibility</p>
+                <div className="rounded-[24px] border border-[#ffb199] bg-gradient-to-br from-white to-[#fff1eb] px-9 py-5 text-center xl:absolute xl:left-16 xl:top-64 xl:z-20 xl:w-[155px] xl:rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 2xl:left-28 2xl:top-60 2xl:w-[160px]">
+                  <p className="text-[10px] font-bold uppercase text-[#4a4a4a]">Score</p>
+                  <p className="text-[38px] font-bold leading-none text-[#ff5a1f]">{score}</p>
+                  <p className="mt-2 text-[12px] font-bold">ATS Compatibility</p>
                 </div>
 
-                <div className="rounded-2xl border-l-4 border-l-emerald-500 border-y border-r border-[#ffd8ca] bg-white p-5 shadow-[0_16px_32px_rgba(255,76,0,0.1)] xl:absolute xl:right-0 xl:top-4 xl:w-[225px] xl:rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_20px_40px_rgba(16,185,129,0.16)] 2xl:right-4 2xl:w-[240px]">
-                  <p className="mb-4 border-b border-[#f0e3dd] pb-3 text-[12px] font-black">Passed Checks</p>
-                  <div className="space-y-3 text-[12px] font-medium text-[#566070]">
+                <div className="rounded-[24px] border-l-4 border-l-emerald-500 border-y border-r border-[#f3eeea] bg-white p-5 xl:absolute xl:right-0 xl:top-4 xl:w-[225px] xl:rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] 2xl:right-4 2xl:w-[240px]">
+                  <p className="mb-4 border-b border-[#f3eeea] pb-3 text-[12px] font-bold">Passed Checks</p>
+                  <div className="space-y-3 text-[12px] font-medium text-[#4a4a4a]">
                     {["Contact Information", "Summary Section", "Work History", "Skills Listed", "Education"].map((item) => (
                       <p key={item} className="flex items-center gap-2">
                         <CheckCircle className="size-3.5 text-emerald-500" />
@@ -618,9 +618,9 @@ export default function Page() {
                   </div>
                 </div>
 
-                <div className="rounded-2xl border-l-4 border-l-[#ff9a26] border-y border-r border-[#ffd8ca] bg-white p-5 shadow-[0_16px_32px_rgba(255,76,0,0.1)] xl:absolute xl:right-[-34px] xl:top-[210px] xl:z-20 xl:w-[225px] xl:-rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_20px_40px_rgba(255,154,38,0.18)] 2xl:right-[-42px] 2xl:top-[220px] 2xl:w-[235px]">
-                  <p className="mb-4 border-b border-[#f0e3dd] pb-3 text-[12px] font-black">Improvements</p>
-                  <div className="space-y-3 text-[12px] font-medium text-[#566070]">
+                <div className="rounded-[24px] border-l-4 border-l-[#ff9a26] border-y border-r border-[#f3eeea] bg-white p-5 xl:absolute xl:right-[-34px] xl:top-[210px] xl:z-20 xl:w-[225px] xl:-rotate-2 xl:transition xl:duration-300 xl:hover:rotate-0 xl:hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] 2xl:right-[-42px] 2xl:top-[220px] 2xl:w-[235px]">
+                  <p className="mb-4 border-b border-[#f3eeea] pb-3 text-[12px] font-bold">Improvements</p>
+                  <div className="space-y-3 text-[12px] font-medium text-[#4a4a4a]">
                     {["Add industry keywords", "Simplify formatting", "Quantify achievements"].map((item) => (
                       <p key={item} className="flex items-center gap-2">
                         <AlertCircle className="size-3.5 text-[#ff9a26]" />
@@ -634,7 +634,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="features" className="bg-white px-5 py-16 sm:py-24">
+        <section id="features" className="px-5 py-16 sm:py-24 bg-[#fffefd]">
           <SectionHeader
             title={
               <>
@@ -651,10 +651,10 @@ export default function Page() {
               return (
                 <div
                   key={item.title}
-                  className="relative grid h-full min-w-0 gap-8 rounded-3xl border border-black/10 bg-white p-8 shadow-[0_16px_40px_rgba(17,24,39,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_48px_rgba(255,76,0,0.1)] sm:p-10 md:grid-cols-2 md:items-center"
+                  className="relative grid h-full min-w-0 gap-8 rounded-[24px] border border-[#f3eeea] bg-white p-8 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-10 md:grid-cols-2 md:items-center"
                 >
                   <span
-                    className={`pointer-events-none absolute top-6 text-[64px] font-black leading-none text-black/[0.04] sm:text-[88px] ${
+                    className={`pointer-events-none absolute top-6 text-[64px] font-bold leading-none text-black/[0.04] sm:text-[88px] ${
                       item.flip ? "right-6 sm:right-8" : "left-6 sm:left-8"
                     }`}
                   >
@@ -664,7 +664,7 @@ export default function Page() {
                     <IconBox>
                       <Icon className="size-5" />
                     </IconBox>
-                    <h3 className="mt-5 text-[22px] font-black leading-tight text-[#ff4c00]">{item.title}</h3>
+                    <h3 className="mt-5 text-[22px] font-bold leading-tight text-[#ff5a1f]">{item.title}</h3>
                     <p className="mt-4 text-[15px] font-bold leading-7 text-black">{item.desc}</p>
                     <ul className="mt-8 space-y-4 rounded-xl bg-[#fff7f3] p-5">
                       {item.checks.map((check) => (
@@ -684,7 +684,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-16 sm:py-24">
+        <section className="px-5 py-16 sm:py-24 bg-[#fffefd]">
           <SectionHeader
             title="What Our ATS Resume Checker Tool & Resume Scanner Analyzes"
             description="Comprehensive analysis across 30+ criteria to ensure your resume passes ATS filters and impresses hiring managers."
@@ -697,26 +697,26 @@ export default function Page() {
               return (
                 <div
                   key={item.title}
-                  className="flex h-full min-h-[180px] min-w-0 flex-col rounded-2xl border border-black/10 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/40 hover:shadow-[0_14px_30px_rgba(255,76,0,0.1)]"
+                  className="flex h-full min-h-[180px] min-w-0 flex-col rounded-[24px] border border-[#f3eeea] bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/40 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
                   <IconBox>
                     <Icon className="size-5" />
                   </IconBox>
-                  <h3 className="mt-5 text-[17px] font-black leading-tight text-[#10182c]">{item.title}</h3>
-                  <p className="mt-3 text-[13px] font-medium leading-6 text-[#566070]">{item.desc}</p>
+                  <h3 className="mt-5 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                  <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                 </div>
               )
             })}
           </div>
         </section>
 
-        <section id="how-it-works" className="overflow-hidden bg-[#fff7f4] px-5 py-16 sm:py-24">
+        <section id="how-it-works" className="overflow-hidden px-5 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1180px] gap-10 lg:grid-cols-[350px_1fr] lg:items-start">
             <div>
-              <h2 className="text-[36px] font-black leading-[0.96] tracking-normal text-[#10182c] sm:text-[46px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 How Our ATS Resume Optimizer & AI Resume Scanner Works in 5 Simple Steps
               </h2>
-              <p className="mt-7 text-[14px] font-medium leading-6 text-[#566070]">
+              <p className="mt-7 text-[14px] font-medium leading-6 text-[#4a4a4a]">
                 Flashfire acts as an ATS resume scanner by analyzing your resume against job descriptions, detecting ATS
                 compatibility issues, and optimizing your content with AI resume optimization techniques.
               </p>
@@ -725,7 +725,7 @@ export default function Page() {
                   type="button"
                   onClick={() => scrollSteps("left")}
                   aria-label="Previous step"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 bg-white text-[#111827] shadow-sm transition hover:border-[#ff4c00] hover:bg-[#ff4c00] hover:text-white"
+                  className="flex h-12 w-12 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[#0b0b0b] transition hover:border-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-white"
                 >
                   <ArrowLeft size={20} />
                 </button>
@@ -733,7 +733,7 @@ export default function Page() {
                   type="button"
                   onClick={() => scrollSteps("right")}
                   aria-label="Next step"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 bg-white text-[#111827] shadow-sm transition hover:border-[#ff4c00] hover:bg-[#ff4c00] hover:text-white"
+                  className="flex h-12 w-12 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[#0b0b0b] transition hover:border-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-white"
                 >
                   <ArrowRight size={20} />
                 </button>
@@ -746,14 +746,14 @@ export default function Page() {
                 return (
                   <div
                     key={item.step}
-                    className="flex min-h-[300px] w-[min(280px,calc(100vw-3rem))] shrink-0 flex-col rounded-2xl border border-black/10 bg-white p-7 shadow-[0_14px_32px_rgba(17,24,39,0.06)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,76,0,0.1)]"
+                    className="flex min-h-[300px] w-[min(280px,calc(100vw-3rem))] shrink-0 flex-col rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
                     <IconBox>
                       <Icon className="size-5" />
                     </IconBox>
-                    <h3 className="mt-10 text-[17px] font-black leading-tight text-[#10182c]">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#566070]">{item.desc}</p>
-                    <span className="mt-auto inline-flex w-fit rounded-full bg-[#fff0e9] px-4 py-2 text-[12px] font-black text-[#ff4c00]">
+                    <h3 className="mt-10 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    <span className="mt-auto inline-flex w-fit rounded-full bg-[#fff0e9] px-4 py-2 text-[12px] font-bold text-[#ff5a1f]">
                       Step {item.step}
                     </span>
                   </div>
@@ -763,7 +763,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="why-more-than-ats-checker" className="bg-white pt-16 sm:pt-24">
+        <section id="why-more-than-ats-checker" className="pt-16 sm:pt-24 bg-[#fffefd]">
           <SectionHeader
             title="Why Flashfire Is More Than a Basic ATS Resume Checker"
             description="Flashfire isn't just an ATS resume checker tool. It's a complete AI resume optimizer built to help your resume perform better with both ATS systems and real recruiters."
@@ -775,12 +775,12 @@ export default function Page() {
               {valueCards.map((item) => (
                 <div
                   key={item.title}
-                  className="rounded-2xl bg-gradient-to-br from-[#ff5a1a] to-[#ff4c00] p-6 text-white shadow-[0_16px_36px_rgba(255,76,0,0.25)] transition duration-300 hover:-translate-y-1"
+                  className="rounded-[24px] bg-gradient-to-br from-[#ff5a1a] to-[#ff5a1f] p-6 text-white transition duration-300 hover:-translate-y-1"
                 >
                   <IconBox light>
                     <FileCheck2 className="size-5" />
                   </IconBox>
-                  <h3 className="mt-6 text-[16px] font-black">{item.title}</h3>
+                  <h3 className="mt-6 text-[16px] font-bold">{item.title}</h3>
                   <p className="mt-4 text-[13px] font-medium leading-6 text-white/90">{item.desc}</p>
                 </div>
               ))}
@@ -788,10 +788,10 @@ export default function Page() {
           </div>
 
           <div className="mx-auto max-w-2xl px-5 py-14">
-            <div className="rounded-2xl border border-[#ffd8ca] bg-[#fff7f3] px-6 py-6 text-center sm:px-10 sm:py-8">
-              <p className="text-[15px] font-medium leading-7 text-[#566070]">
+            <div className="rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] px-6 py-6 text-center sm:px-10 sm:py-8">
+              <p className="text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 With Flashfire, you don&apos;t just check your resume - you actively improve it using{" "}
-                <span className="font-black text-[#ff4c00]">AI-powered ATS optimization</span> designed for real-world
+                <span className="font-bold text-[#ff5a1f]">AI-powered ATS optimization</span> designed for real-world
                 hiring.
               </p>
             </div>

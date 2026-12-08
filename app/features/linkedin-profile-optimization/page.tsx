@@ -172,20 +172,20 @@ export default function LinkedInOptimizationPage() {
 
 
       {/* ================= HERO SECTION ================= */}
-      <section className="min-h-[100vh] flex items-center bg-white">
-        <div className="mx-auto max-w-7xl  w-full grid lg:grid-cols-2 gap-10 items-center">
+      <section className="overflow-x-clip min-h-[100vh] flex items-center bg-[#fffefd] font-['Satoshi',sans-serif]">
+        <div className="mx-auto max-w-7xl w-full px-5 grid lg:grid-cols-2 gap-10 items-center">
 
           {/* LEFT CONTENT */}
           <div>
-            <p className="inline-block mb-3 text-sm font-semibold tracking-wider text-[#ff4c00]">
+            <p className="inline-block mb-3 text-sm font-semibold tracking-wider text-[#ff5a1f]">
               LINKEDIN OPTIMIZATION • RECRUITER VISIBILITY
             </p>
 
-            <h1 className="text-4xl md:text-5xl xl:text-6xl font-extrabold leading-tight">
+            <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
               LinkedIn Profile Optimization That Helps You Rank Higher in Recruiter Searches
             </h1>
 
-            <p className="mt-3 text-lg text-[#4b5563] max-w-xl leading-relaxed">
+            <p className="mt-3 text-lg text-[#4a4a4a] max-w-xl leading-relaxed">
               FlashFire provides LinkedIn profile optimization services for job seekers, helping you optimize your LinkedIn profile for recruiters, improve keyword alignment, and convert profile views into real interview messages.
             </p>
 
@@ -304,7 +304,7 @@ export default function LinkedInOptimizationPage() {
                     console.warn('Error in Get Me Interview handler:', error);
                   }
                 }}
-                className="bg-white border-2 border-black px-6 sm:px-8 py-3 sm:py-4 font-bold text-black text-base sm:text-lg hover:bg-[#f9e8e0] transition-colors rounded-lg inline-flex items-center justify-center"
+                className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
               >
                 Get Me Interview →
@@ -312,20 +312,20 @@ export default function LinkedInOptimizationPage() {
 
               <button
                 onClick={handleHowItWorks}
-                className="border-2 border-[#ff4c00] text-[#ff4c00] bg-transparent hover:bg-[#fff2ea] px-6 sm:px-8 py-3 sm:py-4 font-semibold text-base sm:text-lg transition-colors rounded-lg inline-flex items-center justify-center"
+                className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
               >
                 How It Works
               </button>
             </div>
 
-            <div className="mt-10 flex flex-wrap gap-6 text-sm text-[#4b5563]">
+            <div className="mt-10 flex flex-wrap gap-6 text-sm text-[#4a4a4a]">
               {[
                 "Works with free LinkedIn",
                 "No login required",
                 "Visible results in 7–14 days",
               ].map((item) => (
                 <div key={item} className="flex items-center gap-2">
-                  <span className="w-2 h-2 bg-[#ff4c00] rounded-full" />
+                  <span className="w-2 h-2 bg-[#ff5a1f] rounded-full" />
                   {item}
                 </div>
               ))}
@@ -336,31 +336,31 @@ export default function LinkedInOptimizationPage() {
           <div className="relative">
 
             {/* Main Card */}
-            <div className="bg-[#fff6f4] border border-[#ffd7c4] rounded-3xl p-10">
+            <div className="bg-[#fff6f4] border border-[#ffd7c4] rounded-[24px] p-10">
 
-              <h3 className="text-xl font-extrabold mb-6">
+              <h3 className="text-xl font-bold mb-6">
                 What recruiters actually see
               </h3>
 
               <div className="space-y-5">
                 <div className="flex justify-between items-center bg-white rounded-xl p-4 border border-[#f1e1d8]">
                   <span className="font-medium">Profile ranking</span>
-                  <span className="font-bold text-[#ff4c00]">Top 7%</span>
+                  <span className="font-bold text-[#ff5a1f]">Top 7%</span>
                 </div>
 
                 <div className="flex justify-between items-center bg-white rounded-xl p-4 border border-[#f1e1d8]">
                   <span className="font-medium">Keyword match</span>
-                  <span className="font-bold text-[#ff4c00]">92%</span>
+                  <span className="font-bold text-[#ff5a1f]">92%</span>
                 </div>
 
                 <div className="flex justify-between items-center bg-white rounded-xl p-4 border border-[#f1e1d8]">
                   <span className="font-medium">Recruiter signals</span>
-                  <span className="font-bold text-[#ff4c00]">Optimized</span>
+                  <span className="font-bold text-[#ff5a1f]">Optimized</span>
                 </div>
               </div>
 
               <div className="mt-8 p-4 bg-white border border-[#f1e1d8] rounded-xl">
-                <p className="text-sm text-[#4b5563]">
+                <p className="text-sm text-[#4a4a4a]">
                   "Profiles optimized with FlashFire receive significantly more
                   recruiter messages within the first few weeks."
                 </p>
@@ -368,7 +368,7 @@ export default function LinkedInOptimizationPage() {
             </div>
 
             {/* Floating Accent */}
-            <div className="absolute -top-6 -right-6 bg-[#ff4c00] text-white px-5 py-2 rounded-full text-sm font-semibold shadow-md">
+            <div className="absolute -top-6 -right-6 bg-[#ff5a1f] text-white px-5 py-2 rounded-full text-sm font-semibold">
               Recruiter-ready
             </div>
           </div>
@@ -379,20 +379,20 @@ export default function LinkedInOptimizationPage() {
 
 
       {/* ================= RESULTS SECTION ================= */}
-      <section className="py-24 bg-[#fff6f4]">
+      <section className="overflow-x-clip py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto max-w-7xl px-6 grid lg:grid-cols-2 gap-16 items-center">
 
           {/* LEFT CONTENT */}
           <div>
-            <p className="text-sm font-semibold tracking-wider text-[#ff4c00] mb-4">
+            <p className="text-sm font-semibold tracking-wider text-[#ff5a1f] mb-4">
               RESULTS THAT SPEAK FOR THEMSELVES
             </p>
 
-            <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               LinkedIn Profile Optimization That Helps Job Seekers Get Recruiter Replies
             </h2>
 
-            <p className="mt-6 text-lg text-[#4b5563] max-w-xl">
+            <p className="mt-6 text-lg text-[#4a4a4a] max-w-xl">
               FlashFire's LinkedIn profile optimization service is designed to improve LinkedIn profile ranking, increase recruiter visibility, and turn profile views into interview messages.
             </p>
           </div>
@@ -400,37 +400,37 @@ export default function LinkedInOptimizationPage() {
           {/* RIGHT STAT GRID */}
           <div className="flex flex-col gap-4 h-full">
             <div className="flex gap-4 h-1/2">
-              <div className="bg-black border border-[#ffd7c4] rounded-lg px-7 py-6 flex-1 flex flex-col justify-between">
-                <p className="text-sm font-semibold tracking-widest text-white opacity-80 mb-2">
+              <div className="bg-white border border-[#f3eeea] rounded-[24px] px-5 sm:px-7 py-6 min-w-0 flex-1 flex flex-col justify-between">
+                <p className="text-sm font-semibold tracking-widest text-[#4a4a4a] mb-2">
                   SUCCESS RATE
                 </p>
-                <h3 className="text-5xl md:text-6xl font-extrabold text-white">
+                <h3 className="text-3xl sm:text-5xl md:text-6xl font-bold text-[#ff5a1f]">
                   95%
                 </h3>
               </div>
-              <div className="bg-black border border-[#ffd7c4] rounded-lg px-7 py-6 flex-1 flex flex-col justify-between">
-                <p className="text-sm font-semibold tracking-widest text-white opacity-80 mb-2">
+              <div className="bg-white border border-[#f3eeea] rounded-[24px] px-5 sm:px-7 py-6 min-w-0 flex-1 flex flex-col justify-between">
+                <p className="text-sm font-semibold tracking-widest text-[#4a4a4a] mb-2">
                   RECRUITER REPLIES
                 </p>
-                <h3 className="text-5xl md:text-6xl font-extrabold text-white">
+                <h3 className="text-3xl sm:text-5xl md:text-6xl font-bold text-[#ff5a1f]">
                   2.3x
                 </h3>
               </div>
             </div>
             <div className="flex gap-4 h-1/2">
-              <div className="bg-black border border-[#ffd7c4] rounded-lg px-7 py-6 flex-1 flex flex-col justify-between">
-                <p className="text-sm font-semibold tracking-widest text-white opacity-80 mb-2">
+              <div className="bg-white border border-[#f3eeea] rounded-[24px] px-5 sm:px-7 py-6 min-w-0 flex-1 flex flex-col justify-between">
+                <p className="text-sm font-semibold tracking-widest text-[#4a4a4a] mb-2">
                   VISIBILITY BOOST
                 </p>
-                <h3 className="text-5xl md:text-6xl font-extrabold text-white">
+                <h3 className="text-3xl sm:text-5xl md:text-6xl font-bold text-[#ff5a1f]">
                   14 days
                 </h3>
               </div>
-              <div className="bg-black border border-[#ffd7c4] rounded-lg px-7 py-6 flex-1 flex flex-col justify-between">
-                <p className="text-sm font-semibold tracking-widest text-white opacity-80 mb-2">
+              <div className="bg-white border border-[#f3eeea] rounded-[24px] px-5 sm:px-7 py-6 min-w-0 flex-1 flex flex-col justify-between">
+                <p className="text-sm font-semibold tracking-widest text-[#4a4a4a] mb-2">
                   PROFILES OPTIMIZED
                 </p>
-                <h3 className="text-5xl md:text-6xl font-extrabold text-white">
+                <h3 className="text-3xl sm:text-5xl md:text-6xl font-bold text-[#ff5a1f]">
                   1,000+
                 </h3>
               </div>
@@ -442,15 +442,15 @@ export default function LinkedInOptimizationPage() {
 
 
       {/* ================= STEPS SECTION ================= */}
-      <section id="how-it-works" className="py-28 bg-white">
+      <section id="how-it-works" className="py-28 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto max-w-7xl px-6 text-center">
 
           {/* HEADER */}
-          <h2 className="text-3xl md:text-4xl font-extrabold mb-6">
+          <h2 className="mb-6 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
             How Our LinkedIn Profile Optimization Service Helps You Rank Higher & Get Interviews
           </h2>
 
-          <p className="max-w-3xl mx-auto text-lg text-[#4b5563] mb-20">
+          <p className="max-w-3xl mx-auto text-lg text-[#4a4a4a] mb-20">
             Recruiters don't browse randomly. They search with intent.
             FlashFire aligns your profile with exactly what they look for.
           </p>
@@ -481,19 +481,19 @@ export default function LinkedInOptimizationPage() {
             ].map((item) => (
               <div
                 key={item.step}
-                className="bg-[#f9e8e0] border border-[#f1e1d8] rounded-2xl p-1 hover:-translate-y-1 hover:shadow-sm transition"
+                className="bg-[#f9e8e0] border border-[#f1e1d8] rounded-[24px] p-1 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] transition"
               >
                 <div className="bg-white rounded-xl p-6">
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#ff4c00] text-white font-bold flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-full bg-[#ff5a1f] text-white font-bold flex items-center justify-center">
                       {item.step}
                     </div>
-                    <h4 className="text-xl font-extrabold">
+                    <h4 className="text-xl font-bold">
                       {item.title}
                     </h4>
                   </div>
 
-                  <p className="text-[#4b5563] leading-relaxed">
+                  <p className="text-[#4a4a4a] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -506,10 +506,10 @@ export default function LinkedInOptimizationPage() {
 
       
       {/* ================= WHY THIS WORKS ================= */}
-      <section className="py-28 bg-[#fff6f4]">
+      <section className="py-28 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto max-w-6xl px-6 text-center">
 
-          <h2 className="text-3xl md:text-4xl font-extrabold mb-14">
+          <h2 className="mb-14 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
             How Flashfire's LinkedIn Profile Optimization Services Improve Ranking
           </h2>
 
@@ -534,12 +534,12 @@ export default function LinkedInOptimizationPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="bg-white border border-[#ff4c00] rounded-2xl p-4"
+                className="bg-white border border-[#ff5a1f] rounded-[24px] p-4"
               >
-                <h4 className="font-extrabold text-lg mb-3">
+                <h4 className="font-bold text-lg mb-3">
                   {item.title}
                 </h4>
-                <p className="text-[#4b5563] leading-relaxed">
+                <p className="text-[#4a4a4a] leading-relaxed">
                   {item.desc}
                 </p>
               </div>

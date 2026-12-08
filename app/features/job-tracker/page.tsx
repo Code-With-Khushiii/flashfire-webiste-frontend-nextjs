@@ -175,20 +175,20 @@ export default function JobTrackerPage() {
       <Navbar />
       <div className="bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
         {/* Hero Section */}
-        <section className="relative overflow-hidden bg-white">
+        <section className="overflow-x-clip relative overflow-x-clip overflow-hidden bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-20 items-center">
 
             {/* ================= LEFT ================= */}
             <div>
               {/* Eyebrow */}
-              <span className="inline-block mb-5 text-sm font-semibold tracking-wide text-[#ff4c00]">
+              <span className="inline-block mb-5 text-sm font-semibold tracking-wide text-[#ff5a1f]">
                 JOB TRACKER
               </span>
 
               {/* Headline */}
-              <h1 className="text-[44px] md:text-[54px] xl:text-[64px] font-extrabold leading-[1.05] text-[#0b1220]">
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 Track, Organize, and <br />
-                <span className="text-[#ff4c00]">Optimize</span> Your Job <br />
+                <span className="text-[#ff5a1f]">Optimize</span> Your Job <br />
                 Search
               </h1>
 
@@ -200,14 +200,14 @@ export default function JobTrackerPage() {
               </p>
 
               {/* Feature bullets */}
-              <div className="mt-10 grid sm:grid-cols-2 gap-y-5 gap-x-8 text-[15px] font-medium text-[#0b1220]">
+              <div className="mt-10 grid sm:grid-cols-2 gap-y-5 gap-x-8 text-[15px] font-medium text-[#0b0b0b]">
                 {[
                   "Centralized job tracking",
                   "Actionable job insights",
                   "Track recruiters & contacts",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
-                    <span className="w-6 h-6 rounded-full border border-[#ff4c00] text-[#ff4c00] flex items-center justify-center text-sm">
+                    <span className="w-6 h-6 rounded-full border border-[#ff5a1f] text-[#ff5a1f] flex items-center justify-center text-sm">
                       ✓
                     </span>
                     {item}
@@ -220,14 +220,14 @@ export default function JobTrackerPage() {
                 <button
                   {...getButtonProps()}
                   onClick={handleGetMeInterview}
-                  className="bg-white border-2 border-black px-6 sm:px-8 py-3 sm:py-4 font-bold text-black text-base sm:text-lg hover:bg-[#f9e8e0] transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+                  className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                   style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
                 >
                   Get Me Interview →
                 </button>
                 <button
                   onClick={handleHowItWorks}
-                  className="border-2 border-[#ff4c00] text-[#ff4c00] bg-transparent hover:bg-[#fff2ea] px-6 sm:px-8 py-3 sm:py-4 font-semibold text-base sm:text-lg transition-colors rounded-lg inline-flex items-center justify-center gap-2"
+                  className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
                 >
                   How It Works
                 </button>
@@ -241,12 +241,12 @@ export default function JobTrackerPage() {
               <div className="absolute -top-10 -right-10 w-[520px] h-[520px] bg-[#fff1ea] rounded-[48px]" />
 
               {/* Dashboard Card */}
-              <div className="relative bg-white rounded-2xl border border-[#ffd6c4] shadow-[0_20px_60px_rgba(15,23,42,0.08)] p-6">
+              <div className="relative bg-white rounded-[24px] border border-[#ffd6c4] p-6">
 
                 {/* Header */}
                 <div className="flex items-center justify-between mb-5">
                   <div>
-                    <h4 className="font-semibold text-[#0b1220]">
+                    <h4 className="font-semibold text-[#0b0b0b]">
                       My job search
                     </h4>
                     <p className="text-xs text-[#5b6475]">
@@ -254,7 +254,7 @@ export default function JobTrackerPage() {
                     </p>
                   </div>
 
-                  <button className="text-sm bg-[#ff4c00] text-white px-4 py-2 rounded-lg">
+                  <button className="rounded-full bg-[#f05a20] px-4 py-2 text-[12px] font-semibold text-white transition hover:bg-[#dd4e16]">
                     Add More
                   </button>
                 </div>
@@ -270,7 +270,7 @@ export default function JobTrackerPage() {
                       key={col.title}
                       className="bg-[#fff1ea] rounded-xl p-3 border border-[#ffd6c4]"
                     >
-                      <div className="flex justify-between font-semibold mb-3 text-[#0b1220]">
+                      <div className="flex justify-between font-semibold mb-3 text-[#0b0b0b]">
                         <span>{col.title}</span>
                         <span>{col.count}</span>
                       </div>
@@ -291,14 +291,14 @@ export default function JobTrackerPage() {
 
           </div>
         </section>
-        <section className="bg-[#f9fcff] py-24">
+        <section className="overflow-x-clip py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* ================= HEADING ================= */}
             <div className="text-center max-w-3xl mx-auto mb-20">
-              <h2 className="text-4xl md:text-5xl font-extrabold leading-tight text-[#0b1220]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 What Makes FlashFire's Job Application <br />
-                <span className="text-[#ff4c00]">Tracker Stand Out?</span>
+                <span className="text-[#ff5a1f]">Tracker Stand Out?</span>
               </h2>
             </div>
 
@@ -306,7 +306,7 @@ export default function JobTrackerPage() {
             <div className="grid md:grid-cols-3 gap-10 items-stretch">
 
               {/* ===== CARD 1 ===== */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl shadow-sm p-8 flex flex-col h-full">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 flex flex-col h-full">
                 {/* Visual */}
                 <div className="h-48 bg-[#fff6f1] rounded-xl border border-[#ffd6c4] p-4 mb-8">
                   <div className="space-y-3">
@@ -316,14 +316,14 @@ export default function JobTrackerPage() {
                         className="flex items-center justify-between bg-white rounded-lg px-3 py-2"
                       >
                         <div className="h-3 w-28 bg-gray-200 rounded" />
-                        <div className="h-7 w-20 bg-[#ff4c00]/10 rounded-md" />
+                        <div className="h-7 w-20 bg-[#ff5a1f]/10 rounded-md" />
                       </div>
                     ))}
                   </div>
                 </div>
 
                 {/* Content */}
-                <h3 className="text-xl font-bold text-[#0b1220] mb-3">
+                <h3 className="text-xl font-bold text-[#0b0b0b] mb-3">
                   One-Click Job Import
                 </h3>
                 <p className="text-[#5b6475] text-sm leading-relaxed mt-auto">
@@ -333,24 +333,24 @@ export default function JobTrackerPage() {
               </div>
 
               {/* ===== CARD 2 ===== */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl shadow-sm p-8 flex flex-col h-full">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 flex flex-col h-full">
                 {/* Visual */}
                 <div className="h-48 bg-[#fff6f1] rounded-xl border border-[#ffd6c4] p-6 mb-8 flex items-center justify-center">
                   <div className="relative w-full h-full flex items-center justify-center">
-                    <div className="absolute left-6 bottom-6 bg-white px-3 py-1 rounded shadow text-xs font-medium">
+                    <div className="absolute left-6 bottom-6 bg-white px-3 py-1 rounded text-xs font-medium">
                       Applied 50
                     </div>
-                    <div className="absolute right-6 top-6 bg-white px-3 py-1 rounded shadow text-xs font-medium">
+                    <div className="absolute right-6 top-6 bg-white px-3 py-1 rounded text-xs font-medium">
                       Accepted 2
                     </div>
-                    <span className="text-[#ff4c00] font-semibold text-sm">
+                    <span className="text-[#ff5a1f] font-semibold text-sm">
                       Job Search Insights
                     </span>
                   </div>
                 </div>
 
                 {/* Content */}
-                <h3 className="text-xl font-bold text-[#0b1220] mb-3">
+                <h3 className="text-xl font-bold text-[#0b0b0b] mb-3">
                   Job Search Insights
                 </h3>
                 <p className="text-[#5b6475] text-sm leading-relaxed mt-auto">
@@ -360,7 +360,7 @@ export default function JobTrackerPage() {
               </div>
 
               {/* ===== CARD 3 ===== */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl shadow-sm p-8 flex flex-col h-full">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 flex flex-col h-full">
                 {/* Visual */}
                 <div className="h-48 bg-[#fff6f1] rounded-xl border border-[#ffd6c4] p-4 mb-8 flex gap-4">
                   <div className="w-1/3 space-y-3">
@@ -383,7 +383,7 @@ export default function JobTrackerPage() {
                 </div>
 
                 {/* Content */}
-                <h3 className="text-xl font-bold text-[#0b1220] mb-3">
+                <h3 className="text-xl font-bold text-[#0b0b0b] mb-3">
                   Advanced CRM Tools
                 </h3>
                 <p className="text-[#5b6475] text-sm leading-relaxed mt-auto">
@@ -396,19 +396,19 @@ export default function JobTrackerPage() {
           </div>
         </section>
         {/* ================= HOW IT WORKS ================= */}
-        <section id="how-it-works" className="bg-white py-28">
+        <section id="how-it-works" className="overflow-x-clip py-28 bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-20">
-              <span className="text-sm font-semibold tracking-wide text-[#ff4c00]">
+              <span className="text-sm font-semibold tracking-wide text-[#ff5a1f]">
                 HOW IT WORKS
               </span>
 
-              <h2 className="mt-4 text-4xl md:text-5xl font-extrabold text-[#0b1220]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 A smarter way to
                 <br />
-                <span className="text-[#ff4c00]">
+                <span className="text-[#ff5a1f]">
                   manage your job search
                 </span>
               </h2>
@@ -446,14 +446,14 @@ export default function JobTrackerPage() {
               ].map((item) => (
                 <div
                   key={item.step}
-                  className="bg-[#fff7f2] border border-[#ffd6c4] rounded-2xl p-1 hover:-translate-y-1 transition"
+                  className="bg-[#fff7f2] border border-[#ffd6c4] rounded-[24px] p-1 hover:-translate-y-1 transition"
                 >
                   <div className="bg-white rounded-xl p-8 h-full">
                     <div className="flex items-center gap-4 mb-4">
-                      <div className="w-10 h-10 rounded-full bg-[#ff4c00] text-white font-bold flex items-center justify-center">
+                      <div className="w-10 h-10 rounded-full bg-[#ff5a1f] text-white font-bold flex items-center justify-center">
                         {item.step}
                       </div>
-                      <h3 className="text-xl font-extrabold text-[#0b1220]">
+                      <h3 className="text-xl font-bold text-[#0b0b0b]">
                         {item.title}
                       </h3>
                     </div>
@@ -468,18 +468,18 @@ export default function JobTrackerPage() {
           </div>
         </section>
         {/* ================= WHO IS THIS FOR ================= */}
-        <section className="bg-[#fff7f2] py-28">
+        <section className="overflow-x-clip py-28 bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6">
 
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-20">
-              <span className="text-sm font-semibold tracking-wide text-[#ff4c00]">
+              <span className="text-sm font-semibold tracking-wide text-[#ff5a1f]">
                 WHO IT’S FOR
               </span>
 
-              <h2 className="mt-4 text-4xl md:text-5xl font-extrabold text-[#0b1220] leading-tight">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Who Is This <br />
-                <span className="text-[#ff4c00]">Job Application Tracker</span> For?
+                <span className="text-[#ff5a1f]">Job Application Tracker</span> For?
               </h2>
 
               <p className="mt-6 text-lg text-[#5b6475] leading-relaxed">
@@ -493,11 +493,11 @@ export default function JobTrackerPage() {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
               {/* Card 1 */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition">
-                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff4c00] font-bold">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 hover:-translate-y-1 transition">
+                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff5a1f] font-bold">
                   01
                 </div>
-                <h3 className="text-lg font-extrabold text-[#0b1220] mb-3">
+                <h3 className="text-lg font-bold text-[#0b0b0b] mb-3">
                   Active Job Seekers
                 </h3>
                 <p className="text-sm text-[#5b6475] leading-relaxed">
@@ -507,11 +507,11 @@ export default function JobTrackerPage() {
               </div>
 
               {/* Card 2 */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition">
-                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff4c00] font-bold">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 hover:-translate-y-1 transition">
+                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff5a1f] font-bold">
                   02
                 </div>
-                <h3 className="text-lg font-extrabold text-[#0b1220] mb-3">
+                <h3 className="text-lg font-bold text-[#0b0b0b] mb-3">
                   Spreadsheet-Tired Professionals
                 </h3>
                 <p className="text-sm text-[#5b6475] leading-relaxed">
@@ -521,11 +521,11 @@ export default function JobTrackerPage() {
               </div>
 
               {/* Card 3 */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition">
-                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff4c00] font-bold">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 hover:-translate-y-1 transition">
+                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff5a1f] font-bold">
                   03
                 </div>
-                <h3 className="text-lg font-extrabold text-[#0b1220] mb-3">
+                <h3 className="text-lg font-bold text-[#0b0b0b] mb-3">
                   Interview-Heavy Candidates
                 </h3>
                 <p className="text-sm text-[#5b6475] leading-relaxed">
@@ -535,11 +535,11 @@ export default function JobTrackerPage() {
               </div>
 
               {/* Card 4 */}
-              <div className="bg-white border border-[#ffd6c4] rounded-2xl p-8 shadow-sm hover:-translate-y-1 transition">
-                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff4c00] font-bold">
+              <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 hover:-translate-y-1 transition">
+                <div className="w-12 h-12 rounded-xl bg-[#fff1ea] flex items-center justify-center mb-6 text-[#ff5a1f] font-bold">
                   04
                 </div>
-                <h3 className="text-lg font-extrabold text-[#0b1220] mb-3">
+                <h3 className="text-lg font-bold text-[#0b0b0b] mb-3">
                   Serious Career Builders
                 </h3>
                 <p className="text-sm text-[#5b6475] leading-relaxed">
@@ -553,13 +553,13 @@ export default function JobTrackerPage() {
         </section>
 
 
-        <section className="bg-white py-24">
+        <section className="overflow-x-clip py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6">
             {/* ===== Heading ===== */}
             <div className="text-center max-w-4xl mx-auto mb-16">
-              <h2 className="text-4xl md:text-5xl font-extrabold leading-tight text-[#0b1220]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 How to Use FlashFire’s <br />
-                <span className="text-[#ff4c00]">Job Application Tracker</span>
+                <span className="text-[#ff5a1f]">Job Application Tracker</span>
               </h2>
             </div>
 
@@ -568,13 +568,13 @@ export default function JobTrackerPage() {
               <div className="grid lg:grid-cols-2 gap-14 items-center">
                 {/* Left text */}
                 <div>
-                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff4c00] mb-4">
-                    <span className="w-2 h-2 rounded-full bg-[#ff4c00]" />
+                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
+                    <span className="w-2 h-2 rounded-full bg-[#ff5a1f]" />
                     SAVE JOBS
                   </div>
 
-                  <h3 className="text-3xl md:text-4xl font-extrabold text-[#0b1220] leading-tight">
-                    Save Jobs <span className="text-[#ff4c00]">Effortlessly</span>
+                  <h3 className="text-3xl md:text-4xl font-bold text-[#0b0b0b] leading-tight">
+                    Save Jobs <span className="text-[#ff5a1f]">Effortlessly</span>
                   </h3>
 
                   <p className="mt-4 text-[#5b6475] leading-relaxed max-w-lg">
@@ -588,13 +588,13 @@ export default function JobTrackerPage() {
                 {/* Right visual */}
                 <div className="relative">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff1ea] to-[#fff8f4] border border-[#ffd6c4] p-8">
-                    <div className="bg-white rounded-2xl border border-[#ffd6c4] shadow-sm p-6">
+                    <div className="bg-white rounded-[24px] border border-[#ffd6c4] p-6">
                       <div className="flex gap-4">
                         <div className="w-1/3 space-y-2">
                           {["LinkedIn", "Wellfound", "Google", "Indeed", "Others"].map((x) => (
                             <div
                               key={x}
-                              className="bg-[#fff1ea] border border-[#ffd6c4] text-xs font-semibold text-[#0b1220] rounded-full px-3 py-2"
+                              className="bg-[#fff1ea] border border-[#ffd6c4] text-xs font-semibold text-[#0b0b0b] rounded-full px-3 py-2"
                             >
                               {x}
                             </div>
@@ -618,11 +618,11 @@ export default function JobTrackerPage() {
                 {/* Left visual */}
                 <div className="relative order-2 lg:order-1">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff7f2] to-[#fff1ea] border border-[#ffd6c4] p-8">
-                    <div className="bg-white rounded-2xl border border-[#ffd6c4] shadow-sm p-6">
+                    <div className="bg-white rounded-[24px] border border-[#ffd6c4] p-6">
                       <div className="grid grid-cols-3 gap-3">
                         {["Wishlist", "Applied", "Interview"].map((t) => (
                           <div key={t} className="bg-[#fff1ea] border border-[#ffd6c4] rounded-xl p-3">
-                            <div className="flex justify-between text-xs font-semibold text-[#0b1220] mb-2">
+                            <div className="flex justify-between text-xs font-semibold text-[#0b0b0b] mb-2">
                               <span>{t}</span>
                               <span>0{t === "Wishlist" ? 9 : t === "Applied" ? 5 : 2}</span>
                             </div>
@@ -640,13 +640,13 @@ export default function JobTrackerPage() {
 
                 {/* Right text */}
                 <div className="order-1 lg:order-2">
-                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff4c00] mb-4">
-                    <span className="w-2 h-2 rounded-full bg-[#ff4c00]" />
+                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
+                    <span className="w-2 h-2 rounded-full bg-[#ff5a1f]" />
                     ORGANIZE APPLICATIONS
                   </div>
 
-                  <h3 className="text-3xl md:text-4xl font-extrabold text-[#0b1220] leading-tight">
-                    Organize Your <span className="text-[#ff4c00]">Applications</span>
+                  <h3 className="text-3xl md:text-4xl font-bold text-[#0b0b0b] leading-tight">
+                    Organize Your <span className="text-[#ff5a1f]">Applications</span>
                   </h3>
 
                   <p className="mt-4 text-[#5b6475] leading-relaxed max-w-lg">
@@ -662,13 +662,13 @@ export default function JobTrackerPage() {
               <div className="grid lg:grid-cols-2 gap-14 items-center">
                 {/* Left text */}
                 <div>
-                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff4c00] mb-4">
-                    <span className="w-2 h-2 rounded-full bg-[#ff4c00]" />
+                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
+                    <span className="w-2 h-2 rounded-full bg-[#ff5a1f]" />
                     JOB INSIGHTS
                   </div>
 
-                  <h3 className="text-3xl md:text-4xl font-extrabold text-[#0b1220] leading-tight">
-                    Analyze <span className="text-[#ff4c00]">Your Progress</span>
+                  <h3 className="text-3xl md:text-4xl font-bold text-[#0b0b0b] leading-tight">
+                    Analyze <span className="text-[#ff5a1f]">Your Progress</span>
                   </h3>
 
                   <p className="mt-4 text-[#5b6475] leading-relaxed max-w-lg">
@@ -682,31 +682,31 @@ export default function JobTrackerPage() {
                 {/* Right visual */}
                 <div className="relative">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff1ea] to-[#fff8f4] border border-[#ffd6c4] p-8">
-                    <div className="bg-white rounded-2xl border border-[#ffd6c4] shadow-sm p-6">
-                      <div className="text-sm font-semibold text-[#0b1220] mb-4">
+                    <div className="bg-white rounded-[24px] border border-[#ffd6c4] p-6">
+                      <div className="text-sm font-semibold text-[#0b0b0b] mb-4">
                         Job Search Summary ✨
                       </div>
 
                       {/* simple "flow" mock */}
                       <div className="space-y-3">
                         <div className="flex items-center gap-3">
-                          <div className="w-24 text-xs font-semibold text-[#0b1220]">Applied</div>
-                          <div className="flex-1 h-3 rounded bg-[#ff4c00]/20" />
+                          <div className="w-24 text-xs font-semibold text-[#0b0b0b]">Applied</div>
+                          <div className="flex-1 h-3 rounded bg-[#ff5a1f]/20" />
                           <div className="w-10 text-xs text-[#5b6475]">50</div>
                         </div>
                         <div className="flex items-center gap-3">
-                          <div className="w-24 text-xs font-semibold text-[#0b1220]">Interview</div>
-                          <div className="flex-1 h-3 rounded bg-[#ff4c00]/15" />
+                          <div className="w-24 text-xs font-semibold text-[#0b0b0b]">Interview</div>
+                          <div className="flex-1 h-3 rounded bg-[#ff5a1f]/15" />
                           <div className="w-10 text-xs text-[#5b6475]">8</div>
                         </div>
                         <div className="flex items-center gap-3">
-                          <div className="w-24 text-xs font-semibold text-[#0b1220]">Accepted</div>
-                          <div className="flex-1 h-3 rounded bg-[#ff4c00]/10" />
+                          <div className="w-24 text-xs font-semibold text-[#0b0b0b]">Accepted</div>
+                          <div className="flex-1 h-3 rounded bg-[#ff5a1f]/10" />
                           <div className="w-10 text-xs text-[#5b6475]">2</div>
                         </div>
                         <div className="flex items-center gap-3">
-                          <div className="w-24 text-xs font-semibold text-[#0b1220]">Rejected</div>
-                          <div className="flex-1 h-3 rounded bg-[#ff4c00]/10" />
+                          <div className="w-24 text-xs font-semibold text-[#0b0b0b]">Rejected</div>
+                          <div className="flex-1 h-3 rounded bg-[#ff5a1f]/10" />
                           <div className="w-10 text-xs text-[#5b6475]">15</div>
                         </div>
                       </div>
@@ -720,13 +720,13 @@ export default function JobTrackerPage() {
                 {/* Left visual */}
                 <div className="relative order-2 lg:order-1">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff7f2] to-[#fff1ea] border border-[#ffd6c4] p-8">
-                    <div className="bg-white rounded-2xl border border-[#ffd6c4] shadow-sm p-6">
+                    <div className="bg-white rounded-[24px] border border-[#ffd6c4] p-6">
                       <div className="flex gap-4">
                         <div className="w-1/3 space-y-2">
                           {["Notes", "Contacts", "Docs", "History"].map((t) => (
                             <div
                               key={t}
-                              className="bg-[#fff1ea] border border-[#ffd6c4] rounded-full px-3 py-2 text-xs font-semibold text-[#0b1220]"
+                              className="bg-[#fff1ea] border border-[#ffd6c4] rounded-full px-3 py-2 text-xs font-semibold text-[#0b0b0b]"
                             >
                               {t}
                             </div>
@@ -734,7 +734,7 @@ export default function JobTrackerPage() {
                         </div>
 
                         <div className="flex-1 border border-[#ffd6c4] rounded-xl p-4">
-                          <div className="text-sm font-semibold text-[#0b1220] mb-3">
+                          <div className="text-sm font-semibold text-[#0b0b0b] mb-3">
                             Manage Contact
                           </div>
                           <div className="h-10 bg-gray-100 rounded-lg mb-3" />
@@ -748,13 +748,13 @@ export default function JobTrackerPage() {
 
                 {/* Right text */}
                 <div className="order-1 lg:order-2">
-                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff4c00] mb-4">
-                    <span className="w-2 h-2 rounded-full bg-[#ff4c00]" />
+                  <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
+                    <span className="w-2 h-2 rounded-full bg-[#ff5a1f]" />
                     TRACK CONTACTS
                   </div>
 
-                  <h3 className="text-3xl md:text-4xl font-extrabold text-[#0b1220] leading-tight">
-                    Manage Contacts <span className="text-[#ff4c00]">and Interviews</span>
+                  <h3 className="text-3xl md:text-4xl font-bold text-[#0b0b0b] leading-tight">
+                    Manage Contacts <span className="text-[#ff5a1f]">and Interviews</span>
                   </h3>
 
                   <p className="mt-4 text-[#5b6475] leading-relaxed max-w-lg">

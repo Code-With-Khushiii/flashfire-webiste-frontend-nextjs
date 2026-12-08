@@ -292,8 +292,8 @@ export default function FlashFireInterview() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaInterview) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
-      <main className="min-h-screen overflow-x-hidden bg-white text-[#111827]">
-        <section className="relative bg-gradient-to-b from-orange-50 via-white to-white px-4 py-20 sm:py-24">
+      <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+        <section className="relative px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1220px] items-center gap-8 lg:grid-cols-[250px_minmax(0,1fr)_270px]">
             <div className="order-2 grid gap-2 sm:grid-cols-2 lg:order-1 lg:block lg:space-y-6">
               {[
@@ -304,7 +304,7 @@ export default function FlashFireInterview() {
               ].map((item) => (
                   <div
                     key={item.label}
-                    className={`flex min-h-[42px] w-full items-center justify-center rounded-full border border-gray-100 bg-white px-4 text-center text-[15px] font-extrabold text-gray-900 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl lg:w-fit lg:min-w-[176px] ${item.offset}`}
+                    className={`flex min-h-[42px] w-full items-center justify-center rounded-full border border-[#f3eeea] bg-white px-4 text-center text-[15px] font-bold text-[#0b0b0b]  transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] lg:w-fit lg:min-w-[176px] ${item.offset}`}
                   >
                     {item.label}
                   </div>
@@ -312,15 +312,15 @@ export default function FlashFireInterview() {
             </div>
 
             <div className="order-1 text-center lg:order-2">
-              <span className="mb-5 inline-flex rounded-full bg-orange-50 border border-orange-200 px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="mb-5 inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 # Personalized Interview Practice
               </span>
-              <h1 className="text-[34px] font-extrabold leading-[1.12] tracking-normal text-gray-900 sm:text-[43px]">
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 Practice Real Interview Questions
                 <br />
                 and Perform With Confidence
               </h1>
-              <p className="mx-auto mt-6 max-w-[680px] text-[17px] font-medium leading-8 text-gray-600">
+              <p className="mx-auto mt-6 max-w-[680px] text-[17px] font-medium leading-8 text-[#4a4a4a]">
                 Practice interview questions tailored to your target role, receive instant feedback
                 on your answers, and improve your communication, structure, and confidence before
                 every interview.
@@ -328,7 +328,7 @@ export default function FlashFireInterview() {
               <button
                 {...getButtonProps()}
                 onClick={() => handleCTAClick("Start Interview Practice", "interview_tips_hero")}
-                className="mt-8 inline-flex h-[46px] min-w-[210px] items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#ff4c00] to-[#ff7a33] px-7 text-[14px] font-bold text-white shadow-lg shadow-orange-200/60 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl"
+                className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
               >
                 Start Interview Practice
                 <ArrowRight size={15} />
@@ -341,13 +341,13 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[980px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Everything You Need to Prepare for Interviews
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Practice realistic interview questions, improve your answers with actionable
                 feedback, and walk into every interview with greater confidence.
               </p>
@@ -358,13 +358,13 @@ export default function FlashFireInterview() {
                 return (
                   <article
                     key={item.title}
-                    className="h-full min-h-[210px] min-w-0 overflow-hidden rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                    className="h-full min-h-[210px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#ff4c00] to-[#ff7a33] text-white shadow-md shadow-orange-200">
+                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
                       <Icon size={21} />
                     </span>
-                    <h3 className="text-[16px] font-extrabold leading-6 text-gray-900">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-gray-600">{item.desc}</p>
+                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -372,13 +372,13 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-orange-50/40 px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1000px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Helping Job Seekers Prepare for Better Interviews
               </h2>
-              <p className="mt-6 text-[16px] font-medium text-gray-600">
+              <p className="mt-6 text-[16px] font-medium text-[#4a4a4a]">
                 Practice consistently and track real improvement in every interview session
               </p>
             </div>
@@ -387,18 +387,18 @@ export default function FlashFireInterview() {
               {stats.map((stat) => (
                 <article
                   key={`${stat.value}-${stat.label}`}
-                  className="h-full min-w-0 overflow-hidden rounded-2xl border border-gray-100 bg-white px-7 py-7 shadow-md transition-shadow hover:shadow-lg"
+                  className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-7 py-7 transition-shadow hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <p className="bg-gradient-to-r from-[#ff4c00] to-[#ff7a33] bg-clip-text text-center text-[36px] font-extrabold leading-none text-transparent">
+                  <p className="bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] bg-clip-text text-center text-[36px] font-bold leading-none text-transparent">
                     {stat.value}
                   </p>
-                  <p className="mt-4 text-center text-[10px] font-extrabold uppercase text-gray-600">
+                  <p className="mt-4 text-center text-[10px] font-bold uppercase text-[#4a4a4a]">
                     {stat.label}
                   </p>
-                  <ul className="mt-5 space-y-2 text-[12px] font-medium leading-5 text-gray-600">
+                  <ul className="mt-5 space-y-2 text-[12px] font-medium leading-5 text-[#4a4a4a]">
                     {stat.bullets.map((bullet) => (
                       <li key={bullet} className="flex gap-2">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#ff4c00]" />
+                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#ff5a1f]" />
                         {bullet}
                       </li>
                     ))}
@@ -409,13 +409,13 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[960px]">
             <div className="mb-12 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Who Can Benefit From Interview Practice?
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Whether you&apos;re preparing for your first interview or your next leadership
                 role, FlashFire helps you practice smarter and improve every answer.
               </p>
@@ -425,24 +425,24 @@ export default function FlashFireInterview() {
               {audience.map((item) => (
                 <article
                   key={item.title}
-                  className="h-full min-h-[128px] min-w-0 overflow-hidden rounded-2xl border border-gray-100 bg-white px-7 py-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                  className="h-full min-h-[128px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-7 py-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#ff4c00] to-[#ff7a33] text-white shadow-md shadow-orange-200">
+                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
                     <Users size={22} strokeWidth={2.5} />
                   </span>
-                  <h3 className="text-[17px] font-extrabold leading-tight text-gray-900">
+                  <h3 className="text-[17px] font-bold leading-tight text-[#0b0b0b]">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-[13px] font-medium leading-6 text-gray-600">{item.desc}</p>
+                  <p className="mt-2 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="bg-orange-50/40 px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[980px]">
-            <h2 className="mb-14 text-center text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+            <h2 className="mb-14 text-center text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               Why Job Seekers Practice With FlashFire
             </h2>
             <div className="grid auto-rows-fr gap-7 sm:grid-cols-2 lg:grid-cols-4">
@@ -451,13 +451,13 @@ export default function FlashFireInterview() {
                 return (
                   <article
                     key={item.title}
-                    className="h-full min-w-0 overflow-hidden rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                    className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#ff4c00] to-[#ff7a33] text-white shadow-md shadow-orange-200">
+                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
                       <Icon size={21} />
                     </span>
-                    <h3 className="text-[16px] font-extrabold leading-6 text-gray-900">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-gray-600">{item.desc}</p>
+                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -465,17 +465,17 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
-            <h2 className="mb-14 text-center text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+            <h2 className="mb-14 text-center text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               FlashFire vs Practicing Alone
             </h2>
-            <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
-              <div className="grid grid-cols-2 bg-gradient-to-r from-[#ff4c00] to-[#ff7a33]">
-                <div className="border-r border-white/20 px-2 py-3 text-center text-[11px] font-extrabold text-white sm:px-6 sm:py-4 sm:text-[14px]">
+            <div className="overflow-hidden rounded-[24px] border border-[#f3eeea]">
+              <div className="grid grid-cols-2 bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33]">
+                <div className="border-r border-white/20 px-2 py-3 text-center text-[11px] font-bold text-white sm:px-6 sm:py-4 sm:text-[14px]">
                   Practicing Alone
                 </div>
-                <div className="px-2 py-3 text-center text-[11px] font-extrabold text-white sm:px-6 sm:py-4 sm:text-[14px]">
+                <div className="px-2 py-3 text-center text-[11px] font-bold text-white sm:px-6 sm:py-4 sm:text-[14px]">
                   FlashFire
                 </div>
               </div>
@@ -487,12 +487,12 @@ export default function FlashFireInterview() {
                       index % 2 === 0 ? "bg-white" : "bg-gray-50/60"
                     }`}
                   >
-                    <div className="flex items-start gap-1.5 border-r border-gray-200 px-2 py-3 text-[11px] font-medium leading-snug text-gray-600 sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
+                    <div className="flex items-start gap-1.5 border-r border-[#f3eeea] px-2 py-3 text-[11px] font-medium leading-snug text-[#4a4a4a] sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
                       <X size={14} className="mt-0.5 shrink-0 text-red-500 sm:mt-0 sm:h-4 sm:w-4" />
                       {row.alone}
                     </div>
-                    <div className="flex items-start gap-1.5 px-2 py-3 text-[11px] font-medium leading-snug text-gray-900 sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
-                      <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#ff4c00] sm:mt-0 sm:h-4 sm:w-4" />
+                    <div className="flex items-start gap-1.5 px-2 py-3 text-[11px] font-medium leading-snug text-[#0b0b0b] sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
+                      <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#ff5a1f] sm:mt-0 sm:h-4 sm:w-4" />
                       {row.flashfire}
                     </div>
                   </div>
@@ -502,13 +502,13 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-orange-50/40 px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[980px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-gray-900 sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Practice Interviews in 3 Simple Steps
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-gray-600">
+              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Choose your target role, answer interview questions, receive feedback, and keep
                 improving until you&apos;re interview-ready.
               </p>
@@ -519,16 +519,16 @@ export default function FlashFireInterview() {
                 return (
                   <article
                     key={step.title}
-                    className="h-full min-w-0 overflow-hidden rounded-2xl border border-gray-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
+                    className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#ff4c00] to-[#ff7a33] text-white shadow-md shadow-orange-200">
+                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
                       <Icon size={21} />
                     </span>
-                    <p className="mb-2 text-[11px] font-extrabold uppercase text-[#ff4c00]">
+                    <p className="mb-2 text-[11px] font-bold uppercase text-[#ff5a1f]">
                       Step {index + 1}
                     </p>
-                    <h3 className="text-[16px] font-extrabold leading-6 text-gray-900">{step.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-gray-600">{step.desc}</p>
+                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{step.title}</h3>
+                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{step.desc}</p>
                   </article>
                 );
               })}
@@ -572,19 +572,19 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20">
+        <section className="px-4 py-20 bg-[#fffefd]">
           <div className="mx-auto max-w-[760px] text-center">
-            <h2 className="text-[34px] font-extrabold leading-tight text-gray-900">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               Ready for Your Next Interview?
             </h2>
-            <p className="mx-auto mt-5 max-w-[600px] text-[16px] font-medium leading-7 text-gray-600">
+            <p className="mx-auto mt-5 max-w-[600px] text-[16px] font-medium leading-7 text-[#4a4a4a]">
               Practice real interview questions, improve every answer with instant feedback, and
               walk into interviews with confidence.
             </p>
             <button
               {...getButtonProps()}
               onClick={() => handleCTAClick("Start Free Interview Practice", "interview_tips_final_cta")}
-              className="mt-8 inline-flex h-[46px] min-w-[190px] items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#ff4c00] to-[#ff7a33] px-7 text-[14px] font-bold text-white shadow-lg shadow-orange-200/60 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl"
+              className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
             >
               Start Free Interview Practice
               <ArrowRight size={15} />
@@ -599,22 +599,22 @@ export default function FlashFireInterview() {
 
 function ReadinessCard() {
   return (
-    <div className="mx-auto w-full max-w-[260px] rounded-2xl border border-orange-100 bg-white p-4 shadow-sm">
+    <div className="mx-auto w-full max-w-[260px] rounded-[24px] border border-[#f3eeea] bg-white p-4">
       <div className="mb-3 flex items-center justify-between">
-        <h3 className="text-[11px] font-extrabold text-gray-900">Track Your Interview Progress</h3>
-        <span className="text-[8px] font-extrabold text-[#ff4c00]">AI Assessment</span>
+        <h3 className="text-[11px] font-bold text-[#0b0b0b]">Track Your Interview Progress</h3>
+        <span className="text-[8px] font-bold text-[#ff5a1f]">AI Assessment</span>
       </div>
-      <p className="text-[8px] font-medium leading-4 text-gray-600">
+      <p className="text-[8px] font-medium leading-4 text-[#4a4a4a]">
         Monitor your communication, confidence, answer quality, and interview readiness after
         every practice session.
       </p>
       <div className="mt-4">
-        <div className="mb-2 flex justify-between text-[8px] font-medium text-gray-600">
+        <div className="mb-2 flex justify-between text-[8px] font-medium text-[#4a4a4a]">
           <span>Overall readiness</span>
           <span>72%</span>
         </div>
         <div className="h-1.5 rounded-full bg-orange-100">
-          <div className="h-full w-[72%] rounded-full bg-gradient-to-r from-[#ff4c00] to-[#ff7a33]" />
+          <div className="h-full w-[72%] rounded-full bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33]" />
         </div>
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2">
@@ -624,15 +624,15 @@ function ReadinessCard() {
           ["Confidence", "Average"],
           ["Structure", "Needs work"],
         ].map(([label, value]) => (
-          <div key={label} className="rounded-xl border border-orange-100 bg-orange-50 p-3">
-            <p className="text-[8px] font-medium text-gray-600">{label}</p>
-            <p className="mt-1 text-[8px] font-extrabold text-gray-900">{value}</p>
+          <div key={label} className="rounded-xl border border-[#f3eeea] bg-orange-50 p-3">
+            <p className="text-[8px] font-medium text-[#4a4a4a]">{label}</p>
+            <p className="mt-1 text-[8px] font-bold text-[#0b0b0b]">{value}</p>
           </div>
         ))}
       </div>
-      <div className="mt-4 rounded-xl border border-orange-100 bg-white p-3">
-        <p className="text-[8px] font-medium leading-4 text-gray-600">
-          <strong className="text-[#ff4c00]">AI Insight:</strong> Add more examples and metrics to
+      <div className="mt-4 rounded-xl border border-[#f3eeea] bg-white p-3">
+        <p className="text-[8px] font-medium leading-4 text-[#4a4a4a]">
+          <strong className="text-[#ff5a1f]">AI Insight:</strong> Add more examples and metrics to
           improve interview performance.
         </p>
       </div>
@@ -646,7 +646,7 @@ function TestimonialVideoSection() {
       <HomePageHappyUsers
         variant="pricing"
         heading="See How Job Seekers Improved Their Interview Performance"
-        headingClassName="mb-[560px] max-w-[430px] text-[38px] font-black leading-[1.1] tracking-[-0.02em] text-white max-[1024px]:mb-[420px] max-[1024px]:text-[32px] max-[768px]:mb-4 max-[768px]:max-w-[360px] max-[768px]:text-[28px] max-[480px]:text-[24px]"
+        headingClassName="mb-[560px] max-w-[430px] text-[38px] font-bold leading-[1.1] tracking-[-0.02em] text-white max-[1024px]:mb-[420px] max-[1024px]:text-[32px] max-[768px]:mb-4 max-[768px]:max-w-[360px] max-[768px]:text-[28px] max-[480px]:text-[24px]"
         ctaLabel="Start Practicing Free"
       />
       <HomePageHappyUsers variant="pricingVideos" />

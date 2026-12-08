@@ -415,19 +415,19 @@ export default function JobTrackerPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <Navbar />
-      <main className="min-h-screen overflow-x-hidden bg-white text-[#111827]">
+      <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero */}
-        <section className="bg-[#fff8f2] px-4 pb-16 pt-16 sm:pb-20 sm:pt-24">
+        <section className="px-4 pb-16 pt-16 sm:pb-20 sm:pt-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1180px] items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 <ClipboardList size={12} />
                 Job Application Tracker
               </span>
-              <h1 className="mt-6 text-[32px] font-extrabold leading-[1.15] text-[#111827] sm:text-[46px] sm:leading-[1.12]">
+              <h1 className="mt-6 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
                 Track Every Job Application in One Organized Dashboard
               </h1>
-              <p className="mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#596273] sm:text-[16px]">
+              <p className="mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#4a4a4a] sm:text-[16px]">
                 FlashFire helps you organize every stage of your job search, from saving job
                 opportunities and tracking applications to managing recruiter conversations and
                 interview progress, all in one centralized dashboard.
@@ -437,7 +437,7 @@ export default function JobTrackerPage() {
                 <button
                   {...getButtonProps()}
                   onClick={handleGetMeInterview}
-                  className="inline-flex h-[48px] items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-7 text-[13px] font-extrabold text-white shadow-[0_10px_30px_rgba(255,76,0,0.25)] transition duration-300 hover:-translate-y-0.5 hover:bg-black"
+                  className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 >
                   Get Me Interview
                   <ArrowRight size={15} />
@@ -445,16 +445,16 @@ export default function JobTrackerPage() {
                 <button
                   type="button"
                   onClick={handleHowItWorks}
-                  className="inline-flex h-[48px] items-center justify-center rounded-full border border-black/10 bg-white px-7 text-[13px] font-bold text-[#111827] transition duration-300 hover:-translate-y-0.5 hover:border-[#ff4c00]/40 hover:text-[#ff4c00]"
+                  className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
                 >
                   How It Works
                 </button>
               </div>
 
-              <div className="mt-9 grid max-w-[480px] grid-cols-1 gap-x-4 gap-y-3 text-[12px] font-semibold text-[#4b5565] sm:grid-cols-2">
+              <div className="mt-9 grid max-w-[480px] grid-cols-1 gap-x-4 gap-y-3 text-[12px] font-semibold text-[#4a4a4a] sm:grid-cols-2">
                 {heroChecklist.map((item) => (
                   <span key={item} className="inline-flex items-center gap-2">
-                    <CheckCircle size={13} className="shrink-0 text-[#ff4c00]" />
+                    <CheckCircle size={13} className="shrink-0 text-[#ff5a1f]" />
                     {item}
                   </span>
                 ))}
@@ -466,16 +466,16 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Everything you need */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex rounded-full border border-black/10 bg-[#f9fafb] px-4 py-1 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 What you get
               </span>
-              <h2 className="mt-4 text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Everything You Need to Organize Your Job Search
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Keep every job application, recruiter conversation, interview, and follow-up
                 organized in one place so you always know what to do next.
               </p>
@@ -487,15 +487,15 @@ export default function JobTrackerPage() {
                 return (
                   <article
                     key={card.title}
-                    className="group rounded-2xl border border-black/10 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                    className="group rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                       <Icon size={20} />
                     </span>
-                    <h3 className="text-[17px] font-extrabold leading-tight text-[#111827]">
+                    <h3 className="text-[17px] font-bold leading-tight text-[#0b0b0b]">
                       {card.title}
                     </h3>
-                    <p className="mt-3 text-[14px] font-medium leading-6 text-[#6b7280]">{card.copy}</p>
+                    <p className="mt-3 text-[14px] font-medium leading-6 text-[#4a4a4a]">{card.copy}</p>
                   </article>
                 );
               })}
@@ -504,16 +504,16 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Workflow */}
-        <section className="bg-[#fff8f2] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex rounded-full border border-black/10 bg-white px-4 py-1 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 Built for your job search
               </span>
-              <h2 className="mt-4 text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Stay Organized From Your First Application to Your Job Offer
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 FlashFire keeps every opportunity, application, recruiter, and interview organized
                 so nothing gets missed during your job search.
               </p>
@@ -523,15 +523,15 @@ export default function JobTrackerPage() {
               {workflowCards.map((card) => (
                 <article
                   key={card.title}
-                  className="group rounded-2xl border border-black/10 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                  className="group rounded-[24px] border border-[#f3eeea] bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                  <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                     <FileText size={20} />
                   </span>
-                  <h3 className="text-[16px] font-extrabold leading-tight text-[#111827]">
+                  <h3 className="text-[16px] font-bold leading-tight text-[#0b0b0b]">
                     {card.title}
                   </h3>
-                  <p className="mt-3 text-[13px] font-medium leading-6 text-[#6b7280]">{card.copy}</p>
+                  <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{card.copy}</p>
                 </article>
               ))}
             </div>
@@ -539,13 +539,13 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Who is this for */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1080px] gap-10 md:grid-cols-[1fr_1.15fr] md:items-start">
             <div className="text-center md:text-left">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Who Benefits From FlashFire&apos;s Job Tracker?
               </h2>
-              <p className="mx-auto mt-5 max-w-[420px] text-[15px] font-medium leading-7 text-[#6b7280] md:mx-0">
+              <p className="mx-auto mt-5 max-w-[420px] text-[15px] font-medium leading-7 text-[#4a4a4a] md:mx-0">
                 Whether you&apos;re applying to a few roles or hundreds, FlashFire helps you stay
                 organized throughout your job search.
               </p>
@@ -555,16 +555,16 @@ export default function JobTrackerPage() {
               {audienceItems.map((item) => (
                 <article
                   key={item.title}
-                  className="flex items-start gap-4 rounded-2xl border border-black/10 bg-white p-5 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_32px_rgba(255,76,0,0.08)]"
+                  className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] bg-white p-5 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff4c00]">
+                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#fff0e9] text-[#ff5a1f]">
                     <CheckCircle size={16} />
                   </span>
                   <div>
-                    <p className="text-[14px] font-extrabold leading-5 text-[#111827] sm:text-[15px]">
+                    <p className="text-[14px] font-bold leading-5 text-[#0b0b0b] sm:text-[15px]">
                       {item.title}
                     </p>
-                    <p className="mt-1 text-[13px] font-medium leading-5 text-[#6b7280]">
+                    <p className="mt-1 text-[13px] font-medium leading-5 text-[#4a4a4a]">
                       {item.description}
                     </p>
                   </div>
@@ -575,13 +575,13 @@ export default function JobTrackerPage() {
         </section>
 
         {/* How it works — split steps */}
-        <section id="how-it-works" className="bg-[#fff8f2] px-4 py-16 sm:py-24">
+        <section id="how-it-works" className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1000px]">
             <div className="mx-auto mb-14 max-w-[620px] text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Organize Your Job Search in 4 Simple Steps
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Save opportunities, organize applications, monitor your progress, and manage
                 recruiter conversations, all from one dashboard.
               </p>
@@ -591,16 +591,16 @@ export default function JobTrackerPage() {
               {useSteps.map((step, index) => (
                 <div key={step.title} className="grid items-center gap-8 sm:grid-cols-2 sm:gap-12">
                   <div className={step.reverse ? "sm:order-2" : ""}>
-                    <span className="text-[13px] font-bold text-[#ff4c00]">
+                    <span className="text-[13px] font-bold text-[#ff5a1f]">
                       Step {String(index + 1).padStart(2, "0")}
                     </span>
                     <p className="mt-2 text-[11px] font-bold uppercase tracking-wide text-[#9ca3af]">
                       {step.eyebrow}
                     </p>
-                    <h3 className="mt-3 text-[22px] font-extrabold leading-tight text-[#111827]">
+                    <h3 className="mt-3 text-[22px] font-bold leading-tight text-[#0b0b0b]">
                       {step.title}
                     </h3>
-                    <p className="mt-3 max-w-[420px] text-[15px] font-medium leading-7 text-[#6b7280]">
+                    <p className="mt-3 max-w-[420px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                       {step.copy}
                     </p>
                   </div>
@@ -614,13 +614,13 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Spreadsheet comparison */}
-        <section className="bg-white px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <h2 className="text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why FlashFire Beats Tracking Job Applications in Spreadsheets
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 Spreadsheets become difficult to maintain as your job search grows. FlashFire
                 keeps everything organized automatically.
               </p>
@@ -635,16 +635,16 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Problem vs solution */}
-        <section className="bg-[#f9fafb] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex rounded-full border border-black/10 bg-white px-4 py-1 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 The problem with modern job search
               </span>
-              <h2 className="mt-4 text-[28px] font-extrabold leading-[1.15] text-[#111827] sm:text-[38px]">
+              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Most Job Searches Become Disorganized
               </h2>
-              <p className="mt-4 text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 As applications increase, it&apos;s easy to lose track of interviews, recruiter
                 conversations, and follow-ups.
               </p>
@@ -659,17 +659,17 @@ export default function JobTrackerPage() {
         </section>
 
         {/* Closing CTA */}
-        <section className="bg-[#fff8f2] px-4 py-16 sm:py-24">
+        <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
-            <div className="relative overflow-hidden rounded-[28px] bg-[#ff4c00] px-6 py-14 text-center sm:px-12 sm:py-16">
+            <div className="relative overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-6 py-14 text-center sm:px-12 sm:py-16">
               <div className="pointer-events-none absolute inset-0">
-                <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-white/10 sm:h-56 sm:w-56" />
+                <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-[#fff3ed] sm:h-56 sm:w-56" />
               </div>
               <div className="relative mx-auto max-w-[620px]">
-                <h2 className="text-[28px] font-extrabold leading-[1.2] text-white sm:text-[38px]">
+                <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                   Ready to Organize Your Job Search?
                 </h2>
-                <p className="mx-auto mt-5 max-w-[480px] text-[15px] font-medium leading-7 text-white/85">
+                <p className="mx-auto mt-5 max-w-[480px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                   Save jobs in one click, track every application, and keep recruiters and
                   interviews organized in a single dashboard.
                 </p>
@@ -677,7 +677,7 @@ export default function JobTrackerPage() {
                   <button
                     {...getButtonProps()}
                     onClick={handleGetMeInterview}
-                    className="inline-flex h-[48px] items-center justify-center gap-2 rounded-full bg-white px-8 text-[13px] font-extrabold text-[#ff4c00] transition duration-300 hover:-translate-y-0.5 hover:bg-black hover:text-white"
+                    className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                   >
                     Get Me Interview
                     <ArrowRight size={14} />
@@ -737,12 +737,12 @@ function ComparisonTable({
   rows: { left: string; right: string }[];
 }) {
   return (
-    <div className="overflow-hidden rounded-2xl border border-black/10 bg-white shadow-sm">
-      <div className="grid grid-cols-2 border-b border-black/10 bg-[#f9fafb]">
-        <div className="border-r border-black/10 p-3 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#9ca3af] sm:p-5 sm:text-[12px]">
+    <div className="overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white">
+      <div className="grid grid-cols-2 border-b border-[#f3eeea] bg-[#f9fafb]">
+        <div className="border-r border-[#f3eeea] p-3 text-center text-[11px] font-bold uppercase tracking-wide text-[#9ca3af] sm:p-5 sm:text-[12px]">
           {leftLabel}
         </div>
-        <div className="p-3 text-center text-[11px] font-extrabold uppercase tracking-wide text-[#ff4c00] sm:p-5 sm:text-[12px]">
+        <div className="p-3 text-center text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f] sm:p-5 sm:text-[12px]">
           {rightLabel}
         </div>
       </div>
@@ -750,15 +750,15 @@ function ComparisonTable({
         <div
           key={row.left}
           className={`grid grid-cols-2 ${
-            index !== rows.length - 1 ? "border-b border-black/10" : ""
+            index !== rows.length - 1 ? "border-b border-[#f3eeea]" : ""
           }`}
         >
-          <div className="flex items-start gap-2 border-r border-black/10 p-3 text-[12px] font-medium leading-5 text-[#6b7280] sm:items-center sm:p-5 sm:text-[13px]">
+          <div className="flex items-start gap-2 border-r border-[#f3eeea] p-3 text-[12px] font-medium leading-5 text-[#4a4a4a] sm:items-center sm:p-5 sm:text-[13px]">
             <XCircle size={16} className="mt-0.5 shrink-0 text-[#d1d5db] sm:mt-0" />
             {row.left}
           </div>
-          <div className="flex items-start gap-2 p-3 text-[12px] font-extrabold leading-5 text-[#111827] sm:items-center sm:p-5 sm:text-[13px]">
-            <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff4c00] sm:mt-0" />
+          <div className="flex items-start gap-2 p-3 text-[12px] font-bold leading-5 text-[#0b0b0b] sm:items-center sm:p-5 sm:text-[13px]">
+            <Check size={16} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff5a1f] sm:mt-0" />
             {row.right}
           </div>
         </div>
@@ -783,16 +783,16 @@ function HeroTrackerMockup({ onAdd }: { onAdd: () => void }) {
             "radial-gradient(60% 60% at 50% 40%, rgba(255,76,0,0.1) 0%, rgba(255,76,0,0) 70%)",
         }}
       />
-      <div className="rounded-2xl border border-black/10 bg-white p-6 shadow-[0_24px_60px_rgba(17,24,39,0.1)] sm:p-8">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-6 sm:p-8">
         <div className="mb-6 flex items-start justify-between gap-3">
           <div>
-            <p className="text-[14px] font-extrabold text-[#111827]">My job search</p>
-            <p className="text-[11px] font-semibold text-[#7a8290]">Track everything in one place</p>
+            <p className="text-[14px] font-bold text-[#0b0b0b]">My job search</p>
+            <p className="text-[11px] font-semibold text-[#4a4a4a]">Track everything in one place</p>
           </div>
           <button
             type="button"
             onClick={onAdd}
-            className="shrink-0 rounded-full bg-[#ff4c00] px-4 py-2 text-[11px] font-bold text-white transition hover:bg-black"
+            className="shrink-0 rounded-full bg-[#f05a20] px-4 py-2 text-[12px] font-semibold text-white transition hover:bg-[#dd4e16]"
           >
             Add More
           </button>
@@ -801,26 +801,26 @@ function HeroTrackerMockup({ onAdd }: { onAdd: () => void }) {
           {columns.map((column) => (
             <div
               key={column.title}
-              className="min-w-0 rounded-xl border border-[#ff4c00]/15 bg-[#fff0e9] p-2.5 sm:p-3"
+              className="min-w-0 rounded-xl border border-[#ff5a1f]/15 bg-[#fff0e9] p-2.5 sm:p-3"
             >
-              <div className="mb-3 flex items-center justify-between gap-1 text-[9px] font-extrabold text-[#111827] sm:text-[10px]">
+              <div className="mb-3 flex items-center justify-between gap-1 text-[9px] font-bold text-[#0b0b0b] sm:text-[10px]">
                 <span className="truncate">{column.title}</span>
-                <span className="text-[#ff4c00]">{column.count}</span>
+                <span className="text-[#ff5a1f]">{column.count}</span>
               </div>
               <div className="space-y-2">
                 {[1, 2, 3].map((item) => (
                   <div
                     key={item}
-                    className="h-7 rounded-md border border-[#ff4c00]/10 bg-white"
+                    className="h-7 rounded-md border border-[#ff5a1f]/10 bg-white"
                   />
                 ))}
               </div>
             </div>
           ))}
         </div>
-        <div className="mt-6 flex items-center gap-2 border-t border-black/5 pt-5">
-          <CheckCircle size={14} className="text-[#ff4c00]" />
-          <span className="text-[11px] font-semibold text-[#6b7280]">
+        <div className="mt-6 flex items-center gap-2 border-t border-[#f3eeea] pt-5">
+          <CheckCircle size={14} className="text-[#ff5a1f]" />
+          <span className="text-[11px] font-semibold text-[#4a4a4a]">
             Applications, recruiters, and interviews in sync
           </span>
         </div>
@@ -832,8 +832,8 @@ function HeroTrackerMockup({ onAdd }: { onAdd: () => void }) {
 function StepVisual({ type }: { type: string }) {
   if (type === "source") {
     return (
-      <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
           <Target size={14} />
           Save from anywhere
         </div>
@@ -842,7 +842,7 @@ function StepVisual({ type }: { type: string }) {
             {["LinkedIn", "Wellfound", "Google", "Indeed"].map((item) => (
               <div
                 key={item}
-                className="rounded-full border border-[#ff4c00]/15 bg-[#fff0e9] px-3 py-2 text-center text-[11px] font-bold text-[#111827] sm:text-left"
+                className="rounded-full border border-[#ff5a1f]/15 bg-[#fff0e9] px-3 py-2 text-center text-[11px] font-bold text-[#0b0b0b] sm:text-left"
               >
                 {item}
               </div>
@@ -851,9 +851,9 @@ function StepVisual({ type }: { type: string }) {
           <div className="min-w-0 flex-1 space-y-3">
             <div className="h-3 w-24 max-w-full rounded bg-[#eef0f3]" />
             <div className="h-3 w-40 max-w-full rounded bg-[#eef0f3]" />
-            <div className="flex items-center gap-2 rounded-lg border border-[#ff4c00]/15 bg-[#fff0e9] px-3 py-3">
-              <CheckCircle size={16} className="shrink-0 text-[#ff4c00]" />
-              <div className="h-2.5 w-2/3 rounded bg-[#ff4c00]/25" />
+            <div className="flex items-center gap-2 rounded-lg border border-[#ff5a1f]/15 bg-[#fff0e9] px-3 py-3">
+              <CheckCircle size={16} className="shrink-0 text-[#ff5a1f]" />
+              <div className="h-2.5 w-2/3 rounded bg-[#ff5a1f]/25" />
             </div>
           </div>
         </div>
@@ -863,20 +863,20 @@ function StepVisual({ type }: { type: string }) {
 
   if (type === "board") {
     return (
-      <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
           <ClipboardList size={14} />
           Organized by stage
         </div>
         <div className="grid min-w-0 grid-cols-3 gap-2.5 sm:gap-3">
           {["Wishlist", "Applied", "Interview"].map((item) => (
-            <div key={item} className="min-w-0 rounded-xl border border-[#ff4c00]/15 bg-[#fff0e9] p-2.5 sm:p-3">
-              <div className="mb-3 truncate text-[9px] font-extrabold text-[#111827] sm:text-[10px]">
+            <div key={item} className="min-w-0 rounded-xl border border-[#ff5a1f]/15 bg-[#fff0e9] p-2.5 sm:p-3">
+              <div className="mb-3 truncate text-[9px] font-bold text-[#0b0b0b] sm:text-[10px]">
                 {item}
               </div>
               <div className="space-y-2">
                 {[1, 2, 3].map((row) => (
-                  <div key={row} className="h-7 rounded-md border border-[#ff4c00]/10 bg-white" />
+                  <div key={row} className="h-7 rounded-md border border-[#ff5a1f]/10 bg-white" />
                 ))}
               </div>
             </div>
@@ -888,8 +888,8 @@ function StepVisual({ type }: { type: string }) {
 
   if (type === "chart") {
     return (
-      <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+      <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+        <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
           <BarChart3 size={14} />
           Job search summary
         </div>
@@ -900,12 +900,12 @@ function StepVisual({ type }: { type: string }) {
             { label: "Accepted", value: 2, width: "w-[44%]" },
             { label: "Rejected", value: 15, width: "w-[32%]" },
           ].map((item) => (
-            <div key={item.label} className="flex items-center gap-3 text-[11px] font-bold text-[#111827]">
+            <div key={item.label} className="flex items-center gap-3 text-[11px] font-bold text-[#0b0b0b]">
               <span className="w-16 shrink-0 sm:w-20">{item.label}</span>
               <span className="h-3 flex-1 rounded bg-[#eef0f3]">
-                <span className={`block h-3 rounded bg-[#ff4c00]/25 ${item.width}`} />
+                <span className={`block h-3 rounded bg-[#ff5a1f]/25 ${item.width}`} />
               </span>
-              <span className="w-8 shrink-0 text-right text-[#6b7280]">{item.value}</span>
+              <span className="w-8 shrink-0 text-right text-[#4a4a4a]">{item.value}</span>
             </div>
           ))}
         </div>
@@ -914,8 +914,8 @@ function StepVisual({ type }: { type: string }) {
   }
 
   return (
-    <div className="rounded-2xl border border-black/10 bg-white p-5 shadow-sm sm:p-6">
-      <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff4c00]">
+    <div className="rounded-[24px] border border-[#f3eeea] bg-white p-5 sm:p-6">
+      <div className="mb-4 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wide text-[#ff5a1f]">
         <FileText size={14} />
         Manage contacts
       </div>
@@ -924,7 +924,7 @@ function StepVisual({ type }: { type: string }) {
           {["Notes", "Contacts", "Docs", "History"].map((item) => (
             <div
               key={item}
-              className="rounded-full border border-[#ff4c00]/15 bg-[#fff0e9] px-3 py-2 text-center text-[11px] font-bold text-[#111827] sm:text-left"
+              className="rounded-full border border-[#ff5a1f]/15 bg-[#fff0e9] px-3 py-2 text-center text-[11px] font-bold text-[#0b0b0b] sm:text-left"
             >
               {item}
             </div>
@@ -933,7 +933,7 @@ function StepVisual({ type }: { type: string }) {
         <div className="min-w-0 flex-1">
           <div className="mb-3 h-3 w-28 max-w-full rounded bg-[#dfe3ea]" />
           <div className="h-12 rounded-lg bg-[#f0f1f4]" />
-          <div className="mt-3 h-16 rounded-lg border border-[#ff4c00]/15 bg-[#fff0e9]" />
+          <div className="mt-3 h-16 rounded-lg border border-[#ff5a1f]/15 bg-[#fff0e9]" />
         </div>
       </div>
     </div>

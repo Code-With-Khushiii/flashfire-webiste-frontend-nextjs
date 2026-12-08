@@ -345,8 +345,8 @@ export default function PrecisionTargetingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar />
-      <main className="min-h-screen overflow-x-hidden bg-white text-[#111827]">
-        <section className="relative min-h-[510px] overflow-hidden bg-[#fffaf7] px-4 pt-[92px]">
+      <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+        <section className="relative min-h-[510px] overflow-hidden px-4 pt-[92px] bg-[#fffefd]">
           <div
             className="pointer-events-none absolute inset-x-0 top-0 h-[520px]"
             style={{
@@ -368,16 +368,16 @@ export default function PrecisionTargetingPage() {
             <HeroFloatingPill className="right-[181px] top-[270px] hidden lg:flex" label="No login required" />
 
             <div className="mx-auto max-w-[640px] text-center">
-              <span className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#fff0e9] px-5 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-[#ff4c00]">
+              <span className="mb-6 inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 <Target size={13} />
                 Higher Match Job Applications
               </span>
-              <h1 className="text-[34px] font-extrabold leading-[1.15] tracking-normal text-[#111827] sm:text-[42px]">
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[3.5rem] xl:text-[4.25rem]">
                 Apply to Jobs You&apos;re Most
                 <br className="hidden sm:block" />
                 Likely to Get Interviewed For
               </h1>
-              <p className="mx-auto mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#596273]">
+              <p className="mx-auto mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
                 FlashFire identifies the jobs that best match your skills, experience, resume, and
                 career goals, helping you focus your applications on opportunities with a higher
                 likelihood of interview calls.
@@ -387,7 +387,7 @@ export default function PrecisionTargetingPage() {
                 <button
                   {...getButtonProps()}
                   onClick={handleGetMeInterview}
-                  className="inline-flex h-[46px] w-full items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-7 text-[13px] font-extrabold text-white shadow-[0_10px_30px_rgba(255,76,0,0.3)] transition duration-300 hover:-translate-y-0.5 hover:bg-black sm:w-auto sm:min-w-[168px]"
+                  className="w-full sm:w-auto inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 >
                   Find My Best-Match Jobs
                   <ArrowRight size={14} />
@@ -395,19 +395,19 @@ export default function PrecisionTargetingPage() {
                 <button
                   type="button"
                   onClick={handleHowItWorks}
-                  className="inline-flex h-[46px] w-full items-center justify-center rounded-full border border-black/10 bg-white px-7 text-[13px] font-extrabold text-[#111827] transition duration-300 hover:-translate-y-0.5 hover:border-[#ff4c00]/40 hover:text-[#ff4c00] sm:w-auto sm:min-w-[128px]"
+                  className="w-full sm:w-auto inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
                 >
                   How It Works
                 </button>
               </div>
 
-              <div className="mt-7 flex items-center justify-center gap-6 text-[11px] font-semibold text-[#4b5565]">
+              <div className="mt-7 flex items-center justify-center gap-6 text-[11px] font-semibold text-[#4a4a4a]">
                 <span className="inline-flex items-center gap-2">
-                  <CheckCircle size={14} className="text-[#ff4c00]" />
+                  <CheckCircle size={14} className="text-[#ff5a1f]" />
                   No signup required
                 </span>
                 <span className="inline-flex items-center gap-2">
-                  <Shield size={14} className="text-[#ff4c00]" />
+                  <Shield size={14} className="text-[#ff5a1f]" />
                   100% secure
                 </span>
               </div>
@@ -415,15 +415,15 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[860px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Most Job Seekers Don&apos;t
                 <br />
                 Get Enough Interviews
               </h2>
-              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#6b7280]">
+              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#4a4a4a]">
                 Many applicants spend hours applying to every available role without knowing whether
                 they&apos;re actually a good match. The result is more rejections, wasted time, and
                 fewer interview opportunities.
@@ -431,29 +431,29 @@ export default function PrecisionTargetingPage() {
             </div>
 
             <div className="grid gap-5 md:grid-cols-2">
-              <div className="rounded-2xl border border-black/10 bg-[#f9fafb] p-6 sm:p-8">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-black/5 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-[#6b7280]">
+              <div className="rounded-[24px] border border-[#f3eeea] bg-[#f9fafb] p-6 sm:p-8">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-black/5 px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#4a4a4a]">
                   <Zap size={14} className="text-[#9ca3af]" />
                   Without FlashFire
                 </div>
                 <ul className="space-y-4">
                   {problemComparison.map(([without]) => (
-                    <li key={without} className="flex items-start gap-3 text-[15px] font-medium text-[#6b7280]">
+                    <li key={without} className="flex items-start gap-3 text-[15px] font-medium text-[#4a4a4a]">
                       <X size={18} className="mt-0.5 flex-shrink-0 text-[#d1d5db]" />
                       {without}
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-[#ff4c00]/15 bg-[#fff3ee] p-6 shadow-[0_16px_32px_rgba(255,76,0,0.08)] sm:p-8">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#ff4c00] px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-white">
+              <div className="rounded-[24px] border border-[#ff5a1f]/15 bg-[#fff3ee] p-6 sm:p-8">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#ff5a1f] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-white">
                   <Check size={14} strokeWidth={3} />
                   With FlashFire
                 </div>
                 <ul className="space-y-4">
                   {problemComparison.map(([without, withFlashFire]) => (
-                    <li key={without} className="flex items-start gap-3 text-[15px] font-semibold text-[#111827]">
-                      <Check size={18} strokeWidth={3} className="mt-0.5 flex-shrink-0 text-[#ff4c00]" />
+                    <li key={without} className="flex items-start gap-3 text-[15px] font-semibold text-[#0b0b0b]">
+                      <Check size={18} strokeWidth={3} className="mt-0.5 flex-shrink-0 text-[#ff5a1f]" />
                       {withFlashFire}
                     </li>
                   ))}
@@ -463,23 +463,23 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section className="bg-[#fffaf7] px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[860px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Targeted Job Applications
                 <br />
                 Beat Mass Applying
               </h2>
-              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#6b7280]">
+              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#4a4a4a]">
                 Sending hundreds of applications doesn&apos;t guarantee interviews. Applying
                 strategically to the right opportunities delivers better results with less effort.
               </p>
             </div>
 
             <div className="grid gap-5 md:grid-cols-2">
-              <div className="rounded-2xl border border-black/10 bg-[#f9fafb] p-6 sm:p-8">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-black/5 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-[#6b7280]">
+              <div className="rounded-[24px] border border-[#f3eeea] bg-[#f9fafb] p-6 sm:p-8">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-black/5 px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-[#4a4a4a]">
                   <Zap size={14} className="text-[#9ca3af]" />
                   Mass Applying
                 </div>
@@ -492,15 +492,15 @@ export default function PrecisionTargetingPage() {
                     "No clear strategy",
                     "Repetitive applications",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[15px] font-medium text-[#6b7280]">
+                    <li key={item} className="flex items-start gap-3 text-[15px] font-medium text-[#4a4a4a]">
                       <X size={18} className="mt-0.5 flex-shrink-0 text-[#d1d5db]" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-[#ff4c00]/15 bg-[#fff3ee] p-6 shadow-[0_16px_32px_rgba(255,76,0,0.08)] sm:p-8">
-                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#ff4c00] px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wide text-white">
+              <div className="rounded-[24px] border border-[#ff5a1f]/15 bg-[#fff3ee] p-6 sm:p-8">
+                <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#ff5a1f] px-4 py-1.5 text-[11px] font-bold uppercase tracking-wide text-white">
                   <Check size={14} strokeWidth={3} />
                   FlashFire&apos;s Precision Targeting
                 </div>
@@ -513,8 +513,8 @@ export default function PrecisionTargetingPage() {
                     "Data-driven targeting",
                     "Quality over quantity",
                   ].map((item) => (
-                    <li key={item} className="flex items-start gap-3 text-[15px] font-semibold text-[#111827]">
-                      <Check size={18} strokeWidth={3} className="mt-0.5 flex-shrink-0 text-[#ff4c00]" />
+                    <li key={item} className="flex items-start gap-3 text-[15px] font-semibold text-[#0b0b0b]">
+                      <Check size={18} strokeWidth={3} className="mt-0.5 flex-shrink-0 text-[#ff5a1f]" />
                       {item}
                     </li>
                   ))}
@@ -524,13 +524,13 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Who Benefits From Precision Job Targeting?
               </h2>
-              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#6b7280]">
+              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#4a4a4a]">
                 Whether you&apos;re applying for your first job or your next leadership role,
                 FlashFire helps you focus on opportunities that match your background and career
                 goals.
@@ -542,13 +542,13 @@ export default function PrecisionTargetingPage() {
                 return (
                   <article
                     key={item.title}
-                    className="group h-full min-h-[160px] min-w-0 overflow-hidden rounded-2xl border border-black/10 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                    className="group h-full min-h-[160px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                       <Icon size={20} />
                     </span>
-                    <h3 className="text-[16px] font-extrabold text-[#111827]">{item.title}</h3>
-                    <p className="mt-3 text-[13px] font-medium leading-6 text-[#6b7280]">{item.desc}</p>
+                    <h3 className="text-[16px] font-bold text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -556,13 +556,13 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section id="how-it-works" className="bg-[#fffaf7] px-4 py-20 sm:py-24">
+        <section id="how-it-works" className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[760px]">
             <div className="mb-12 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 How FlashFire Finds Your Best Job Matches
               </h2>
-              <p className="mt-6 text-[15px] font-medium text-[#6b7280]">
+              <p className="mt-6 text-[15px] font-medium text-[#4a4a4a]">
                 Every recommendation is designed to help you spend less time searching and more time
                 interviewing.
               </p>
@@ -574,18 +574,18 @@ export default function PrecisionTargetingPage() {
                 return (
                   <article
                     key={item.title}
-                    className="relative h-full min-h-[135px] min-w-0 overflow-hidden rounded-2xl border border-black/10 bg-white px-7 py-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                    className="relative h-full min-h-[135px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-7 py-6 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="pointer-events-none absolute right-5 top-5 text-3xl font-black leading-none text-[#ff4c00]/10">
+                    <span className="pointer-events-none absolute right-5 top-5 text-3xl font-bold leading-none text-[#ff5a1f]/10">
                       {String(index + 1).padStart(2, "0")}
                     </span>
-                    <span className="relative mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00]">
+                    <span className="relative mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f]">
                       <Icon size={20} />
                     </span>
-                    <h3 className="relative text-[19px] font-extrabold leading-tight text-[#111827]">
+                    <h3 className="relative text-[19px] font-bold leading-tight text-[#0b0b0b]">
                       {item.title}
                     </h3>
-                    <p className="relative mt-2 text-[13px] font-medium leading-5 text-[#6b7280]">{item.desc}</p>
+                    <p className="relative mt-2 text-[13px] font-medium leading-5 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -593,13 +593,13 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[960px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Job Seekers Choose Precision Targeting
               </h2>
-              <p className="mt-6 text-[16px] font-medium text-[#6b7280]">
+              <p className="mt-6 text-[16px] font-medium text-[#4a4a4a]">
                 Applying to better-matched opportunities can improve interview rates while reducing
                 unnecessary applications.
               </p>
@@ -608,25 +608,25 @@ export default function PrecisionTargetingPage() {
               {stats.map((stat) => (
                 <article
                   key={stat.label}
-                  className="flex h-full min-w-0 flex-col items-center justify-center gap-4 overflow-hidden rounded-2xl border border-black/10 bg-[#fffaf7] px-8 py-8 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                  className="flex h-full min-w-0 flex-col items-center justify-center gap-4 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-[#fffaf7] px-8 py-8 text-center transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#fff0e9] text-[#ff4c00]">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[#fff0e9] text-[#ff5a1f]">
                     <CheckCircle size={24} />
                   </span>
-                  <p className="text-[13px] font-extrabold uppercase tracking-wide text-[#6b7280]">{stat.label}</p>
+                  <p className="text-[13px] font-bold uppercase tracking-wide text-[#4a4a4a]">{stat.label}</p>
                 </article>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="bg-[#fffaf7] px-4 py-20 sm:py-24">
+        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
             <div className="mb-14 text-center">
-              <h2 className="text-[34px] font-extrabold leading-[1.08] text-[#111827] sm:text-[42px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Precision Job Targeting Works
               </h2>
-              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#6b7280]">
+              <p className="mx-auto mt-5 max-w-[620px] text-[16px] font-medium text-[#4a4a4a]">
                 Applying to fewer, better-matched jobs often produces stronger results than sending
                 hundreds of applications.
               </p>
@@ -637,13 +637,13 @@ export default function PrecisionTargetingPage() {
                 return (
                   <article
                     key={item.title}
-                    className="group h-full min-h-[160px] min-w-0 overflow-hidden rounded-2xl border border-black/10 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#ff4c00]/30 hover:shadow-[0_16px_32px_rgba(255,76,0,0.1)]"
+                    className="group h-full min-h-[160px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff4c00] transition duration-300 group-hover:bg-[#ff4c00] group-hover:text-white">
+                    <span className="mb-6 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
                       <Icon size={20} />
                     </span>
-                    <h3 className="text-[16px] font-extrabold text-[#111827]">{item.title}</h3>
-                    <p className="mt-3 text-[13px] font-medium leading-6 text-[#6b7280]">{item.desc}</p>
+                    <h3 className="text-[16px] font-bold text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -681,28 +681,28 @@ export default function PrecisionTargetingPage() {
           </div>
         </section>
 
-        <section className="relative overflow-hidden bg-[#fffaf7] px-4 py-20">
+        <section className="relative overflow-hidden px-4 py-20 bg-[#fffefd]">
           <div className="pointer-events-none absolute inset-0">
-            <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ff4c00]/12 blur-[120px]" />
-            <Target className="absolute -right-6 -top-6 h-40 w-40 text-[#ff4c00]/[0.06] sm:h-56 sm:w-56" />
+            <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#ff5a1f]/12 blur-[120px]" />
+            <Target className="absolute -right-6 -top-6 h-40 w-40 text-[#ff5a1f]/[0.06] sm:h-56 sm:w-56" />
           </div>
           <div className="relative mx-auto max-w-[760px] text-center">
-            <h2 className="text-[34px] font-extrabold leading-tight text-[#111827]">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
               Ready to Focus on the Right Opportunities?
             </h2>
-            <p className="mx-auto mt-5 max-w-[600px] text-[16px] font-medium leading-7 text-[#596273]">
+            <p className="mx-auto mt-5 max-w-[600px] text-[16px] font-medium leading-7 text-[#4a4a4a]">
               Instead of sending hundreds of applications, start applying to jobs that better match
               your skills, experience, and career goals.
             </p>
             <button
               {...getButtonProps()}
               onClick={handleGetMeInterview}
-              className="mt-8 inline-flex h-[52px] items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-8 text-[15px] font-extrabold text-white shadow-[0_10px_30px_rgba(255,76,0,0.3)] transition duration-300 hover:-translate-y-0.5 hover:bg-black"
+              className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
             >
               Find My Best-Match Jobs
               <ArrowRight size={17} />
             </button>
-            <p className="mt-5 text-[13px] font-medium text-[#6b7280]">
+            <p className="mt-5 text-[13px] font-medium text-[#4a4a4a]">
               No credit card required. Setup in 5 minutes.
             </p>
           </div>
@@ -716,7 +716,7 @@ export default function PrecisionTargetingPage() {
 function HeroFloatingPill({ className, label }: { className: string; label: string }) {
   return (
     <div
-      className={`absolute h-[38px] w-[140px] items-center justify-center rounded-full border border-black/5 bg-white text-center text-[10px] font-extrabold leading-none text-[#596273] shadow-[0_14px_35px_rgba(17,24,39,0.08)] ${className}`}
+      className={`absolute h-[38px] w-[140px] items-center justify-center rounded-full border border-[#f3eeea] bg-white text-center text-[10px] font-bold leading-none text-[#4a4a4a]  ${className}`}
     >
       {label}
     </div>
