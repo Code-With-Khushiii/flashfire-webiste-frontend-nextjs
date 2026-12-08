@@ -373,7 +373,7 @@ export default function PrecisionTargetingPage() {
                 Higher Match Job Applications
               </span>
               <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[3.5rem] xl:text-[4.25rem]">
-                Apply to Jobs You&apos;re Most
+                Apply to Jobs You&apos;re Most{" "}
                 <br className="hidden sm:block" />
                 Likely to Get Interviewed For
               </h1>

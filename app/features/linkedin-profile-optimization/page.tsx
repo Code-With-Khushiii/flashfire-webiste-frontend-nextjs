@@ -304,7 +304,7 @@ export default function LinkedInOptimizationPage() {
                     console.warn('Error in Get Me Interview handler:', error);
                   }
                 }}
-                className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
+                className="w-full sm:w-auto inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
               >
                 Get Me Interview →
@@ -312,7 +312,7 @@ export default function LinkedInOptimizationPage() {
 
               <button
                 onClick={handleHowItWorks}
-                className="inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
+                className="w-full sm:w-auto inline-flex h-[56px] items-center justify-center gap-2 whitespace-nowrap rounded-full border border-[#f3eeea] bg-white px-8 text-[15px] font-semibold text-[#0b0b0b] transition duration-200 hover:border-[#ffd2bd] hover:text-[#ff5a1f]"
               >
                 How It Works
               </button>
@@ -368,7 +368,7 @@ export default function LinkedInOptimizationPage() {
             </div>
 
             {/* Floating Accent */}
-            <div className="absolute -top-6 -right-6 bg-[#ff5a1f] text-white px-5 py-2 rounded-full text-sm font-semibold">
+            <div className="absolute -top-6 -right-2 sm:-right-6 bg-[#ff5a1f] text-white px-5 py-2 rounded-full text-sm font-semibold">
               Recruiter-ready
             </div>
           </div>
@@ -485,7 +485,7 @@ export default function LinkedInOptimizationPage() {
               >
                 <div className="bg-white rounded-xl p-6">
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#ff5a1f] text-white font-bold flex items-center justify-center">
+                    <div className="w-10 h-10 shrink-0 rounded-full bg-[#ff5a1f] text-white font-bold flex items-center justify-center">
                       {item.step}
                     </div>
                     <h4 className="text-xl font-bold">
@@ -590,6 +590,7 @@ export default function LinkedInOptimizationPage() {
       {/* ================= FINAL CTA ================= */}
       <section className={styles.demoSectionOuter}>
         <div className={styles.demoSection}>
+          <div className="relative z-10 px-5 py-10 text-center sm:px-10">
           <h5 className={styles.demoSubheading}>
             GOT FURTHER QUESTIONS? LET&rsquo;S TALK!
           </h5>
@@ -814,6 +815,7 @@ export default function LinkedInOptimizationPage() {
               )}
             </div>
           </div>
+        </div>
         </div>
       </section>
 

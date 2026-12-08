@@ -378,17 +378,17 @@ export default function JobApplicationAutomationPage() {
                 See the difference Flashfire makes in your job search journey
               </p>
             </div>
-            <div className="w-full overflow-x-auto -mx-4 sm:mx-0 px-4 sm:px-0">
+            <div className="w-full overflow-x-auto">
               <div className="max-w-6xl mx-auto bg-white rounded-xl md:rounded-[24px] border border-[#f3eeea] overflow-hidden">
                 <table className="w-full border-collapse text-left">
                   <thead>
                     <tr className="bg-gray-100">
                       <th className="py-2 md:py-5 px-2 md:px-6 text-left text-[10px] sm:text-xs md:text-sm font-medium text-[#4a4a4a] w-[50%] sm:w-auto" />
-                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-[#ff5a1f] border-l border-[#f3eeea] whitespace-nowrap">
+                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-xs md:text-lg font-semibold text-[#ff5a1f] border-l border-[#f3eeea] whitespace-nowrap">
                         <span className="hidden sm:inline">Before FLASHFIRE</span>
                         <span className="sm:hidden">Before</span>
                       </th>
-                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-[9px] sm:text-xs md:text-lg font-semibold text-green-600 border-l border-[#f3eeea] whitespace-nowrap">
+                      <th className="py-2 md:py-5 px-1.5 md:px-6 text-center text-xs md:text-lg font-semibold text-green-600 border-l border-[#f3eeea] whitespace-nowrap">
                         <span className="hidden sm:inline">After FLASHFIRE</span>
                         <span className="sm:hidden">After</span>
                       </th>
@@ -423,10 +423,10 @@ export default function JobApplicationAutomationPage() {
                     ].map((item, index) => (
                       <tr key={index} className="border-t border-[#f3eeea]">
                         <td className="py-2 md:py-5 px-2 md:px-6">
-                          <div className="text-[11px] sm:text-sm md:text-base font-semibold text-[#0b0b0b] leading-tight">
+                          <div className="text-[13px] sm:text-sm md:text-base font-semibold text-[#0b0b0b] leading-tight">
                             {item.title}
                           </div>
-                          <div className="mt-0.5 sm:mt-1 text-[9px] sm:text-xs md:text-sm text-[#4a4a4a] leading-snug">
+                          <div className="mt-0.5 sm:mt-1 text-[12px] md:text-sm text-[#4a4a4a] leading-snug">
                             {item.caption}
                           </div>
                         </td>

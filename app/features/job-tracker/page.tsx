@@ -308,7 +308,7 @@ export default function JobTrackerPage() {
               {/* ===== CARD 1 ===== */}
               <div className="bg-white border border-[#ffd6c4] rounded-[24px] p-8 flex flex-col h-full">
                 {/* Visual */}
-                <div className="h-48 bg-[#fff6f1] rounded-xl border border-[#ffd6c4] p-4 mb-8">
+                <div className="h-48 bg-[#fff6f1] rounded-xl border border-[#ffd6c4] p-4 mb-8 overflow-hidden">
                   <div className="space-y-3">
                     {[1, 2, 3, 4].map((i) => (
                       <div
@@ -565,7 +565,7 @@ export default function JobTrackerPage() {
 
             <div className="space-y-20">
               {/* ================= ROW 1 ================= */}
-              <div className="grid lg:grid-cols-2 gap-14 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
                 {/* Left text */}
                 <div>
                   <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
@@ -601,9 +601,9 @@ export default function JobTrackerPage() {
                           ))}
                         </div>
 
-                        <div className="flex-1 border border-[#ffd6c4] rounded-xl p-4">
-                          <div className="h-3 w-28 bg-gray-200 rounded mb-3" />
-                          <div className="h-3 w-44 bg-gray-200 rounded mb-5" />
+                        <div className="min-w-0 flex-1 border border-[#ffd6c4] rounded-xl p-4">
+                          <div className="h-3 w-28 max-w-full bg-gray-200 rounded mb-3" />
+                          <div className="h-3 w-44 max-w-full bg-gray-200 rounded mb-5" />
                           <div className="h-16 bg-[#fff1ea] rounded-lg border border-[#ffd6c4]" />
 
                         </div>
@@ -614,7 +614,7 @@ export default function JobTrackerPage() {
               </div>
 
               {/* ================= ROW 2 ================= */}
-              <div className="grid lg:grid-cols-2 gap-14 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
                 {/* Left visual */}
                 <div className="relative order-2 lg:order-1">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff7f2] to-[#fff1ea] border border-[#ffd6c4] p-8">
@@ -659,7 +659,7 @@ export default function JobTrackerPage() {
               </div>
 
               {/* ================= ROW 3 ================= */}
-              <div className="grid lg:grid-cols-2 gap-14 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
                 {/* Left text */}
                 <div>
                   <div className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#ff5a1f] mb-4">
@@ -716,7 +716,7 @@ export default function JobTrackerPage() {
               </div>
 
               {/* ================= ROW 4 ================= */}
-              <div className="grid lg:grid-cols-2 gap-14 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
                 {/* Left visual */}
                 <div className="relative order-2 lg:order-1">
                   <div className="rounded-[28px] bg-gradient-to-br from-[#fff7f2] to-[#fff1ea] border border-[#ffd6c4] p-8">

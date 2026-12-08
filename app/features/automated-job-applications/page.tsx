@@ -587,10 +587,10 @@ export default function JobApplicationAutomationPage() {
                   }`}
                 >
                   <div className="min-w-0">
-                    <p className="break-words text-xs font-bold text-[#0b0b0b] sm:text-base">
+                    <p className="break-words text-[13px] font-bold text-[#0b0b0b] sm:text-base">
                       {item.title}
                     </p>
-                    <p className="mt-1 break-words text-[10px] font-medium leading-tight text-[#4a4a4a] sm:text-xs">
+                    <p className="mt-1 break-words text-[12px] font-medium leading-snug text-[#4a4a4a]">
                       {item.caption}
                     </p>
                   </div>
