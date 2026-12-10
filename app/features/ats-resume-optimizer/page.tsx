@@ -12,7 +12,6 @@ import {
   Award,
   BarChart,
   CheckCircle,
-  FileCheck2,
   FileText,
   Layout,
   Mail,
@@ -66,35 +65,10 @@ const CheckLine = ({ children }: { children: React.ReactNode }) => (
   </li>
 )
 
-const FeatureImagePreview = ({
-  src,
-  alt,
-  width,
-  height,
-}: {
-  src: string
-  alt: string
-  width: number
-  height: number
-}) => (
-  <div className="flex h-full min-h-[230px] items-center rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] p-3 sm:p-4">
-    <div className="w-full overflow-hidden rounded-xl border border-[#f3eeea] bg-white">
-      <Image
-        src={src}
-        alt={alt}
-        width={width}
-        height={height}
-        className="h-auto w-full object-contain"
-        sizes="(min-width: 768px) 430px, calc(100vw - 72px)"
-      />
-    </div>
-  </div>
-)
-
 export default function Page() {
   const score = 82
-  const stepsRef = useRef<HTMLDivElement | null>(null)
   const [activeFaqIndex, setActiveFaqIndex] = useState<number | null>(null)
+  const stepsRef = useRef<HTMLDivElement | null>(null)
   const router = useRouter()
   const pathname = usePathname()
   const { getButtonProps } = useGeoBypass({
@@ -634,7 +608,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="features" className="px-5 py-16 sm:py-24 bg-[#fffefd]">
+        <section id="features" className="bg-[#fffefd] px-5 py-16 sm:py-24">
           <SectionHeader
             title={
               <>
@@ -642,71 +616,83 @@ export default function Page() {
               </>
             }
             description="ATS-friendly, recruiter-ready, and focused on real improvements that get results."
-            className="mb-20"
+            className="mb-16 sm:mb-24"
           />
 
-          <div className="mx-auto grid max-w-[960px] auto-rows-fr gap-8">
+          <div className="mx-auto max-w-[1080px] space-y-20 sm:space-y-28">
             {featureCards.map((item, index) => {
               const Icon = item.icon
               return (
                 <div
                   key={item.title}
-                  className="relative grid h-full min-w-0 gap-8 rounded-[24px] border border-[#f3eeea] bg-white p-8 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-10 md:grid-cols-2 md:items-center"
+                  className="grid min-w-0 items-center gap-10 md:grid-cols-2 md:gap-16"
                 >
-                  <span
-                    className={`pointer-events-none absolute top-6 text-[64px] font-bold leading-none text-black/[0.04] sm:text-[88px] ${
-                      item.flip ? "right-6 sm:right-8" : "left-6 sm:left-8"
-                    }`}
-                  >
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <div className={`relative ${item.flip ? "md:order-2" : ""}`}>
-                    <IconBox>
-                      <Icon className="size-5" />
-                    </IconBox>
-                    <h3 className="mt-5 text-[22px] font-bold leading-tight text-[#ff5a1f]">{item.title}</h3>
-                    <p className="mt-4 text-[15px] font-bold leading-7 text-black">{item.desc}</p>
-                    <ul className="mt-8 space-y-4 rounded-xl bg-[#fff7f3] p-5">
+                  <div className={item.flip ? "md:order-2" : ""}>
+                    <p className="text-[56px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]/25 sm:text-[72px]">
+                      {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <h3 className="mt-4 flex items-center gap-3 text-[24px] font-bold leading-tight tracking-[-0.02em] text-[#0b0b0b] sm:text-[28px]">
+                      <Icon className="size-6 shrink-0 text-[#ff5a1f]" />
+                      {item.title}
+                    </h3>
+                    <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">{item.desc}</p>
+                    <ul className="mt-6 divide-y divide-[#f3eeea] border-y border-[#f3eeea]">
                       {item.checks.map((check) => (
-                        <CheckLine key={check}>{check}</CheckLine>
+                        <li key={check} className="py-3.5">
+                          <CheckLine>{check}</CheckLine>
+                        </li>
                       ))}
                     </ul>
                   </div>
-                  <FeatureImagePreview
-                    src={item.image.src}
-                    alt={item.image.alt}
-                    width={item.image.width}
-                    height={item.image.height}
-                  />
+                  <div className={item.flip ? "md:order-1" : ""}>
+                    <Image
+                      src={item.image.src}
+                      alt={item.image.alt}
+                      width={item.image.width}
+                      height={item.image.height}
+                      className="h-auto w-full rounded-2xl shadow-[0_30px_60px_-20px_rgba(255,90,31,0.25)]"
+                      sizes="(min-width: 768px) 500px, calc(100vw - 40px)"
+                    />
+                  </div>
                 </div>
               )
             })}
           </div>
         </section>
 
-        <section className="px-5 py-16 sm:py-24 bg-[#fffefd]">
-          <SectionHeader
-            title="What Our ATS Resume Checker Tool & Resume Scanner Analyzes"
-            description="Comprehensive analysis across 30+ criteria to ensure your resume passes ATS filters and impresses hiring managers."
-            className="mb-14"
-          />
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto grid max-w-[1120px] gap-12 lg:grid-cols-[380px_1fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <p className="text-[84px] font-bold leading-none tracking-[-0.05em] text-[#ff5a1f] sm:text-[110px]">30+</p>
+              <p className="mt-1 text-[13px] font-bold uppercase tracking-[0.1em] text-[#4a4a4a]">checks on every resume</p>
+              <h2 className="mt-8 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.2rem] xl:text-[40px]">
+                What Our ATS Resume Checker Tool & Resume Scanner Analyzes
+              </h2>
+              <p className="mt-5 text-[14px] font-medium leading-6 text-[#4a4a4a]">
+                Comprehensive analysis across 30+ criteria to ensure your resume passes ATS filters and impresses hiring
+                managers.
+              </p>
+            </div>
 
-          <div className="mx-auto grid max-w-[900px] auto-rows-fr grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {analysisItems.map((item) => {
-              const Icon = item.icon
-              return (
-                <div
-                  key={item.title}
-                  className="flex h-full min-h-[180px] min-w-0 flex-col rounded-[24px] border border-[#f3eeea] bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/40 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                >
-                  <IconBox>
-                    <Icon className="size-5" />
-                  </IconBox>
-                  <h3 className="mt-5 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
-                  <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
-                </div>
-              )
-            })}
+            <ul className="border-t border-[#e9e2dc]">
+              {analysisItems.map((item) => {
+                const Icon = item.icon
+                return (
+                  <li
+                    key={item.title}
+                    className="group grid grid-cols-1 gap-x-4 gap-y-1 border-b border-[#e9e2dc] py-5 transition-colors hover:bg-[#fff7f3] sm:grid-cols-[240px_1fr] sm:items-baseline sm:gap-x-6 sm:px-3"
+                  >
+                    <h3 className="flex items-center gap-2 text-[16px] font-bold leading-tight text-[#0b0b0b]">
+                      <Icon className="size-4 shrink-0 text-[#ff5a1f]" />
+                      {item.title}
+                    </h3>
+                    <p className="text-[13px] font-medium leading-6 text-[#4a4a4a]">
+                      {item.desc}
+                    </p>
+                  </li>
+                )
+              })}
+            </ul>
           </div>
         </section>
 
@@ -753,9 +739,6 @@ export default function Page() {
                     </IconBox>
                     <h3 className="mt-10 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
                     <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
-                    <span className="mt-auto inline-flex w-fit rounded-full bg-[#fff0e9] px-4 py-2 text-[12px] font-bold text-[#ff5a1f]">
-                      Step {item.step}
-                    </span>
                   </div>
                 )
               })}
@@ -763,38 +746,31 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="why-more-than-ats-checker" className="pt-16 sm:pt-24 bg-[#fffefd]">
+        <section id="why-more-than-ats-checker" className="bg-[#fffefd] pt-16 sm:pt-24">
           <SectionHeader
             title="Why Flashfire Is More Than a Basic ATS Resume Checker"
             description="Flashfire isn't just an ATS resume checker tool. It's a complete AI resume optimizer built to help your resume perform better with both ATS systems and real recruiters."
-            className="px-5 pb-12"
+            className="px-5 pb-14"
           />
 
-          <div className="bg-[#fff7f3] px-5 py-14">
-            <div className="mx-auto grid max-w-[880px] gap-5 md:grid-cols-3">
-              {valueCards.map((item) => (
-                <div
-                  key={item.title}
-                  className="rounded-[24px] bg-gradient-to-br from-[#ff5a1a] to-[#ff5a1f] p-6 text-white transition duration-300 hover:-translate-y-1"
-                >
-                  <IconBox light>
-                    <FileCheck2 className="size-5" />
-                  </IconBox>
-                  <h3 className="mt-6 text-[16px] font-bold">{item.title}</h3>
-                  <p className="mt-4 text-[13px] font-medium leading-6 text-white/90">{item.desc}</p>
+          <div className="bg-[#ff5a1f] px-5 py-14 text-white sm:py-16">
+            <div className="mx-auto grid max-w-[1000px] divide-y divide-white/25 md:grid-cols-3 md:divide-x md:divide-y-0">
+              {valueCards.map((item, index) => (
+                <div key={item.title} className="py-8 first:pt-0 last:pb-0 md:px-8 md:py-0 md:first:pl-0 md:last:pr-0">
+                  <p className="text-[13px] font-bold tracking-[0.08em] text-white/70">0{index + 1}</p>
+                  <h3 className="mt-3 text-[20px] font-bold leading-tight">{item.title}</h3>
+                  <p className="mt-3 text-[14px] font-medium leading-6 text-white/90">{item.desc}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          <div className="mx-auto max-w-2xl px-5 py-14">
-            <div className="rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] px-6 py-6 text-center sm:px-10 sm:py-8">
-              <p className="text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                With Flashfire, you don&apos;t just check your resume - you actively improve it using{" "}
-                <span className="font-bold text-[#ff5a1f]">AI-powered ATS optimization</span> designed for real-world
-                hiring.
-              </p>
-            </div>
+          <div className="mx-auto max-w-3xl px-5 py-16 text-center">
+            <p className="text-balance text-[20px] font-medium leading-9 tracking-[-0.01em] text-[#0b0b0b] sm:text-[24px]">
+              With Flashfire, you don&apos;t just check your resume - you actively improve it using{" "}
+              <span className="font-bold text-[#ff5a1f]">AI-powered ATS optimization</span> designed for real-world
+              hiring.
+            </p>
           </div>
         </section>
 

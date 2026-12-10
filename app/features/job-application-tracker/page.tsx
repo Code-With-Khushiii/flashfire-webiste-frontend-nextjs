@@ -5,12 +5,15 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight,
   BarChart3,
+  Bookmark,
   Check,
   CheckCircle,
   ClipboardList,
   FileText,
   Sparkles,
   Target,
+  TrendingUp,
+  Users,
   XCircle,
   Zap,
 } from "lucide-react";
@@ -141,21 +144,25 @@ export default function JobTrackerPage() {
 
   const workflowCards = [
     {
+      icon: Bookmark,
       title: "Save jobs instantly",
       copy:
         "Save interesting job opportunities directly from LinkedIn, Indeed, Wellfound, and company career pages with one click.",
     },
     {
+      icon: ClipboardList,
       title: "Organize by status",
       copy:
         "Move applications through custom stages like Wishlist, Applied, Interview, Offer, or Rejected to stay organized.",
     },
     {
+      icon: TrendingUp,
       title: "Track application progress",
       copy:
         "Measure how your applications convert into interviews and offers so you can improve your job search strategy.",
     },
     {
+      icon: Users,
       title: "Manage recruiters",
       copy:
         "Keep recruiter contacts, interview notes, follow-up reminders, and documents connected to every application.",
@@ -420,12 +427,8 @@ export default function JobTrackerPage() {
         <section className="px-4 pb-16 pt-16 sm:pb-20 sm:pt-24 bg-[#fffefd]">
           <div className="mx-auto grid max-w-[1180px] items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                <ClipboardList size={12} />
-                Job Application Tracker
-              </span>
-              <h1 className="mt-6 text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
-                Track Every Job Application in One Organized Dashboard
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
+                Track Every Job Application in <span className="text-[#ff5a1f]">One Organized Dashboard</span>
               </h1>
               <p className="mt-6 max-w-[520px] text-[15px] font-medium leading-7 text-[#4a4a4a] sm:text-[16px]">
                 FlashFire helps you organize every stage of your job search, from saving job
@@ -469,10 +472,7 @@ export default function JobTrackerPage() {
         <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                What you get
-              </span>
-              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Everything You Need to Organize Your Job Search
               </h2>
               <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
@@ -507,10 +507,7 @@ export default function JobTrackerPage() {
         <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                Built for your job search
-              </span>
-              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Stay Organized From Your First Application to Your Job Offer
               </h2>
               <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
@@ -520,20 +517,23 @@ export default function JobTrackerPage() {
             </div>
 
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {workflowCards.map((card) => (
+              {workflowCards.map((card) => {
+                const Icon = card.icon;
+                return (
                 <article
                   key={card.title}
                   className="group rounded-[24px] border border-[#f3eeea] bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-[#ff5a1f]/30 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
                   <span className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f] transition duration-300 group-hover:bg-[#ff5a1f] group-hover:text-white">
-                    <FileText size={20} />
+                    <Icon size={20} />
                   </span>
                   <h3 className="text-[16px] font-bold leading-tight text-[#0b0b0b]">
                     {card.title}
                   </h3>
                   <p className="mt-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">{card.copy}</p>
                 </article>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>
@@ -588,13 +588,10 @@ export default function JobTrackerPage() {
             </div>
 
             <div className="space-y-14 sm:space-y-20">
-              {useSteps.map((step, index) => (
+              {useSteps.map((step) => (
                 <div key={step.title} className="grid items-center gap-8 sm:grid-cols-2 sm:gap-12">
                   <div className={step.reverse ? "sm:order-2" : ""}>
-                    <span className="text-[13px] font-bold text-[#ff5a1f]">
-                      Step {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <p className="mt-2 text-[11px] font-bold uppercase tracking-wide text-[#9ca3af]">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#ff5a1f]">
                       {step.eyebrow}
                     </p>
                     <h3 className="mt-3 text-[22px] font-bold leading-tight text-[#0b0b0b]">
@@ -638,10 +635,7 @@ export default function JobTrackerPage() {
         <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[900px]">
             <div className="mx-auto mb-10 max-w-[620px] text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                The problem with modern job search
-              </span>
-              <h2 className="mt-4 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                 Why Most Job Searches Become Disorganized
               </h2>
               <p className="mt-4 text-[15px] font-medium leading-7 text-[#4a4a4a]">
@@ -661,11 +655,8 @@ export default function JobTrackerPage() {
         {/* Closing CTA */}
         <section className="px-4 py-16 sm:py-24 bg-[#fffefd]">
           <div className="mx-auto max-w-[1080px]">
-            <div className="relative overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-6 py-14 text-center sm:px-12 sm:py-16">
-              <div className="pointer-events-none absolute inset-0">
-                <Sparkles className="absolute -right-6 -top-6 h-40 w-40 text-[#fff3ed] sm:h-56 sm:w-56" />
-              </div>
-              <div className="relative mx-auto max-w-[620px]">
+            <div className="rounded-[24px] border border-[#ffe0d0] bg-[#fff7f3] px-6 py-14 text-center sm:px-12 sm:py-16">
+              <div className="mx-auto max-w-[620px]">
                 <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
                   Ready to Organize Your Job Search?
                 </h2>
@@ -769,9 +760,9 @@ function ComparisonTable({
 
 function HeroTrackerMockup({ onAdd }: { onAdd: () => void }) {
   const columns = [
-    { title: "Wishlist", count: 10 },
-    { title: "Applied", count: 5 },
-    { title: "Interview", count: 2 },
+    { title: "Wishlist", count: 10, jobs: ["Product Designer", "Backend Engineer"] },
+    { title: "Applied", count: 5, jobs: ["Data Analyst", "Marketing Lead"] },
+    { title: "Interview", count: 2, jobs: ["Frontend Developer"] },
   ];
 
   return (
@@ -808,11 +799,14 @@ function HeroTrackerMockup({ onAdd }: { onAdd: () => void }) {
                 <span className="text-[#ff5a1f]">{column.count}</span>
               </div>
               <div className="space-y-2">
-                {[1, 2, 3].map((item) => (
+                {column.jobs.map((job) => (
                   <div
-                    key={item}
-                    className="h-7 rounded-md border border-[#ff5a1f]/10 bg-white"
-                  />
+                    key={job}
+                    className="rounded-md border border-[#ff5a1f]/10 bg-white px-2 py-2"
+                  >
+                    <p className="text-[10px] font-bold leading-tight text-[#0b0b0b]">{job}</p>
+                    <div className="mt-1.5 h-1.5 w-2/3 rounded bg-[#eef0f3]" />
+                  </div>
                 ))}
               </div>
             </div>

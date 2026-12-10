@@ -4,10 +4,16 @@ import React, { useCallback, useState } from "react";
 import {
   ArrowRight,
   Brain,
+  Briefcase,
+  Check,
   CheckCircle,
+  Code,
+  GraduationCap,
   MessageSquareText,
+  Repeat,
   Shield,
   Target,
+  Trophy,
   Users,
   Zap,
   X,
@@ -193,26 +199,32 @@ export default function FlashFireInterview() {
   const audience = [
     {
       title: "Fresh Graduates",
+      icon: GraduationCap,
       desc: "Learn how to answer confidently and professionally in your first interviews.",
     },
     {
       title: "Career Switchers",
+      icon: Repeat,
       desc: "Reposition your experience and practice answering questions for a new role or industry.",
     },
     {
       title: "Experienced Professionals",
+      icon: Trophy,
       desc: "Sharpen your answers for senior-level and leadership interview questions.",
     },
     {
       title: "Technical Candidates",
+      icon: Code,
       desc: "Practice technical and behavioral questions specific to your domain.",
     },
     {
       title: "Management Professionals",
+      icon: Briefcase,
       desc: "Prepare for leadership, strategy, and people-management interview questions.",
     },
     {
       title: "Anyone Preparing for Interviews",
+      icon: Users,
       desc: "Build confidence and clarity before any interview, at any career stage.",
     },
   ];
@@ -293,34 +305,18 @@ export default function FlashFireInterview() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
       <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
-        <section className="relative px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto grid max-w-[1220px] items-center gap-8 lg:grid-cols-[250px_minmax(0,1fr)_270px]">
-            <div className="order-2 grid gap-2 sm:grid-cols-2 lg:order-1 lg:block lg:space-y-6">
-              {[
-                { label: "Practice role-specific interview questions", offset: "lg:ml-10" },
-                { label: "Instant answer feedback", offset: "lg:ml-0" },
-                { label: "Improve communication & confidence", offset: "lg:ml-14" },
-                { label: "Track interview readiness", offset: "lg:ml-4" },
-              ].map((item) => (
-                  <div
-                    key={item.label}
-                    className={`flex min-h-[42px] w-full items-center justify-center rounded-full border border-[#f3eeea] bg-white px-4 text-center text-[15px] font-bold text-[#0b0b0b]  transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] lg:w-fit lg:min-w-[176px] ${item.offset}`}
-                  >
-                    {item.label}
-                  </div>
-                ))}
-            </div>
-
-            <div className="order-1 text-center lg:order-2">
-              <span className="mb-5 inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
+        <section className="relative overflow-hidden bg-[#fffefd] px-5 pb-16 pt-14 sm:pb-24 sm:pt-24">
+          <div className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-[#fff0e8] blur-3xl" />
+          <div className="relative mx-auto grid max-w-[1180px] items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+            <div>
+              <span className="mb-6 inline-flex min-h-[30px] items-center rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
                 # Personalized Interview Practice
               </span>
-              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.5rem]">
-                Practice Real Interview Questions
-                <br />
-                and Perform With Confidence
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.04] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] xl:text-[3.6rem]">
+                Practice Real Interview Questions{" "}
+                <span className="text-[#ff5a1f]">and Perform With Confidence</span>
               </h1>
-              <p className="mx-auto mt-6 max-w-[680px] text-[17px] font-medium leading-8 text-[#4a4a4a]">
+              <p className="mt-6 max-w-[560px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Practice interview questions tailored to your target role, receive instant feedback
                 on your answers, and improve your communication, structure, and confidence before
                 every interview.
@@ -328,43 +324,53 @@ export default function FlashFireInterview() {
               <button
                 {...getButtonProps()}
                 onClick={() => handleCTAClick("Start Interview Practice", "interview_tips_hero")}
-                className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
+                className="mt-8 w-full sm:w-auto inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
               >
                 Start Interview Practice
-                <ArrowRight size={15} />
+                <ArrowRight size={16} />
               </button>
+              <ul className="mt-8 grid max-w-[560px] gap-x-6 gap-y-3 text-sm font-semibold text-[#0b0b0b] sm:grid-cols-2">
+                {[
+                  "Practice role-specific interview questions",
+                  "Instant answer feedback",
+                  "Improve communication & confidence",
+                  "Track interview readiness",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2">
+                    <Check size={15} strokeWidth={3} className="mt-0.5 shrink-0 text-[#ff5a1f]" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            <div className="order-3">
-              <ReadinessCard />
-            </div>
+            <ReadinessCard />
           </div>
         </section>
 
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[980px]">
-            <div className="mb-14 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Everything You Need to Prepare for Interviews
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                Practice realistic interview questions, improve your answers with actionable
-                feedback, and walk into every interview with greater confidence.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Practice realistic interview questions, improve your answers with actionable feedback, and walk into every interview with greater confidence.
               </p>
             </div>
-            <div className="grid auto-rows-fr gap-9 md:grid-cols-3">
+            <div className="mt-12 grid gap-5 md:grid-cols-3">
               {featureCards.map((item) => {
                 const Icon = item.icon;
                 return (
                   <article
                     key={item.title}
-                    className="h-full min-h-[210px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                    className="rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] p-7 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                   >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
-                      <Icon size={21} />
+                    <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-[#ff5a1f]">
+                      <Icon size={22} />
                     </span>
-                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    <h3 className="mt-8 text-xl font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </article>
                 );
               })}
@@ -372,33 +378,25 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1000px]">
-            <div className="mb-14 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fff7f3] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Helping Job Seekers Prepare for Better Interviews
               </h2>
-              <p className="mt-6 text-[16px] font-medium text-[#4a4a4a]">
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Practice consistently and track real improvement in every interview session
               </p>
             </div>
-
-            <div className="grid auto-rows-fr gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
               {stats.map((stat) => (
-                <article
-                  key={`${stat.value}-${stat.label}`}
-                  className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-7 py-7 transition-shadow hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                >
-                  <p className="bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] bg-clip-text text-center text-[36px] font-bold leading-none text-transparent">
-                    {stat.value}
-                  </p>
-                  <p className="mt-4 text-center text-[10px] font-bold uppercase text-[#4a4a4a]">
-                    {stat.label}
-                  </p>
-                  <ul className="mt-5 space-y-2 text-[12px] font-medium leading-5 text-[#4a4a4a]">
+                <article key={`${stat.value}-${stat.label}`} className="border-t-2 border-[#ff5a1f] pt-6">
+                  <p className="text-[52px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]">{stat.value}</p>
+                  <p className="mt-3 text-xs font-bold uppercase tracking-[0.08em] text-[#0b0b0b]">{stat.label}</p>
+                  <ul className="mt-5 space-y-2 text-sm font-medium leading-6 text-[#4a4a4a]">
                     {stat.bullets.map((bullet) => (
-                      <li key={bullet} className="flex gap-2">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#ff5a1f]" />
+                      <li key={bullet} className="flex gap-2.5">
+                        <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#ff5a1f]" />
                         {bullet}
                       </li>
                     ))}
@@ -409,130 +407,117 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[960px]">
-            <div className="mb-12 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto grid max-w-[1080px] gap-12 lg:grid-cols-[380px_1fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Who Can Benefit From Interview Practice?
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
+              <p className="mt-5 text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Whether you&apos;re preparing for your first interview or your next leadership
                 role, FlashFire helps you practice smarter and improve every answer.
               </p>
             </div>
+            <ul className="border-t border-[#e9e2dc]">
+              {audience.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <li key={item.title} className="flex items-start gap-4 border-b border-[#e9e2dc] py-6 transition-colors hover:bg-[#fff7f3] sm:px-4">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#fff0e9] text-[#ff5a1f]">
+                      <Icon size={20} />
+                    </span>
+                    <div>
+                      <h3 className="text-[17px] font-bold leading-snug text-[#0b0b0b]">{item.title}</h3>
+                      <p className="mt-1 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
 
-            <div className="mx-auto grid max-w-[940px] auto-rows-fr gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {audience.map((item) => (
-                <article
-                  key={item.title}
-                  className="h-full min-h-[128px] min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-7 py-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                >
-                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
-                    <Users size={22} strokeWidth={2.5} />
-                  </span>
-                  <h3 className="text-[17px] font-bold leading-tight text-[#0b0b0b]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
-                </article>
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                Why Job Seekers Practice With FlashFire
+              </h2>
+            </div>
+            <div className="mt-12 grid gap-5 sm:grid-cols-2">
+              {benefits.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <article key={item.title} className="flex items-start gap-5 rounded-[24px] border border-[#e9e2dc] bg-white p-7">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f] text-white">
+                      <Icon size={22} />
+                    </span>
+                    <div>
+                      <h3 className="text-xl font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                      <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[900px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                FlashFire vs Practicing Alone
+              </h2>
+            </div>
+            <div className="mt-12 overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white">
+              <div className="grid grid-cols-2 text-[11px] font-bold uppercase tracking-[0.1em] sm:text-xs">
+                <span className="px-4 py-4 text-[#6b7280] sm:px-8">Practicing Alone</span>
+                <span className="bg-[#ff5a1f] px-4 py-4 text-white sm:px-8">FlashFire</span>
+              </div>
+              {comparisonRows.map((row) => (
+                <div key={row.alone} className="grid grid-cols-2 border-t border-[#f3eeea] text-[13px] leading-6 sm:text-[15px]">
+                  <p className="flex items-start gap-2 px-4 py-4 font-medium text-[#6b7280] sm:gap-3 sm:px-8">
+                    <X size={16} className="mt-1 shrink-0 text-[#c4c8cf]" />
+                    {row.alone}
+                  </p>
+                  <p className="flex items-start gap-2 bg-[#fff7f3] px-4 py-4 font-semibold text-[#0b0b0b] sm:gap-3 sm:px-8">
+                    <Check size={16} strokeWidth={3} className="mt-1 shrink-0 text-[#ff5a1f]" />
+                    {row.flashfire}
+                  </p>
+                </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[980px]">
-            <h2 className="mb-14 text-center text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-              Why Job Seekers Practice With FlashFire
-            </h2>
-            <div className="grid auto-rows-fr gap-7 sm:grid-cols-2 lg:grid-cols-4">
-              {benefits.map((item) => {
-                const Icon = item.icon;
-                return (
-                  <article
-                    key={item.title}
-                    className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                  >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
-                      <Icon size={21} />
-                    </span>
-                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
-                  </article>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[900px]">
-            <h2 className="mb-14 text-center text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-              FlashFire vs Practicing Alone
-            </h2>
-            <div className="overflow-hidden rounded-[24px] border border-[#f3eeea]">
-              <div className="grid grid-cols-2 bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33]">
-                <div className="border-r border-white/20 px-2 py-3 text-center text-[11px] font-bold text-white sm:px-6 sm:py-4 sm:text-[14px]">
-                  Practicing Alone
-                </div>
-                <div className="px-2 py-3 text-center text-[11px] font-bold text-white sm:px-6 sm:py-4 sm:text-[14px]">
-                  FlashFire
-                </div>
-              </div>
-              <div className="divide-y divide-gray-100">
-                {comparisonRows.map((row, index) => (
-                  <div
-                    key={row.alone}
-                    className={`grid grid-cols-2 transition-colors hover:bg-orange-50/40 ${
-                      index % 2 === 0 ? "bg-white" : "bg-gray-50/60"
-                    }`}
-                  >
-                    <div className="flex items-start gap-1.5 border-r border-[#f3eeea] px-2 py-3 text-[11px] font-medium leading-snug text-[#4a4a4a] sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
-                      <X size={14} className="mt-0.5 shrink-0 text-red-500 sm:mt-0 sm:h-4 sm:w-4" />
-                      {row.alone}
-                    </div>
-                    <div className="flex items-start gap-1.5 px-2 py-3 text-[11px] font-medium leading-snug text-[#0b0b0b] sm:items-center sm:gap-2 sm:px-6 sm:py-4 sm:text-[13px]">
-                      <CheckCircle size={14} className="mt-0.5 shrink-0 text-[#ff5a1f] sm:mt-0 sm:h-4 sm:w-4" />
-                      {row.flashfire}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="px-4 py-20 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[980px]">
-            <div className="mb-14 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1080px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Practice Interviews in 3 Simple Steps
               </h2>
-              <p className="mx-auto mt-5 max-w-[660px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                Choose your target role, answer interview questions, receive feedback, and keep
-                improving until you&apos;re interview-ready.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Choose your target role, answer interview questions, receive feedback, and keep improving until you&apos;re interview-ready.
               </p>
             </div>
-            <div className="grid auto-rows-fr gap-9 md:grid-cols-3">
+            <ol className="mt-14 grid gap-5 md:grid-cols-3">
               {howItWorksSteps.map((step, index) => {
                 const Icon = step.icon;
                 return (
-                  <article
-                    key={step.title}
-                    className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                  >
-                    <span className="mb-6 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
-                      <Icon size={21} />
-                    </span>
-                    <p className="mb-2 text-[11px] font-bold uppercase text-[#ff5a1f]">
-                      Step {index + 1}
-                    </p>
-                    <h3 className="text-[16px] font-bold leading-6 text-[#0b0b0b]">{step.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{step.desc}</p>
-                  </article>
+                  <li key={step.title} className="rounded-[24px] bg-[#fff7f3] p-7">
+                    <div className="flex items-center justify-between">
+                      <p className="text-[56px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]">
+                        {String(index + 1).padStart(2, "0")}
+                      </p>
+                      <Icon size={26} className="text-[#ff5a1f]" />
+                    </div>
+                    <h3 className="mt-8 text-[19px] font-bold leading-tight text-[#0b0b0b]">{step.title}</h3>
+                    <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">{step.desc}</p>
+                  </li>
                 );
               })}
-            </div>
+            </ol>
           </div>
         </section>
 
@@ -572,23 +557,26 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="px-4 py-20 bg-[#fffefd]">
-          <div className="mx-auto max-w-[760px] text-center">
-            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-              Ready for Your Next Interview?
-            </h2>
-            <p className="mx-auto mt-5 max-w-[600px] text-[16px] font-medium leading-7 text-[#4a4a4a]">
-              Practice real interview questions, improve every answer with instant feedback, and
-              walk into interviews with confidence.
-            </p>
-            <button
-              {...getButtonProps()}
-              onClick={() => handleCTAClick("Start Free Interview Practice", "interview_tips_final_cta")}
-              className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
-            >
-              Start Free Interview Practice
-              <ArrowRight size={15} />
-            </button>
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="relative mx-auto max-w-[1080px] overflow-hidden rounded-[32px] bg-[#ff5a1f] px-6 py-14 text-center text-white sm:py-20">
+            <MessageSquareText className="pointer-events-none absolute -right-8 -top-8 h-48 w-48 text-white/10 sm:h-64 sm:w-64" />
+            <div className="relative mx-auto max-w-[720px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-white md:text-[2.4rem] xl:text-[46px]">
+                Ready for Your Next Interview?
+              </h2>
+              <p className="mx-auto mt-5 max-w-[560px] text-sm font-medium leading-6 text-white/90 sm:text-base sm:leading-7">
+                Practice real interview questions, improve every answer with instant feedback, and
+                walk into interviews with confidence.
+              </p>
+              <button
+                {...getButtonProps()}
+                onClick={() => handleCTAClick("Start Free Interview Practice", "interview_tips_final_cta")}
+                className="mt-8 inline-flex min-h-[56px] items-center justify-center gap-2.5 rounded-full bg-white px-8 py-3 text-[16px] font-semibold text-[#c2410c] transition duration-200 hover:bg-[#fff0e8] sm:text-[17px]"
+              >
+                Start Free Interview Practice
+                <ArrowRight size={16} />
+              </button>
+            </div>
           </div>
         </section>
       </main>
@@ -599,39 +587,37 @@ export default function FlashFireInterview() {
 
 function ReadinessCard() {
   return (
-    <div className="mx-auto w-full max-w-[260px] rounded-[24px] border border-[#f3eeea] bg-white p-4">
-      <div className="mb-3 flex items-center justify-between">
-        <h3 className="text-[11px] font-bold text-[#0b0b0b]">Track Your Interview Progress</h3>
-        <span className="text-[8px] font-bold text-[#ff5a1f]">AI Assessment</span>
+    <div className="mx-auto w-full max-w-[460px] overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white shadow-[0_30px_70px_rgba(255,90,31,0.12)]">
+      <div className="flex items-center justify-between gap-3 border-b border-[#f3eeea] bg-[#fff7f3] px-5 py-3.5">
+        <h3 className="text-sm font-bold text-[#0b0b0b]">Track Your Interview Progress</h3>
+        <span className="text-xs font-semibold text-[#6b7280]">Example</span>
       </div>
-      <p className="text-[8px] font-medium leading-4 text-[#4a4a4a]">
-        Monitor your communication, confidence, answer quality, and interview readiness after
-        every practice session.
-      </p>
-      <div className="mt-4">
-        <div className="mb-2 flex justify-between text-[8px] font-medium text-[#4a4a4a]">
-          <span>Overall readiness</span>
-          <span>72%</span>
+      <div className="px-5 py-5 sm:px-6">
+        <p className="text-[13px] font-medium leading-6 text-[#4a4a4a]">
+          Monitor your communication, confidence, answer quality, and interview readiness after
+          every practice session.
+        </p>
+        <div className="mt-5 flex items-end justify-between">
+          <span className="text-sm font-semibold text-[#0b0b0b]">Overall readiness</span>
+          <span className="text-[32px] font-bold leading-none tracking-[-0.03em] text-[#ff5a1f]">72%</span>
         </div>
-        <div className="h-1.5 rounded-full bg-orange-100">
-          <div className="h-full w-[72%] rounded-full bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33]" />
+        <div className="mt-3 h-2 overflow-hidden rounded-full bg-[#fff0e8]">
+          <div className="h-full w-[72%] rounded-full bg-[#ff5a1f]" />
         </div>
-      </div>
-      <div className="mt-4 grid grid-cols-2 gap-2">
-        {[
-          ["Communication", "Strong"],
-          ["Problem Solving", "Good"],
-          ["Confidence", "Average"],
-          ["Structure", "Needs work"],
-        ].map(([label, value]) => (
-          <div key={label} className="rounded-xl border border-[#f3eeea] bg-orange-50 p-3">
-            <p className="text-[8px] font-medium text-[#4a4a4a]">{label}</p>
-            <p className="mt-1 text-[8px] font-bold text-[#0b0b0b]">{value}</p>
-          </div>
-        ))}
-      </div>
-      <div className="mt-4 rounded-xl border border-[#f3eeea] bg-white p-3">
-        <p className="text-[8px] font-medium leading-4 text-[#4a4a4a]">
+        <div className="mt-5 grid grid-cols-2 gap-3">
+          {[
+            ["Communication", "Strong"],
+            ["Problem Solving", "Good"],
+            ["Confidence", "Average"],
+            ["Structure", "Needs work"],
+          ].map(([label, value]) => (
+            <div key={label} className="rounded-xl border border-[#f3eeea] bg-[#fff7f3] px-4 py-3">
+              <p className="text-xs font-medium text-[#6b7280]">{label}</p>
+              <p className="mt-1 text-sm font-bold text-[#0b0b0b]">{value}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-4 rounded-xl border border-[#f3eeea] px-4 py-3 text-[13px] font-medium leading-6 text-[#4a4a4a]">
           <strong className="text-[#ff5a1f]">AI Insight:</strong> Add more examples and metrics to
           improve interview performance.
         </p>

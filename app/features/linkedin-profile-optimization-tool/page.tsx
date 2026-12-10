@@ -475,20 +475,24 @@ export default function LinkedInOptimizationPage() {
 
       {/* ================= RESULTS SECTION ================= */}
       <section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
-        <div className="mx-auto max-w-6xl px-6 text-center">
-          <h2 className="mx-auto max-w-4xl text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-            LinkedIn optimization isn't about rewriting your profile. It's
-            about helping recruiters find you and giving them a reason to
-            reach out.
-          </h2>
+        <div className="mx-auto max-w-[1120px] px-6">
+          <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:items-end lg:gap-16">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[46px] text-[#0b0b0b]">
+              LinkedIn optimization isn't about rewriting your profile. It's
+              about{" "}
+              <span className="text-[#ff5a1f]">helping recruiters find you</span>{" "}
+              and giving them{" "}
+              <span className="text-[#ff5a1f]">a reason to reach out.</span>
+            </h2>
 
-          <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-[#4a4a4a]">
-            We optimize your LinkedIn profile with recruiter-friendly
-            keywords, stronger positioning, and compelling messaging so you
-            appear in more searches and attract more recruiter outreach.
-          </p>
+            <p className="border-l-2 border-[#ff5a1f] pl-5 text-base leading-relaxed text-[#4a4a4a]">
+              We optimize your LinkedIn profile with recruiter-friendly
+              keywords, stronger positioning, and compelling messaging so you
+              appear in more searches and attract more recruiter outreach.
+            </p>
+          </div>
 
-          <div className="mt-14 grid auto-rows-fr gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid grid-cols-2 overflow-hidden rounded-2xl border border-[#e9e2dc] bg-white lg:grid-cols-4">
             {[
               { value: "1,000+", label: "PROFILES OPTIMIZED" },
               { value: "95%", label: "SUCCESS RATE" },
@@ -497,12 +501,12 @@ export default function LinkedInOptimizationPage() {
             ].map((item) => (
               <div
                 key={item.label}
-                className="flex h-full min-w-0 flex-col items-center justify-center overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white px-8 py-7 text-center transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                className="flex min-w-0 flex-col items-start justify-center border-[#e9e2dc] px-7 py-8 transition-colors hover:bg-[#fff7f3] max-lg:[&:nth-child(odd)]:border-r max-lg:[&:nth-child(-n+2)]:border-b lg:border-r lg:last:border-r-0"
               >
-                <h3 className="bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] bg-clip-text text-4xl font-bold text-transparent">
+                <h3 className="text-4xl font-bold tracking-[-0.03em] text-[#ff5a1f]">
                   {item.value}
                 </h3>
-                <p className="mt-3 text-xs font-bold uppercase tracking-wide text-[#4a4a4a]">
+                <p className="mt-2 text-xs font-bold uppercase tracking-[0.1em] text-[#4a4a4a]">
                   {item.label}
                 </p>
               </div>
@@ -599,22 +603,25 @@ export default function LinkedInOptimizationPage() {
 
       {/* ================= WHO IS THIS FOR ================= */}
       <section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
-        <div className="mx-auto max-w-5xl px-6">
-          <div className="mb-14 text-center">
-            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-              Who Can Benefit From
-              <br />
-              LinkedIn Profile Optimization?
+        <div className="mx-auto grid max-w-[1120px] gap-12 px-6 lg:grid-cols-[400px_1fr] lg:gap-20">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.2rem] xl:text-[44px] text-[#0b0b0b]">
+              Who Can Benefit From LinkedIn Profile Optimization?
             </h2>
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-[#4a4a4a]">
+            <p className="mt-5 text-base leading-relaxed text-[#4a4a4a]">
               Whether you're actively applying or waiting for recruiters to
               discover you, an optimized LinkedIn profile helps you stand out
               in recruiter searches and generate more opportunities.
             </p>
+
+            <p className="mt-8 border-l-2 border-[#ff5a1f] pl-4 text-sm font-medium leading-relaxed text-[#0b0b0b]">
+              We don't just rewrite profiles -- we optimize them for how
+              recruiters actually search.
+            </p>
           </div>
 
-          <div className="grid auto-rows-fr gap-4 sm:grid-cols-2">
+          <div className="border-t border-[#e9e2dc]">
             {[
               {
                 title: "Active Job Seekers",
@@ -635,39 +642,35 @@ export default function LinkedInOptimizationPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                className="flex items-start gap-5 border-b border-[#e9e2dc] py-6 transition-colors hover:bg-[#fff7f3] sm:px-4"
               >
-                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
-                  <Check className="h-6 w-6" />
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#fff0e8] text-[#ff5a1f]">
+                  <Check className="h-5 w-5" />
                 </div>
 
-                <h3 className="text-xl font-bold text-[#ff5a1f]">
-                  {item.title}
-                </h3>
-
-                <p className="mt-2 text-sm leading-relaxed text-[#4a4a4a]">
-                  {item.desc}
-                </p>
+                <div className="min-w-0">
+                  <h3 className="text-lg font-bold text-[#0b0b0b]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#4a4a4a]">
+                    {item.desc}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
-
-          <p className="mt-12 text-center text-sm text-[#4a4a4a]">
-            We don't just rewrite profiles -- we optimize them for how
-            recruiters actually search.
-          </p>
         </div>
       </section>
 
       {/* ================= WHY THIS WORKS ================= */}
-      <section className="pt-20 bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <section className="pb-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto max-w-5xl px-6 text-center">
-          <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+          <h2 className="mb-14 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
             Why LinkedIn Optimization Matters
           </h2>
         </div>
 
-        <div className="mt-16 bg-orange-50/40 py-16">
+        <div className="bg-[#fffefd]">
           <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
@@ -689,15 +692,15 @@ export default function LinkedInOptimizationPage() {
             ].map((item) => (
               <div
                 key={item.title}
-                className="rounded-[24px] border border-[#f3eeea] bg-white px-7 py-8 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                className="rounded-2xl border border-[#e9e2dc] border-t-[3px] border-t-[#ff5a1f] bg-white px-6 py-7 text-left transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
               >
-                <div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white">
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl bg-[#fff0e8] text-[#ff5a1f]">
                   <Check className="h-5 w-5" />
                 </div>
-                <h3 className="text-xl font-bold text-[#0b0b0b]">
+                <h3 className="text-lg font-bold leading-snug text-[#0b0b0b]">
                   {item.title}
                 </h3>
-                <p className="mt-4 text-sm leading-relaxed text-[#4a4a4a]">
+                <p className="mt-3 text-sm leading-relaxed text-[#4a4a4a]">
                   {item.desc}
                 </p>
               </div>

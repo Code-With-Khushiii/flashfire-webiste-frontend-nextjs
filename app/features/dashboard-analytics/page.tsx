@@ -5,11 +5,16 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   ArrowRight,
   BarChart3,
+  Check,
   CheckCircle,
+  Globe,
+  GraduationCap,
+  Repeat,
   Send,
   Target,
+  TrendingUp,
   Users,
-  XCircle,
+  X,
 } from "lucide-react";
 import { FaPlus, FaTimes } from "react-icons/fa";
 import Navbar from "@/src/components/navbar/navbar";
@@ -24,7 +29,6 @@ export default function DashboardAnalyticsPage() {
   const router = useRouter();
   const pathname = usePathname();
   const [activeFaqIndex, setActiveFaqIndex] = useState<number | null>(null);
-  const [activeDesignedForIndex, setActiveDesignedForIndex] = useState<number | null>(null);
   const { getButtonProps } = useGeoBypass({
     onBypass: () => {
       // Bypass will be handled by the event listener.
@@ -99,15 +103,33 @@ export default function DashboardAnalyticsPage() {
       title: "Track Application Activity",
       desc:
         "See how many jobs you've applied for, how many received responses, and where every application stands.",
+      sampleTitle: "Applications",
+      sample: [
+        { label: "Applied", value: "128", width: 100 },
+        { label: "Responses", value: "44", width: 34 },
+        { label: "Interviews", value: "14", width: 11 },
+      ],
     },
     {
       title: "Measure Interview Success",
       desc:
         "Understand which applications lead to interviews and identify the strategies that deliver better results.",
+      sampleTitle: "Interview rate by resume",
+      sample: [
+        { label: "Resume C", value: "18%", width: 90 },
+        { label: "Resume B", value: "11%", width: 55 },
+        { label: "Resume A", value: "6%", width: 30 },
+      ],
     },
     {
       title: "Discover Your Best Opportunities",
       desc: "Identify which companies, job titles, and industries respond best to your profile.",
+      sampleTitle: "Response rate by role",
+      sample: [
+        { label: "Backend Engineer", value: "42%", width: 84 },
+        { label: "Full Stack Developer", value: "31%", width: 62 },
+        { label: "Data Analyst", value: "19%", width: 38 },
+      ],
     },
   ];
 
@@ -156,26 +178,32 @@ export default function DashboardAnalyticsPage() {
   const audienceCards = [
     {
       title: "High-Volume Job Seekers",
+      icon: Send,
       desc: "Track large numbers of applications without losing visibility.",
     },
     {
       title: "International Candidates",
+      icon: Globe,
       desc: "Monitor visa-friendly employers and application outcomes.",
     },
     {
       title: "Career Growth Professionals",
+      icon: TrendingUp,
       desc: "Understand which opportunities generate the strongest response.",
     },
     {
       title: "Fresh Graduates",
+      icon: GraduationCap,
       desc: "Measure application progress and improve interview performance.",
     },
     {
       title: "Career Switchers",
+      icon: Repeat,
       desc: "Compare results across industries and job titles.",
     },
     {
       title: "Data-Driven Job Seekers",
+      icon: BarChart3,
       desc: "Use measurable insights to make smarter application decisions.",
     },
   ];
@@ -224,10 +252,6 @@ export default function DashboardAnalyticsPage() {
 
   const handleFaqToggle = (index: number) => {
     setActiveFaqIndex(activeFaqIndex === index ? null : index);
-  };
-
-  const handleDesignedForToggle = (index: number) => {
-    setActiveDesignedForIndex(activeDesignedForIndex === index ? null : index);
   };
 
   const handleGetMeInterview = () => {
@@ -405,7 +429,10 @@ export default function DashboardAnalyticsPage() {
             <div className="flex justify-center lg:justify-end">
               <div className="w-full max-w-[440px] overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white">
                 <div className="border-b border-[#f3eeea] px-6 py-5">
-                  <p className="text-base font-semibold text-black">Your Job Search — At a Glance</p>
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="text-base font-semibold text-black">Your Job Search — At a Glance</p>
+                    <span className="text-xs font-semibold text-[#6b7280]">Example</span>
+                  </div>
                   <p className="mt-1 text-sm text-[#4a4a4a]">Updated automatically as you apply.</p>
                 </div>
                 <div className="grid grid-cols-2 gap-4 border-b border-[#f3eeea] px-6 py-6">
@@ -438,264 +465,199 @@ export default function DashboardAnalyticsPage() {
           </div>
         </section>
 
-        {/* ================= FEATURES: bento grid ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1100px]">
-            <div className="mb-14 max-w-[640px]">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        {/* ================= FEATURES: cards with sample data ================= */}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Everything You Need to Measure Your Job Search
               </h2>
-              <p className="mt-5 text-[17px] font-medium leading-8 text-[#4a4a4a]">
-                Monitor every application, interview, recruiter interaction, and response so you
-                always know what&apos;s working and where to improve.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Monitor every application, interview, recruiter interaction, and response so you always know what&apos;s working and where to improve.
               </p>
             </div>
 
-            <div className="grid gap-5">
-              <article className="rounded-[24px] border border-[#ff5a1f]/20 bg-[#fff7f3] p-8 sm:flex sm:items-start sm:gap-8">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[24px] bg-[#ff5a1f] text-white">
-                  <CheckCircle size={22} strokeWidth={2.5} />
-                </span>
-                <div className="mt-6 sm:mt-0">
-                  <h3 className="text-xl font-bold text-black">{featureCards[0].title}</h3>
-                  <p className="mt-3 max-w-[560px] text-[15px] leading-7 text-[#4a4a4a]">{featureCards[0].desc}</p>
-                </div>
-              </article>
-              <div className="grid gap-5 sm:grid-cols-2">
-                {featureCards.slice(1).map((item) => (
-                  <article key={item.title} className="rounded-[24px] border border-[#f3eeea] bg-white p-8">
-                    <span className="flex h-12 w-12 items-center justify-center rounded-[24px] bg-[#fff0e8] text-[#ff5a1f]">
-                      <CheckCircle size={20} strokeWidth={2.5} />
-                    </span>
-                    <h3 className="mt-6 text-lg font-bold text-black">{item.title}</h3>
-                    <p className="mt-3 text-[14px] leading-7 text-[#4a4a4a]">{item.desc}</p>
-                  </article>
-                ))}
-              </div>
+            <div className="mt-12 grid gap-5 lg:grid-cols-3">
+              {featureCards.map((item) => (
+                <article key={item.title} className="flex flex-col overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white">
+                  <div className="border-b border-[#f3eeea] bg-[#fff7f3] p-6">
+                    <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#6b7280]">
+                      {item.sampleTitle} · Example
+                    </p>
+                    <div className="mt-4 space-y-3">
+                      {item.sample.map((row) => (
+                        <div key={row.label}>
+                          <div className="flex items-center justify-between gap-3 text-xs font-bold text-[#0b0b0b]">
+                            <span className="truncate">{row.label}</span>
+                            <span>{row.value}</span>
+                          </div>
+                          <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-white">
+                            <div className="h-full rounded-full bg-[#ff5a1f]" style={{ width: `${row.width}%` }} />
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="p-6">
+                    <h3 className="text-xl font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>
 
-        {/* ================= BENEFITS: numbered list rows ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto grid max-w-[1100px] gap-14 lg:grid-cols-[380px_1fr] lg:items-start">
-            <div>
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        {/* ================= BENEFITS: numbered list ================= */}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto grid max-w-[1080px] gap-12 lg:grid-cols-[380px_1fr] lg:gap-20">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Turn Job Search Data Into Better Decisions
               </h2>
-              <p className="mt-6 text-[16px] font-medium leading-8 text-[#4a4a4a]">
+              <p className="mt-5 text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Stop guessing what works. Use real job search insights to refine your strategy and
                 increase your chances of getting interviews.
               </p>
             </div>
-
-            <div className="space-y-4">
+            <ul className="border-t border-[#e9e2dc]">
               {benefitCards.map((item, index) => (
-                <div key={item.title} className="flex items-start gap-5 rounded-[24px] bg-white p-6">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f]/10 text-sm font-bold text-[#ff5a1f]">
+                <li key={item.title} className="flex items-start gap-6 border-b border-[#e9e2dc] py-7 transition-colors hover:bg-[#fff7f3] sm:px-4">
+                  <p className="w-[64px] shrink-0 text-[40px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]">
                     {String(index + 1).padStart(2, "0")}
-                  </span>
+                  </p>
                   <div>
-                    <h3 className="text-[16px] font-bold text-black">{item.title}</h3>
-                    <p className="mt-1.5 text-[14px] leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    <h3 className="text-[19px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                    <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
                   </div>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
-        {/* ================= AUDIENCE: pill chip grid ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1100px]">
-            <div className="mb-12 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        {/* ================= AUDIENCE ================= */}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Who Benefits From Job Search Analytics?
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                Whether you&apos;re applying to ten jobs or hundreds, FlashFire helps you
-                understand your progress and improve your job search with real insights.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Whether you&apos;re applying to ten jobs or hundreds, FlashFire helps you understand your progress and improve your job search with real insights.
               </p>
             </div>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {audienceCards.map((item) => (
-                <div
-                  key={item.title}
-                  className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] p-5 transition hover:border-[#ff5a1f]/40 hover:bg-[#fff7f3]"
-                >
-                  <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/10 text-[#ff5a1f]">
-                    <CheckCircle size={15} strokeWidth={3} />
-                  </span>
-                  <div>
-                    <p className="text-[14px] font-bold leading-6 text-black">{item.title}</p>
-                    <p className="mt-1 text-[13px] leading-6 text-[#4a4a4a]">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
+            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {audienceCards.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <article
+                    key={item.title}
+                    className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] p-6 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                  >
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#ff5a1f]">
+                      <Icon size={20} />
+                    </span>
+                    <div>
+                      <h3 className="text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                      <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>
 
-        {/* ================= HOW IT WORKS: horizontal stepper ================= */}
-        <section id="how-it-works" className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1100px]">
-            <div className="mb-16 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        {/* ================= HOW IT WORKS ================= */}
+        <section id="how-it-works" className="bg-[#fff7f3] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Improve Your Job Search in 4 Simple Steps
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                Track your progress, understand your results, and continuously improve every
-                stage of your job search.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Track your progress, understand your results, and continuously improve every stage of your job search.
               </p>
             </div>
 
-            <div className="relative grid gap-10 md:grid-cols-4">
-              <div className="absolute left-0 right-0 top-5 hidden h-px bg-[#ff5a1f]/25 md:block" />
+            <ol className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
               {steps.map((step) => (
-                <div key={step.title} className="relative flex flex-col items-start">
-                  <span className="relative z-10 flex h-10 w-10 items-center justify-center rounded-full bg-[#ff5a1f] text-[13px] font-bold text-white">
-                    {step.number}
-                  </span>
-                  <h3 className="mt-5 text-[15px] font-bold leading-tight text-black">{step.title}</h3>
-                  <p className="mt-3 text-[13px] leading-6 text-[#4a4a4a]">{step.desc}</p>
+                <li key={step.title} className="border-t-2 border-[#ff5a1f] pt-6">
+                  <p className="text-[48px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]">{step.number}</p>
+                  <h3 className="mt-6 text-[19px] font-bold leading-tight text-[#0b0b0b]">{step.title}</h3>
+                  <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">{step.desc}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ================= COMPARISON: table ================= */}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[900px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                Why Job Search Analytics Beats Tracking Applications in Spreadsheets
+              </h2>
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Spreadsheets help you record applications. FlashFire helps you understand what&apos;s actually working.
+              </p>
+            </div>
+
+            <div className="mt-12 overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white">
+              <div className="grid grid-cols-2 text-[11px] font-bold uppercase tracking-[0.1em] sm:text-xs">
+                <span className="px-4 py-4 text-[#6b7280] sm:px-8">Spreadsheet</span>
+                <span className="bg-[#ff5a1f] px-4 py-4 text-white sm:px-8">FlashFire</span>
+              </div>
+              {comparisonRows.map((row) => (
+                <div key={row.spreadsheet} className="grid grid-cols-2 border-t border-[#f3eeea] text-[13px] leading-6 sm:text-[15px]">
+                  <p className="flex items-start gap-2 px-4 py-4 font-medium text-[#6b7280] sm:gap-3 sm:px-8">
+                    <X size={16} className="mt-1 shrink-0 text-[#c4c8cf]" />
+                    {row.spreadsheet}
+                  </p>
+                  <p className="flex items-start gap-2 bg-[#fff7f3] px-4 py-4 font-semibold text-[#0b0b0b] sm:gap-3 sm:px-8">
+                    <Check size={16} strokeWidth={3} className="mt-1 shrink-0 text-[#ff5a1f]" />
+                    {row.flashfire}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        {/* ================= COMPARISON: side-by-side checklists ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1000px]">
-            <div className="mb-12 text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                Comparison
-              </span>
-              <h2 className="mt-5 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-                Why Job Search Analytics Beats Tracking Applications in Spreadsheets
-              </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
-                Spreadsheets help you record applications. FlashFire helps you understand what&apos;s
-                actually working.
-              </p>
-            </div>
-
-            <div className="relative grid gap-6 sm:grid-cols-2">
-              <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 sm:flex">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[11px] font-bold uppercase tracking-wide text-gray-400">
-                  vs
-                </span>
-              </div>
-
-              <div className="rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
-                <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-400">
-                    <XCircle size={17} />
-                  </span>
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-gray-400">Spreadsheet</h3>
-                </div>
-                <ul>
-                  {comparisonRows.map((row) => (
-                    <li
-                      key={row.spreadsheet}
-                      className="flex items-center gap-3 border-b border-[#f3eeea] py-3.5 text-[14px] font-medium text-[#4a4a4a] last:border-0"
-                    >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
-                        <XCircle size={14} className="text-gray-400" />
-                      </span>
-                      {row.spreadsheet}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="relative overflow-hidden rounded-[24px] border-2 border-[#ff5a1f]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
-                <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f] text-white">
-                    <CheckCircle size={17} />
-                  </span>
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-[#ff5a1f]">FlashFire</h3>
-                </div>
-                <ul>
-                  {comparisonRows.map((row) => (
-                    <li
-                      key={row.flashfire}
-                      className="flex items-center gap-3 border-b border-[#ff5a1f]/10 py-3.5 text-[14px] font-bold text-black last:border-0"
-                    >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/15">
-                        <CheckCircle size={14} className="text-[#ff5a1f]" />
-                      </span>
-                      {row.flashfire}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ================= PROBLEM: side-by-side checklists ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1000px]">
-            <div className="mb-12 text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                The Problem
-              </span>
-              <h2 className="mt-5 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        {/* ================= PROBLEM: orange band ================= */}
+        <section className="bg-[#ff5a1f] px-5 py-16 text-white sm:py-24">
+          <div className="mx-auto grid max-w-[1080px] items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+            <div>
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-white md:text-[2.4rem] xl:text-[46px]">
                 Why Most Job Seekers Don&apos;t Know What&apos;s Working
               </h2>
-              <p className="mx-auto mt-4 max-w-[560px] text-[15px] font-medium leading-7 text-[#4a4a4a]">
+              <p className="mt-5 text-sm font-medium leading-6 text-white/90 sm:text-base sm:leading-7">
                 Many job seekers send dozens of applications without understanding why some
                 receive interviews while others don&apos;t.
               </p>
             </div>
 
-            <div className="relative grid gap-6 sm:grid-cols-2">
-              <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 sm:flex">
-                <span className="flex h-11 w-11 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[11px] font-bold uppercase tracking-wide text-gray-400">
-                  vs
-                </span>
-              </div>
-
-              <div className="rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
-                <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gray-100 text-gray-400">
-                    <XCircle size={17} />
-                  </span>
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-gray-400">Without FlashFire</h3>
-                </div>
-                <ul>
+            <div className="grid gap-4 sm:grid-cols-2">
+              <div className="rounded-[24px] border border-white/30 p-6 sm:p-7">
+                <h3 className="text-xs font-bold uppercase tracking-[0.1em] text-white/80">Without FlashFire</h3>
+                <ul className="mt-5 space-y-4">
                   {problemRows.map((row) => (
-                    <li
-                      key={row.without}
-                      className="flex items-center gap-3 border-b border-[#f3eeea] py-3.5 text-[14px] font-medium text-[#4a4a4a] last:border-0"
-                    >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-gray-100">
-                        <XCircle size={14} className="text-gray-400" />
-                      </span>
+                    <li key={row.without} className="flex items-start gap-3 text-sm font-medium leading-6 text-white/80">
+                      <X size={16} className="mt-1 shrink-0" />
                       {row.without}
                     </li>
                   ))}
                 </ul>
               </div>
-
-              <div className="relative overflow-hidden rounded-[24px] border-2 border-[#ff5a1f]/20 bg-gradient-to-b from-[#fff7f3] to-white p-7 transition-shadow duration-300 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-8">
-                <div className="mb-6 flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#ff5a1f] text-white">
-                    <CheckCircle size={17} />
-                  </span>
-                  <h3 className="text-sm font-bold uppercase tracking-wide text-[#ff5a1f]">With FlashFire</h3>
-                </div>
-                <ul>
+              <div className="rounded-[24px] bg-white p-6 text-[#0b0b0b] shadow-[0_30px_60px_rgba(0,0,0,0.12)] sm:p-7">
+                <h3 className="text-xs font-bold uppercase tracking-[0.1em] text-[#ff5a1f]">With FlashFire</h3>
+                <ul className="mt-5 space-y-4">
                   {problemRows.map((row) => (
-                    <li
-                      key={row.withFlashfire}
-                      className="flex items-center gap-3 border-b border-[#ff5a1f]/10 py-3.5 text-[14px] font-bold text-black last:border-0"
-                    >
-                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#ff5a1f]/15">
-                        <CheckCircle size={14} className="text-[#ff5a1f]" />
-                      </span>
+                    <li key={row.withFlashfire} className="flex items-start gap-3 text-sm font-semibold leading-6">
+                      <Check size={16} strokeWidth={3} className="mt-1 shrink-0 text-[#ff5a1f]" />
                       {row.withFlashfire}
                     </li>
                   ))}
@@ -706,106 +668,73 @@ export default function DashboardAnalyticsPage() {
         </section>
 
         {/* ================= RESULT METRICS: stat strip ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1100px]">
-            <div className="mb-14 text-center">
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1080px]">
+            <div className="mx-auto max-w-[760px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 See Your Job Search Progress Clearly
               </h2>
-              <p className="mx-auto mt-5 max-w-[720px] text-[17px] font-medium leading-8 text-[#4a4a4a]">
-                Track meaningful metrics that help you improve your job search instead of simply
-                counting applications.
+              <p className="mx-auto mt-5 max-w-[620px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Track meaningful metrics that help you improve your job search instead of simply counting applications.
               </p>
             </div>
-
-            <div className="grid grid-cols-2 divide-x divide-y divide-gray-200 overflow-hidden rounded-[24px] border border-[#f3eeea] lg:grid-cols-4 lg:divide-y-0">
+            <ul className="mt-12 grid border-y border-[#e9e2dc] sm:grid-cols-2 lg:grid-cols-4">
               {resultMetrics.map((label) => (
-                <div key={label} className="flex flex-col items-center justify-center gap-3 bg-white px-4 py-10 text-center">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-[24px] bg-[#ff5a1f]/10 text-[#ff5a1f]">
-                    <CheckCircle size={19} strokeWidth={3} />
-                  </span>
-                  <p className="text-[15px] font-bold leading-6 text-black">{label}</p>
-                </div>
+                <li key={label} className="flex items-center justify-center gap-3 px-5 py-7">
+                  <CheckCircle size={22} className="shrink-0 text-[#ff5a1f]" />
+                  <p className="text-[16px] font-bold leading-tight text-[#0b0b0b]">{label}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
-        {/* ================= DESIGNED FOR: accordion with connecting spine ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto grid max-w-[1100px] gap-12 lg:grid-cols-[380px_1fr] lg:items-start">
+        {/* ================= DESIGNED FOR ================= */}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto grid max-w-[1120px] gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-16">
             <div>
-              <h2 className="max-w-[390px] text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Designed for Job Seekers Who Want Measurable Progress
               </h2>
-              <p className="mt-6 max-w-[390px] text-[14px] leading-7 text-[#4a4a4a]">
+              <p className="mt-5 text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 FlashFire&apos;s job search analytics dashboard is built for candidates who want
                 visibility into their job application tracking and real improvement in interview
                 outcomes.
               </p>
-              <p className="mt-5 max-w-[390px] text-[14px] leading-7 text-[#4a4a4a]">
+              <p className="mt-4 text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Instead of guessing, you see clear signals - what converts, what doesn&apos;t, and
                 where to focus next.
               </p>
             </div>
 
-            <div className="relative space-y-4">
-              <div className="pointer-events-none absolute left-4 top-2 bottom-2 w-px bg-[#ff5a1f]/25" />
-              {designedFor.map((item, index) => {
-                const isOpen = activeDesignedForIndex === index;
-                return (
-                  <div key={item.number} className="flex items-start gap-4">
-                    <span
-                      className={`relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[13px] font-bold ${
-                        isOpen ? "bg-[#ff5a1f] text-white" : "bg-white text-[#ff5a1f] ring-1 ring-[#ff5a1f]/30"
-                      }`}
-                    >
-                      {item.number}
-                    </span>
-                    <article
-                      className={`min-w-0 flex-1 overflow-hidden rounded-[24px] border transition-all duration-300 ${
-                        isOpen ? "border-[#ff5a1f]/30 bg-white " : "border-[#f3eeea] bg-white hover:border-[#ff5a1f]/30"
-                      }`}
-                    >
-                      <button
-                        type="button"
-                        aria-expanded={isOpen}
-                        onClick={() => handleDesignedForToggle(index)}
-                        className="flex min-h-[48px] w-full items-center justify-between gap-4 px-5 py-4 text-left text-black"
-                      >
-                        <span className="text-[14px] font-bold leading-tight">{item.title}</span>
-                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#f3eeea] text-[18px] leading-none text-[#4a4a4a]">
-                          {isOpen ? "-" : "+"}
-                        </span>
-                      </button>
-                      {isOpen && (
-                        <p className="px-5 pb-5 text-[13px] leading-6 text-[#4a4a4a]">{item.desc}</p>
-                      )}
-                    </article>
-                  </div>
-                );
-              })}
+            <div className="grid gap-5 sm:grid-cols-2">
+              {designedFor.map((item) => (
+                <article key={item.number} className="rounded-[24px] border border-[#e9e2dc] bg-white p-6">
+                  <p className="text-[32px] font-bold leading-none tracking-[-0.04em] text-[#ff5a1f]">{item.number}</p>
+                  <h3 className="mt-5 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
+                  <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                </article>
+              ))}
             </div>
           </div>
         </section>
 
         {/* ================= CTA ================= */}
-        <section className="px-4 py-20 sm:py-28 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1100px]">
-            <div className="relative overflow-hidden rounded-[40px] bg-[#fff1ea] px-8 py-16 text-center md:px-16 md:py-20">
-              <div className="absolute -top-20 -left-20 h-72 w-72 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
-              <div className="absolute -bottom-20 -right-20 h-72 w-72 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
-              <h2 className="relative text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-                Ready to Improve Your <span className="text-[#ff5a1f]">Job Search?</span>
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="relative mx-auto max-w-[1080px] overflow-hidden rounded-[32px] bg-[#ff5a1f] px-6 py-14 text-center text-white sm:py-20">
+            <BarChart3 className="pointer-events-none absolute -right-8 -top-8 h-48 w-48 text-white/10 sm:h-64 sm:w-64" />
+            <div className="relative mx-auto max-w-[720px]">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-white md:text-[2.4rem] xl:text-[46px]">
+                Ready to Improve Your Job Search?
               </h2>
-              <p className="relative mx-auto mt-5 max-w-[560px] text-[15px] leading-7 text-[#4a4a4a]">
+              <p className="mx-auto mt-5 max-w-[560px] text-sm font-medium leading-6 text-white/90 sm:text-base sm:leading-7">
                 Track your applications, measure your progress, and use real insights to make every
                 job application more effective.
               </p>
               <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="relative mt-9 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
+                className="mt-8 inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-white px-9 text-[17px] font-semibold text-[#c2410c] transition duration-200 hover:bg-[#fff0e8]"
               >
                 Track My Job Search
                 <ArrowRight size={16} />

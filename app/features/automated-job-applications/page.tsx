@@ -9,15 +9,18 @@ import { GTagUTM } from "@/src/utils/GTagUTM";
 import { useGeoBypass } from "@/src/utils/useGeoBypass";
 import {
   FaArrowRight,
-  FaBolt,
+  FaChartLine,
   FaCheck,
   FaCrosshairs,
-  FaExclamationTriangle,
+  FaExchangeAlt,
   FaFileAlt,
   FaGlobe,
+  FaGraduationCap,
+  FaPaperPlane,
   FaPlus,
-  FaRocket,
+  FaSearch,
   FaTimes,
+  FaUserClock,
 } from "react-icons/fa";
 import faqStyles from "@/src/components/homePageFAQ/homePageFAQ.module.css";
 import { localizeHref, stripLocalePrefix } from "@/src/utils/locale";
@@ -31,7 +34,7 @@ const stats = [
 
 const features = [
   {
-    icon: <FaFileAlt className="h-5 w-5" />,
+    icon: <FaSearch className="h-5 w-5" />,
     title: "Find Matching Jobs",
     desc: "FlashFire continuously searches for relevant jobs based on your experience, skills, preferred locations, and career goals.",
   },
@@ -41,12 +44,12 @@ const features = [
     desc: "Your resume is tailored with relevant keywords and ATS-friendly improvements before applications are submitted.",
   },
   {
-    icon: <FaFileAlt className="h-5 w-5" />,
+    icon: <FaPaperPlane className="h-5 w-5" />,
     title: "Apply Automatically",
     desc: "FlashFire submits applications consistently throughout the week so you never miss relevant opportunities.",
   },
   {
-    icon: <FaFileAlt className="h-5 w-5" />,
+    icon: <FaChartLine className="h-5 w-5" />,
     title: "Track Progress",
     desc: "Monitor applications, interview updates, recruiter responses, and overall job search performance from one dashboard.",
   },
@@ -56,12 +59,12 @@ const audienceGroups = [
   {
     title: "Active Job Seekers",
     desc: "Applying regularly but struggling to keep up with hundreds of opportunities.",
-    icon: <FaFileAlt className="h-5 w-5" />,
+    icon: <FaSearch className="h-5 w-5" />,
   },
   {
     title: "Busy Professionals",
     desc: "Don't have hours every day to search and apply.",
-    icon: <FaBolt className="h-5 w-5" />,
+    icon: <FaUserClock className="h-5 w-5" />,
   },
   {
     title: "ATS-Rejected Candidates",
@@ -71,7 +74,7 @@ const audienceGroups = [
   {
     title: "Career Switchers",
     desc: "Applying across industries and roles.",
-    icon: <FaFileAlt className="h-5 w-5" />,
+    icon: <FaExchangeAlt className="h-5 w-5" />,
   },
   {
     title: "International Applicants",
@@ -81,7 +84,7 @@ const audienceGroups = [
   {
     title: "Fresh Graduates",
     desc: "Applying to many entry-level opportunities with limited experience.",
-    icon: <FaRocket className="h-5 w-5" />,
+    icon: <FaGraduationCap className="h-5 w-5" />,
   },
 ];
 
@@ -117,21 +120,13 @@ const comparisonData = [
   },
 ];
 
-const manualProblems = [
-  "Misses early applications",
-  "Time-consuming",
-  "Same resume everywhere",
-  "Difficult to stay consistent",
-  "Hard to track progress",
-];
-
-const aiSolutions = [
-  "Applies quickly after jobs are posted",
-  "Saves hours every week",
-  "ATS-optimized applications",
-  "Automated daily applications",
-  "Central dashboard and analytics",
-];
+function splitCaption(caption: string): [string, string] {
+  const [manual = "", flashfire = ""] = caption.split(" | ");
+  return [
+    manual.replace(/^Manual:\s*/, ""),
+    flashfire.replace(/^FlashFire:\s*/, ""),
+  ];
+}
 
 const problemSolutionPairs = [
   {
@@ -436,16 +431,15 @@ export default function JobApplicationAutomationPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
       <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
-        <section className="relative overflow-hidden py-16 sm:py-28 lg:py-32 bg-[#fffefd]">
-          <div className="mx-auto max-w-[1180px] px-5">
-            <div className="relative mx-auto max-w-3xl text-center">
-              <div className="mb-5 inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                # AI Job Search Assistant
-              </div>
-              <h1 className="mx-auto max-w-[760px] text-balance text-[2.25rem] font-bold leading-[1.05] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[3.5rem] xl:text-[4.25rem]">
-                Automate Your Job Applications &amp; Land More Interviews
+        <section className="relative overflow-hidden bg-[#fffefd] px-5 pb-14 pt-14 sm:pb-24 sm:pt-24">
+          <div className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-[#fff0e8] blur-3xl" />
+          <div className="relative mx-auto grid max-w-[1180px] items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+            <div>
+              <h1 className="text-balance text-[2.25rem] font-bold leading-[1.04] tracking-[-0.045em] text-[#0b0b0b] min-[480px]:text-[2.8rem] md:text-[3.4rem] xl:text-[4rem]">
+                Automate Your Job Applications{" "}
+                <span className="text-[#ff5a1f]">&amp; Land More Interviews</span>
               </h1>
-              <p className="mx-auto mt-5 max-w-[700px] text-sm font-medium leading-6 text-[#4a4a4a] sm:mt-7 sm:text-base sm:leading-7">
+              <p className="mt-6 max-w-[560px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 FlashFire automates your job search by finding relevant jobs,
                 optimizing applications for ATS, and submitting high-quality
                 applications faster, helping you apply earlier, save time, and
@@ -454,87 +448,77 @@ export default function JobApplicationAutomationPage() {
               <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="mt-8 w-full sm:mt-10 sm:w-auto inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
+                className="mt-8 inline-flex h-[56px] w-full min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16] sm:w-auto"
               >
                 Get Me Interview <FaArrowRight className="h-4 w-4" />
               </button>
+              <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-[#0b0b0b]">
+                {["100+ applications a week", "ATS-optimized resumes", "Recruiter follow-ups"].map((t) => (
+                  <li key={t} className="flex items-center gap-2">
+                    <FaCheck className="h-3 w-3 text-[#ff5a1f]" />
+                    {t}
+                  </li>
+                ))}
+              </ul>
             </div>
 
-            <div className="pointer-events-none absolute left-[6%] top-[38%] hidden w-[190px] rounded-[24px] border border-[#f3eeea] bg-white/90 p-3 backdrop-blur-sm lg:block">
-              <div className="flex items-center gap-3">
-                <div className="flex h-9 w-9 items-end justify-center rounded-lg border border-[#cbd5e1] px-1.5 pb-1">
-                  <span className="mr-0.5 h-2 w-1 rounded bg-[#111827]" />
-                  <span className="mr-0.5 h-4 w-1 rounded bg-[#111827]" />
-                  <span className="h-6 w-1 rounded bg-[#111827]" />
+            <div className="relative mx-auto w-full max-w-[520px] lg:max-w-none">
+              <div className="overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white shadow-[0_30px_70px_rgba(255,90,31,0.12)]">
+                <div className="flex items-center justify-between border-b border-[#f3eeea] bg-[#fff7f3] px-5 py-3.5">
+                  <p className="text-sm font-bold text-[#0b0b0b]">Application tracker</p>
+                  <p className="text-xs font-semibold text-[#4a4a4a]">This week</p>
                 </div>
-                <div>
-                  <p className="text-[10px] font-bold text-[#0b0b0b]">
-                    Resume Strength
-                  </p>
-                  <p className="text-[10px] font-medium text-[#7b8191]">
-                    James Steele - Product Engineer
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="pointer-events-none absolute left-[15%] top-[54%] hidden w-[110px] rounded-[24px] border border-[#f3eeea] bg-white/90 p-4 text-center backdrop-blur-sm md:block">
-              <p className="text-[10px] font-bold uppercase text-[#7b8191]">Score</p>
-              <p className="bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] bg-clip-text text-3xl font-bold leading-none text-transparent">82</p>
-              <p className="mt-1 text-[10px] font-bold text-[#0b0b0b]">
-                ATS Compatibility
-              </p>
-            </div>
-
-            <div className="pointer-events-none absolute right-[2%] top-[43%] hidden w-[300px] rounded-[24px] border border-[#f3eeea] bg-white/90 p-5 backdrop-blur-sm lg:block">
-              <div className="mb-4 flex items-center justify-between">
-                <div className="flex gap-2">
-                  <span className="h-3 w-3 rounded-full bg-[#ff5c5c]" />
-                  <span className="h-3 w-3 rounded-full bg-[#ffc328]" />
-                  <span className="h-3 w-3 rounded-full bg-[#19c463]" />
-                </div>
-                <span className="text-[10px] font-medium text-[#a0a7b5]">
-                  Live Applications
-                </span>
-              </div>
-              <div className="space-y-3">
-                {[
-                  "Software Engineer @ Google",
-                  "Product Manager @ Meta",
-                  "Data Scientist @ Netflix",
-                ].map((job) => (
-                  <div key={job} className="rounded-xl bg-[#f8fafc] p-3">
-                    <div className="flex items-center gap-3">
-                      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-xs font-bold text-white">
-                        {job.charAt(0)}
-                      </span>
-                      <div>
-                        <p className="text-[11px] font-bold text-[#0b0b0b]">
-                          {job}
-                        </p>
-                        <p className="mt-0.5 flex items-center gap-1 text-[10px] font-bold text-[#18b85f]">
-                          <FaCheck className="h-2.5 w-2.5" /> Applied 2m ago
-                        </p>
-                      </div>
+                <div className="grid grid-cols-3 divide-x divide-[#f3eeea] border-b border-[#f3eeea]">
+                  {[
+                    { v: "112", l: "Applied" },
+                    { v: "38", l: "Viewed" },
+                    { v: "6", l: "Interviews" },
+                  ].map((m) => (
+                    <div key={m.l} className="px-5 py-4">
+                      <p className="text-2xl font-bold tracking-[-0.02em] text-[#0b0b0b]">{m.v}</p>
+                      <p className="text-xs font-semibold text-[#7b8191]">{m.l}</p>
                     </div>
+                  ))}
+                </div>
+                {[
+                  { role: "Senior Software Engineer", meta: "Remote - Full-time", status: "Interview", tone: "bg-[#e8f8ef] text-[#15803d]" },
+                  { role: "Product Manager", meta: "New York - Hybrid", status: "Viewed", tone: "bg-[#fff0e8] text-[#c2410c]" },
+                  { role: "Data Analyst", meta: "Austin - On-site", status: "Applied", tone: "bg-[#f3f4f6] text-[#4a4a4a]" },
+                  { role: "UX Designer", meta: "Remote - Contract", status: "Applied", tone: "bg-[#f3f4f6] text-[#4a4a4a]" },
+                ].map((job) => (
+                  <div
+                    key={job.role}
+                    className="flex items-center justify-between gap-4 border-b border-[#f3eeea] px-5 py-4 last:border-b-0"
+                  >
+                    <div className="min-w-0">
+                      <p className="truncate text-sm font-bold text-[#0b0b0b]">{job.role}</p>
+                      <p className="text-xs font-medium text-[#7b8191]">{job.meta}</p>
+                    </div>
+                    <span className={`shrink-0 rounded-full px-3 py-1 text-xs font-bold ${job.tone}`}>
+                      {job.status}
+                    </span>
                   </div>
                 ))}
+              </div>
+              <div className="absolute -bottom-5 left-4 hidden rounded-2xl border border-[#e9e2dc] bg-white px-4 py-3 shadow-[0_18px_40px_rgba(0,0,0,0.08)] sm:block lg:-left-8">
+                <p className="text-xs font-semibold text-[#7b8191]">Time saved this week</p>
+                <p className="text-lg font-bold text-[#0b0b0b]">18 hours</p>
               </div>
             </div>
           </div>
         </section>
 
-        <section className="py-14 sm:py-20 bg-[#fffefd]">
-          <div className="mx-auto grid max-w-[850px] grid-cols-2 gap-4 px-5 sm:gap-8 lg:grid-cols-4">
+        <section className="bg-[#fffefd] px-5 pb-14 sm:pb-20">
+          <div className="mx-auto grid max-w-[1000px] grid-cols-2 gap-4 lg:grid-cols-4">
             {stats.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-[24px] border border-[#f3eeea] bg-white px-3 py-5 text-center transition-shadow hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:px-8 sm:py-7"
+                className="rounded-2xl bg-[#fff7f3] px-5 py-7 text-center sm:py-9"
               >
-                <p className="bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] bg-clip-text text-[28px] font-bold leading-none text-transparent sm:text-[34px]">
+                <p className="text-[32px] font-bold leading-none tracking-[-0.03em] text-[#ff5a1f] sm:text-[42px]">
                   {stat.value}
                 </p>
-                <p className="mt-2 text-[9px] font-bold uppercase leading-tight tracking-[0.06em] text-[#4a4a4a] sm:mt-3 sm:text-[11px] sm:tracking-[0.08em]">
+                <p className="mt-3 text-[11px] font-bold uppercase tracking-[0.1em] text-[#4a4a4a]">
                   {stat.label}
                 </p>
               </div>
@@ -542,26 +526,29 @@ export default function JobApplicationAutomationPage() {
           </div>
         </section>
 
-        <section id="how-it-works" className="py-16 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[960px] px-5">
-            <SectionHeader
-              badge="How It Works"
-              title="How FlashFire Automates Your Job Search in 4 Simple Steps"
-              description="From finding matching jobs to submitting optimized applications, FlashFire automates repetitive tasks so you can spend more time preparing for interviews."
-            />
-            <div className="mt-10 grid auto-rows-fr gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-4">
+        <section id="how-it-works" className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[720px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                How FlashFire Automates Your Job Search in 4 Simple Steps
+              </h2>
+              <p className="mx-auto mt-5 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                From finding matching jobs to submitting optimized applications, FlashFire automates repetitive tasks so you can spend more time preparing for interviews.
+              </p>
+            </div>
+            <div className="mt-12 grid gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-4">
               {features.map((feature) => (
                 <div
                   key={feature.title}
-                  className="h-full min-w-0 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
+                  className="group flex h-full flex-col rounded-[24px] border border-[#f3eeea] bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#ffd2bd] hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
                 >
-                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white sm:mb-7">
+                  <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl bg-[#fff0e8] text-[#ff5a1f] transition-colors group-hover:bg-[#ff5a1f] group-hover:text-white">
                     {feature.icon}
                   </div>
-                  <h3 className="text-lg font-bold leading-tight text-[#0b0b0b] sm:text-2xl">
+                  <h3 className="text-xl font-bold leading-tight text-[#0b0b0b]">
                     {feature.title}
                   </h3>
-                  <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a] sm:mt-4 sm:text-base sm:leading-7">
+                  <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">
                     {feature.desc}
                   </p>
                 </div>
@@ -570,146 +557,120 @@ export default function JobApplicationAutomationPage() {
           </div>
         </section>
 
-        <section className="py-16 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[900px] px-5">
-            <SectionHeader
-              badge="How It Works"
-              title="Why Job Seekers Choose FlashFire Over Manual Applications"
-              description="Manual applications consume hours every week. FlashFire helps you apply earlier, more consistently, and more strategically."
-            />
-            <div className="mt-10 overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white sm:mt-20">
-              <div className="h-9 bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] sm:h-12" />
-              {comparisonData.map((item, index) => (
-                <div
-                  key={`${item.title}-${index}`}
-                  className={`grid grid-cols-[minmax(0,1fr)_38px_38px] items-center border-t border-[#f3eeea] px-3 py-4 transition-colors hover:bg-orange-50/40 sm:grid-cols-[1fr_76px_76px] sm:px-4 sm:py-5 ${
-                    index % 2 === 1 ? "bg-gray-50/60" : "bg-white"
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <p className="break-words text-[13px] font-bold text-[#0b0b0b] sm:text-base">
-                      {item.title}
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[900px]">
+            <div className="mx-auto max-w-[720px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                Why Job Seekers Choose FlashFire Over Manual Applications
+              </h2>
+              <p className="mx-auto mt-5 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Manual applications consume hours every week. FlashFire helps you apply earlier, more consistently, and more strategically.
+              </p>
+            </div>
+
+            <div className="mt-12 overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white sm:mt-16">
+              <div className="hidden grid-cols-[1.1fr_1fr_1fr] text-xs font-bold uppercase tracking-[0.1em] sm:grid">
+                <span className="px-6 py-4" />
+                <span className="px-6 py-4 text-[#7b8191]">Manual</span>
+                <span className="bg-[#ff5a1f] px-6 py-4 text-white">FlashFire</span>
+              </div>
+              {comparisonData.map((item) => {
+                const [manual, flashfire] = splitCaption(item.caption);
+                return (
+                  <div
+                    key={item.title}
+                    className="grid border-t border-[#f3eeea] first:border-t-0 sm:grid-cols-[1.1fr_1fr_1fr]"
+                  >
+                    <p className="px-6 pt-5 text-base font-bold text-[#0b0b0b] sm:py-5">{item.title}</p>
+                    <p className="flex gap-2 px-6 py-2 text-sm font-medium leading-6 text-[#7b8191] sm:py-5">
+                      <FaTimes className="mt-1.5 h-3 w-3 shrink-0 sm:hidden" />
+                      {manual}
                     </p>
-                    <p className="mt-1 break-words text-[12px] font-medium leading-snug text-[#4a4a4a]">
-                      {item.caption}
+                    <p className="flex gap-2 bg-[#fff7f3] px-6 py-3 text-sm font-semibold leading-6 text-[#0b0b0b] sm:py-5">
+                      <FaCheck className="mt-1.5 h-3 w-3 shrink-0 text-[#ff5a1f]" />
+                      {flashfire}
                     </p>
                   </div>
-                  <FaTimes className="mx-auto h-3.5 w-3.5 text-[#ff5a1f] sm:h-4 sm:w-4" />
-                  <span className="mx-auto flex h-4 w-4 items-center justify-center rounded-full bg-[#18c45f] text-white sm:h-5 sm:w-5">
-                    <FaCheck className="h-2 w-2 sm:h-2.5 sm:w-2.5" />
-                  </span>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </section>
 
-        <section className="py-16 sm:py-20 bg-[#fffefd]">
-          <div className="mx-auto max-w-[900px] px-5">
-            <SectionHeader
-              badge="Built For Modern Job Seekers"
-              title="Who Benefits From Job Application Automation?"
-              description="Whether you're applying every day or struggling to stay consistent, FlashFire helps automate repetitive work so you can focus on interviews instead."
-            />
-            <div className="mt-10 grid auto-rows-fr gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3">
+        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[1120px]">
+            <div className="mx-auto max-w-[720px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
+                Who Benefits From Job Application Automation?
+              </h2>
+              <p className="mx-auto mt-5 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
+                Whether you&apos;re applying every day or struggling to stay consistent, FlashFire helps automate repetitive work so you can focus on interviews instead.
+              </p>
+            </div>
+            <div className="mt-12 grid gap-5 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3">
               {audienceGroups.map((group) => (
                 <div
                   key={group.title}
-                  className="h-full min-w-0 rounded-[24px] border border-[#f3eeea] bg-white p-5 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-7"
+                  className="flex items-start gap-4 rounded-[24px] border border-[#f3eeea] bg-[#fff7f3] p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:p-7"
                 >
-                  <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-white sm:mb-6">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-[#ff5a1f]">
                     {group.icon}
+                  </span>
+                  <div>
+                    <h3 className="text-lg font-bold text-[#0b0b0b]">{group.title}</h3>
+                    <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">
+                      {group.desc}
+                    </p>
                   </div>
-                  <h3 className="text-base font-bold text-[#0b0b0b] sm:text-xl">
-                    {group.title}
-                  </h3>
-                  <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a] sm:mt-4 sm:text-base sm:leading-7">
-                    {group.desc}
-                  </p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="py-14 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto max-w-[760px] px-5">
-            <div className="mx-auto text-center">
-              <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-                The Problem With Modern Job Search
-              </span>
-              <h2 className="mx-auto mt-5 max-w-[620px] sm:mt-7 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
+        <section className="bg-[#fffefd] px-5 py-14 sm:py-24">
+          <div className="mx-auto max-w-[960px]">
+            <div className="mx-auto max-w-[720px] text-center">
+              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Why Modern Job Search Needs Automation
               </h2>
-              <p className="mx-auto mt-4 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:mt-6 sm:text-base sm:leading-7">
+              <p className="mx-auto mt-5 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:text-base sm:leading-7">
                 Finding the right job today isn&apos;t just about qualifications.
                 Speed, consistency, and optimized applications make all the
                 difference.
               </p>
             </div>
-            <div className="mt-9 space-y-4 md:hidden">
-              {problemSolutionPairs.map((item, index) => (
+
+            <div className="mt-12 space-y-4 sm:mt-16">
+              {problemSolutionPairs.map((item) => (
                 <div
                   key={item.problem}
-                  className="overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white"
+                  className="grid overflow-hidden rounded-[24px] border border-[#e9e2dc] bg-white md:grid-cols-2"
                 >
-                  <div className="border-b border-[#f3eeea] bg-white p-4">
-                    <div className="mb-3 flex items-center gap-2 text-xs font-bold uppercase text-[#ff5a1f]">
-                      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] text-xs text-white">
-                        {index + 1}
-                      </span>
-                      Problem
-                    </div>
-                    <h3 className="text-xl font-bold leading-tight text-[#0b0b0b]">
+                  <div className="p-6 sm:p-7">
+                    <p className="mb-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#7b8191]">
+                      The problem
+                    </p>
+                    <h3 className="text-lg font-bold leading-snug text-[#0b0b0b]">
                       {item.problem}
                     </h3>
-                    <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">
+                    <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">
                       {item.detail}
                     </p>
                   </div>
-                  <div className="bg-orange-50/40 p-4">
-                    <div className="mb-3 flex items-center gap-2 text-xs font-bold uppercase text-[#15803d]">
-                      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#18c45f] text-white">
-                        <FaCheck className="h-3.5 w-3.5" />
-                      </span>
-                      AI Fix
-                    </div>
-                    <h3 className="text-xl font-bold leading-tight text-[#0b0b0b]">
+                  <div className="bg-[#fff7f3] p-6 sm:p-7 md:border-l md:border-[#f3eeea]">
+                    <p className="mb-2 flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#ff5a1f]">
+                      <FaCheck className="h-3 w-3" /> With FlashFire
+                    </p>
+                    <h3 className="text-lg font-bold leading-snug text-[#0b0b0b]">
                       {item.solution}
                     </h3>
-                    <p className="mt-3 text-sm font-medium leading-6 text-[#4a4a4a]">
+                    <p className="mt-2 text-sm font-medium leading-6 text-[#4a4a4a]">
                       {item.result}
                     </p>
                   </div>
                 </div>
               ))}
-            </div>
-            <div className="mt-10 hidden overflow-hidden rounded-[24px] border border-[#f3eeea] bg-white sm:mt-20 md:block">
-              <div className="grid grid-cols-2">
-                <div className="bg-gray-50 px-4 py-4 text-xs font-bold text-[#0b0b0b] sm:px-5 sm:text-base">
-                  <FaExclamationTriangle className="mr-2 inline h-4 w-4 text-[#ff5a1f]" />
-                  Why Manual Job applications Fail?
-                </div>
-                <div className="border-l border-[#f3eeea] bg-gradient-to-r from-[#ff5a1f] to-[#ff7a33] px-4 py-4 text-xs font-bold text-white sm:px-5 sm:text-base">
-                  <FaCheck className="mr-2 inline h-4 w-4" />
-                  How AI changes the game
-                </div>
-              </div>
-              {manualProblems.map((problem, index) => {
-                const solution = aiSolutions[index];
-
-                return (
-                  <div key={problem} className="grid grid-cols-2">
-                    <div className="flex min-h-[82px] items-center border-t border-[#f3eeea] px-4 py-4 text-xs font-medium leading-5 text-[#4a4a4a] sm:px-5 sm:py-5 sm:text-sm">
-                      {problem}
-                    </div>
-                    <div className="flex min-h-[82px] items-center border-l border-t border-[#f3eeea] bg-orange-50/40 px-4 py-4 text-xs font-bold leading-5 text-[#0b0b0b] sm:px-5 sm:py-5 sm:text-sm">
-                      <FaCheck className="mr-2 inline h-4 w-4 text-[#ff5a1f]" />
-                      {solution}
-                    </div>
-                  </div>
-                );
-              })}
             </div>
           </div>
         </section>
@@ -752,31 +713,5 @@ export default function JobApplicationAutomationPage() {
       </main>
       <Footer />
     </>
-  );
-}
-
-function SectionHeader({
-  badge,
-  title,
-  description,
-}: {
-  badge: string;
-  title: string;
-  description?: string;
-}) {
-  return (
-    <div className="mx-auto text-center">
-      <span className="inline-flex min-h-[30px] items-center justify-center gap-2 rounded-full border border-[#f3eeea] bg-white px-4 py-1 text-center text-[11px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
-        {badge}
-      </span>
-      <h2 className="mx-auto mt-5 max-w-[720px] sm:mt-7 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-        {title}
-      </h2>
-      {description ? (
-        <p className="mx-auto mt-4 max-w-[600px] text-sm font-medium leading-6 text-[#4a4a4a] sm:mt-6 sm:text-base sm:leading-7">
-          {description}
-        </p>
-      ) : null}
-    </div>
   );
 }
