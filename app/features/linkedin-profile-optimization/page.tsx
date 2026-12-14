@@ -159,7 +159,7 @@ export default function LinkedInOptimizationPage() {
   }
 
   return (
-    <div className="min-h-screen bg-white text-[#0b0b0b]">
+    <div className="feature-sections min-h-screen bg-white text-[#0b0b0b]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}

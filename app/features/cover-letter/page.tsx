@@ -162,7 +162,7 @@ export default function CoverLetterPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
       />
       <Navbar />
-      <div className="bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
+      <div className="feature-sections bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
         {/* Hero Section */}
         <section className="relative overflow-hidden bg-[#fffefd] font-['Satoshi',sans-serif]">
           <div className="max-w-7xl mx-auto px-6 py-24 grid lg:grid-cols-2 gap-20 items-center">

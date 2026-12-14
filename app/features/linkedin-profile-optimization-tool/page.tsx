@@ -245,7 +245,7 @@ export default function LinkedInOptimizationPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-[#0b0b0b]">
+    <div className="feature-sections min-h-screen bg-white text-[#0b0b0b]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareAppSchema) }} />
@@ -604,7 +604,7 @@ export default function LinkedInOptimizationPage() {
       {/* ================= WHO IS THIS FOR ================= */}
       <section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto grid max-w-[1120px] gap-12 px-6 lg:grid-cols-[400px_1fr] lg:gap-20">
-          <div className="lg:sticky lg:top-28 lg:self-start">
+          <div className="lg:sticky lg:top-40 lg:self-start">
             <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.2rem] xl:text-[44px] text-[#0b0b0b]">
               Who Can Benefit From LinkedIn Profile Optimization?
             </h2>
@@ -670,7 +670,7 @@ export default function LinkedInOptimizationPage() {
           </h2>
         </div>
 
-        <div className="bg-[#fffefd]">
+        <div>
           <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {

@@ -294,7 +294,7 @@ function Features() {
   }
 
   return (
-    <div className="min-h-screen bg-[#fffefd] font-['Satoshi',sans-serif] text-[#0b0b0b]">
+    <div className="feature-sections min-h-screen bg-[#fffefd] font-['Satoshi',sans-serif] text-[#0b0b0b]">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}

@@ -274,7 +274,7 @@ export default function JobApplicationAutomationPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <Navbar />
-      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <main className="feature-sections min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero */}
         <section className="min-h-[95vh] -mt-20 flex items-center bg-[#fffefd]">
           <div className="mx-auto max-w-6xl px-6 text-center">

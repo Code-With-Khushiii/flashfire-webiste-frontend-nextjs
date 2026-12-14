@@ -1,14 +1,12 @@
 "use client"
 
-import React, { useRef, useState } from "react"
+import React, { useState } from "react"
 import Image from "next/image"
 import { usePathname, useRouter } from "next/navigation"
 import Navbar from "@/src/components/navbar/navbar"
 import Footer from "@/src/components/footer/footer"
 import {
   AlertCircle,
-  ArrowLeft,
-  ArrowRight,
   Award,
   BarChart,
   CheckCircle,
@@ -68,7 +66,6 @@ const CheckLine = ({ children }: { children: React.ReactNode }) => (
 export default function Page() {
   const score = 82
   const [activeFaqIndex, setActiveFaqIndex] = useState<number | null>(null)
-  const stepsRef = useRef<HTMLDivElement | null>(null)
   const router = useRouter()
   const pathname = usePathname()
   const { getButtonProps } = useGeoBypass({
@@ -424,13 +421,6 @@ export default function Page() {
     window.scrollTo({ top: y, behavior: "smooth" })
   }
 
-  const scrollSteps = (direction: "left" | "right") => {
-    stepsRef.current?.scrollBy({
-      left: direction === "left" ? -320 : 320,
-      behavior: "smooth",
-    })
-  }
-
   const productSchema = {
     "@context": "https://schema.org/",
     "@type": "Product",
@@ -504,7 +494,7 @@ export default function Page() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Navbar />
 
-      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <main className="feature-sections min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         <section className="relative overflow-hidden bg-[#fffefd]">
           <div className="pointer-events-none absolute inset-0">
             <div className="absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-[#ff5a1f]/10 blur-3xl" />
@@ -662,7 +652,7 @@ export default function Page() {
 
         <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
           <div className="mx-auto grid max-w-[1120px] gap-12 lg:grid-cols-[380px_1fr] lg:gap-20">
-            <div className="lg:sticky lg:top-28 lg:self-start">
+            <div className="lg:sticky lg:top-40 lg:self-start">
               <p className="text-[84px] font-bold leading-none tracking-[-0.05em] text-[#ff5a1f] sm:text-[110px]">30+</p>
               <p className="mt-1 text-[13px] font-bold uppercase tracking-[0.1em] text-[#4a4a4a]">checks on every resume</p>
               <h2 className="mt-8 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.2rem] xl:text-[40px]">
@@ -696,54 +686,40 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="how-it-works" className="overflow-hidden px-5 py-16 sm:py-24 bg-[#fffefd]">
-          <div className="mx-auto grid max-w-[1180px] gap-10 lg:grid-cols-[350px_1fr] lg:items-start">
-            <div>
-              <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
-                How Our ATS Resume Optimizer & AI Resume Scanner Works in 5 Simple Steps
-              </h2>
-              <p className="mt-7 text-[14px] font-medium leading-6 text-[#4a4a4a]">
-                Flashfire acts as an ATS resume scanner by analyzing your resume against job descriptions, detecting ATS
-                compatibility issues, and optimizing your content with AI resume optimization techniques.
-              </p>
-              <div className="mt-8 flex gap-3">
-                <button
-                  type="button"
-                  onClick={() => scrollSteps("left")}
-                  aria-label="Previous step"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[#0b0b0b] transition hover:border-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-white"
-                >
-                  <ArrowLeft size={20} />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => scrollSteps("right")}
-                  aria-label="Next step"
-                  className="flex h-12 w-12 items-center justify-center rounded-full border border-[#f3eeea] bg-white text-[#0b0b0b] transition hover:border-[#ff5a1f] hover:bg-[#ff5a1f] hover:text-white"
-                >
-                  <ArrowRight size={20} />
-                </button>
-              </div>
-            </div>
+        <section id="how-it-works" className="bg-[#fffefd] px-5 py-16 sm:py-24">
+          <div className="mx-auto max-w-[800px] text-center">
+            <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[50.84px]">
+              How Our ATS Resume Optimizer & AI Resume Scanner Works in{" "}
+              <span className="text-[#ff5a1f]">5 Simple Steps</span>
+            </h2>
+            <p className="mx-auto mt-5 max-w-[680px] text-[15px] font-medium leading-[1.6] text-[#4a4a4a] md:text-[18px]">
+              Flashfire acts as an ATS resume scanner by analyzing your resume against job descriptions, detecting ATS
+              compatibility issues, and optimizing your content with AI resume optimization techniques.
+            </p>
+          </div>
 
-            <div ref={stepsRef} className="hide-scrollbar flex items-stretch gap-6 overflow-x-auto pb-3">
-              {steps.map((item) => {
-                const Icon = item.icon
-                return (
-                  <div
-                    key={item.step}
-                    className="flex min-h-[300px] w-[min(280px,calc(100vw-3rem))] shrink-0 flex-col rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)]"
-                  >
+          <ol className="mx-auto mt-10 flex max-w-[1100px] flex-wrap justify-center gap-5 md:mt-14">
+            {steps.map((item, index) => {
+              const Icon = item.icon
+              return (
+                <li
+                  key={item.step}
+                  className="flex w-full flex-col rounded-[24px] border border-[#f3eeea] bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#ffd2bd] hover:shadow-[0_18px_40px_rgba(255,90,31,0.10)] sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)]"
+                >
+                  <div className="flex items-center justify-between">
                     <IconBox>
                       <Icon className="size-5" />
                     </IconBox>
-                    <h3 className="mt-10 text-[17px] font-bold leading-tight text-[#0b0b0b]">{item.title}</h3>
-                    <p className="mt-4 text-[13px] font-medium leading-6 text-[#4a4a4a]">{item.desc}</p>
+                    <span className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#ff5a1f]">
+                      Step {String(index + 1).padStart(2, "0")}
+                    </span>
                   </div>
-                )
-              })}
-            </div>
-          </div>
+                  <h3 className="mt-6 text-[20px] font-bold leading-tight tracking-[-0.02em] text-[#0b0b0b]">{item.title}</h3>
+                  <p className="mt-3 text-[15px] font-medium leading-[1.6] text-[#4a4a4a]">{item.desc}</p>
+                </li>
+              )
+            })}
+          </ol>
         </section>
 
         <section id="why-more-than-ats-checker" className="bg-[#fffefd] pt-16 sm:pt-24">
@@ -753,16 +729,14 @@ export default function Page() {
             className="px-5 pb-14"
           />
 
-          <div className="bg-[#ff5a1f] px-5 py-14 text-white sm:py-16">
-            <div className="mx-auto grid max-w-[1000px] divide-y divide-white/25 md:grid-cols-3 md:divide-x md:divide-y-0">
-              {valueCards.map((item, index) => (
-                <div key={item.title} className="py-8 first:pt-0 last:pb-0 md:px-8 md:py-0 md:first:pl-0 md:last:pr-0">
-                  <p className="text-[13px] font-bold tracking-[0.08em] text-white/70">0{index + 1}</p>
-                  <h3 className="mt-3 text-[20px] font-bold leading-tight">{item.title}</h3>
-                  <p className="mt-3 text-[14px] font-medium leading-6 text-white/90">{item.desc}</p>
-                </div>
-              ))}
-            </div>
+          <div className="mx-auto grid max-w-[1100px] gap-5 px-5 md:grid-cols-3">
+            {valueCards.map((item, index) => (
+              <div key={item.title} className="rounded-[24px] border border-[#f3eeea] bg-white p-7">
+                <p className="text-[13px] font-bold tracking-[0.08em] text-[#ff5a1f]">0{index + 1}</p>
+                <h3 className="mt-3 text-[20px] font-bold leading-tight tracking-[-0.02em] text-[#0b0b0b]">{item.title}</h3>
+                <p className="mt-3 text-[15px] font-medium leading-[1.6] text-[#4a4a4a]">{item.desc}</p>
+              </div>
+            ))}
           </div>
 
           <div className="mx-auto max-w-3xl px-5 py-16 text-center">

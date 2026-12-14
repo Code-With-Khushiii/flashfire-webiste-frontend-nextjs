@@ -173,7 +173,7 @@ export default function PrecisionTargetingPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
       />
       <Navbar />
-      <div className="bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
+      <div className="feature-sections bg-gradient-to-b from-[#fff0e6] via-[#fff7f2] to-white min-h-screen">
         {/* Hero Section */}
         <section className="relative py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
   <div className="max-w-6xl mx-auto px-6 text-center">

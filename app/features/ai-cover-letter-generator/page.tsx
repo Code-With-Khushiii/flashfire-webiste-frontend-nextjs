@@ -324,7 +324,7 @@ export default function CoverLetterPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
-      <main className="min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <main className="feature-sections min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero */}
         <section className="relative overflow-hidden bg-[#fffefd] px-5 pb-16 pt-14 sm:pb-24 sm:pt-24">
           <div className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-[#fff0e8] blur-3xl" />
@@ -561,7 +561,7 @@ export default function CoverLetterPage() {
         {/* Audience detail list */}
         <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
           <div className="mx-auto grid max-w-[1080px] gap-12 lg:grid-cols-[400px_1fr] lg:gap-20">
-            <div className="lg:sticky lg:top-28 lg:self-start">
+            <div className="lg:sticky lg:top-40 lg:self-start">
               <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Create Better Cover Letters
                 <span className="text-[#ff5a1f]"> in 3 Simple Steps</span>

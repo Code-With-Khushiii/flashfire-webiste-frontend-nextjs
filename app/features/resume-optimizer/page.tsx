@@ -374,7 +374,7 @@ export default function Page() {
       />
       <Navbar />
 
-      <main className="min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <main className="feature-sections min-h-screen text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
         {/* Hero Section */}
         <section className="relative overflow-hidden bg-[#fffefd]">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_15%,rgba(255,76,0,0.12),transparent_45%)]" />

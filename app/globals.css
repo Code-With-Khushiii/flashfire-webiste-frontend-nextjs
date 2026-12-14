@@ -36,7 +36,8 @@ body {
     -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   width: 100%;
   max-width: 100%;
-  overflow-x: hidden;
+  /* "hidden" here would break position: sticky */
+  overflow-x: clip;
 }
 
 @layer base {
@@ -294,4 +295,17 @@ body {
     padding: 0 2rem 1rem 1rem;
     font-size: 0.85rem;
   }
+}
+
+/* Feature pages: each section gets the next background colour in the rotation.
+   The hero stays off-white; orange CTA sections keep their own colour.
+   Warm theme shades only. */
+.feature-sections > :nth-child(4n + 2 of header, section):not([class*="bg-[#ff5a1f]"]) {
+  background-color: #fff1e9 !important;
+}
+.feature-sections > :nth-child(4n + 3 of header, section):not([class*="bg-[#ff5a1f]"]) {
+  background-color: #faf5ef !important;
+}
+.feature-sections > :nth-child(4n + 4 of header, section):not([class*="bg-[#ff5a1f]"]) {
+  background-color: #ffe9dd !important;
 }

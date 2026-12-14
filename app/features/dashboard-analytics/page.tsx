@@ -386,7 +386,7 @@ export default function DashboardAnalyticsPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaDashboard) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Navbar />
-      <main className="relative min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <main className="feature-sections relative min-h-screen overflow-x-hidden text-[#0b0b0b] bg-[#fffefd] font-['Satoshi',sans-serif]">
 
         {/* ================= HERO: split layout with dashboard mockup ================= */}
         <section className="relative overflow-hidden bg-[#fffefd]">
@@ -511,7 +511,7 @@ export default function DashboardAnalyticsPage() {
         {/* ================= BENEFITS: numbered list ================= */}
         <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
           <div className="mx-auto grid max-w-[1080px] gap-12 lg:grid-cols-[380px_1fr] lg:gap-20">
-            <div className="lg:sticky lg:top-28 lg:self-start">
+            <div className="lg:sticky lg:top-40 lg:self-start">
               <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
                 Turn Job Search Data Into Better Decisions
               </h2>
