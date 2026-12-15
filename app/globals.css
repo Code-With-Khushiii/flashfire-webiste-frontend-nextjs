@@ -300,6 +300,10 @@ body {
 /* Feature pages: each section gets the next background colour in the rotation.
    The hero stays off-white; orange CTA sections keep their own colour.
    Warm theme shades only. */
+/* Stop decorative blobs / absolutely positioned cards from causing sideways scroll on mobile. */
+.feature-sections {
+  overflow-x: clip;
+}
 .feature-sections > :nth-child(4n + 2 of header, section):not([class*="bg-[#ff5a1f]"]) {
   background-color: #fff1e9 !important;
 }

@@ -295,7 +295,7 @@ export default function JobApplicationAutomationPage() {
               <button
                 {...getButtonProps()}
                 onClick={handleGetMeInterview}
-                className="inline-flex h-[56px] min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
+                className="inline-flex h-[56px] w-full sm:w-auto min-w-0 sm:min-w-[200px] items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#f05a20] px-9 text-[17px] font-medium text-white transition duration-200 hover:bg-[#dd4e16]"
                 style={{ boxShadow: '0 4px 0 0 rgba(245, 93, 29, 1)' }}
               >
                 Get Me Interview →
