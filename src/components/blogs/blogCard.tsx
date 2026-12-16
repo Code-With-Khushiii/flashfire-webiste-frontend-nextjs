@@ -10,6 +10,8 @@ type Blog = {
   id: number;
   slug?: string;
   title: string;
+  metaTitle?: string;
+  metaDescription?: string;
   excerpt?: string;
   date?: string;
   readTime?: string;
@@ -69,7 +71,7 @@ export default function BlogCard({ blog, priority = false }: { blog: Blog; prior
             {(blog.category || "").toUpperCase()}
           </p>
 
-          <h3 className="text-[1.2rem] font-bold text-[#111] mb-2.5 leading-[1.4] line-clamp-2 max-[640px]:text-[1.1rem] max-[640px]:mb-2">{blog.title}</h3>
+          <h3 className="text-[1.2rem] font-bold text-[#111] mb-2.5 leading-[1.4] line-clamp-2 max-[640px]:text-[1.1rem] max-[640px]:mb-2">{blog.metaTitle?.trim() || blog.title}</h3>
 
           {/* Author */}
           <p className="text-[0.9rem] text-[#666] mb-2">
@@ -89,7 +91,7 @@ export default function BlogCard({ blog, priority = false }: { blog: Blog; prior
           </p>
 
           <p className="text-base text-[#555] mb-1 leading-[1.4] line-clamp-3">
-            {blog.excerpt}
+            {blog.metaDescription?.trim() || blog.excerpt}
           </p>
 
 

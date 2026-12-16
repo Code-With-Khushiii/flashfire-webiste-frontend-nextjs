@@ -14,8 +14,9 @@ function toRelatedPost(p: BlogPost): RelatedPost {
   return {
     id: p.id,
     slug: p.slug,
-    title: p.title,
-    excerpt: p.excerpt,
+    // Cards show the SEO title and meta description, not the H1 and first paragraph
+    title: p.metaTitle?.trim() || p.title,
+    excerpt: p.metaDescription?.trim() || p.excerpt,
     image: p.image,
     coverImage: p.coverImage,
     category: p.category,

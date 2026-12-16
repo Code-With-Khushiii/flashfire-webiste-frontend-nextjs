@@ -81,8 +81,9 @@ function getBlogList(): BlogListItem[] {
       return {
         id: blog.id,
         slug: blog.slug as string,
-        title: blog.title,
-        excerpt: blog.excerpt || "",
+        // Cards show the SEO title and meta description, not the H1 and first paragraph
+        title: blog.metaTitle?.trim() || blog.title,
+        excerpt: blog.metaDescription?.trim() || blog.excerpt || "",
         date: blog.date || "",
         ...(blog.lastUpdated ? { lastUpdated: blog.lastUpdated } : {}),
         readTime: getReadTime(blog.content, blog.readTime),
