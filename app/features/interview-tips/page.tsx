@@ -437,7 +437,7 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+        <section className="bg-[#fffefd] px-5 pb-16 pt-0 sm:pb-24 sm:pt-0">
           <div className="mx-auto max-w-[1120px]">
             <div className="mx-auto max-w-[760px] text-center">
               <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
@@ -463,7 +463,7 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+        <section className="bg-[#fffefd] px-5 pb-16 pt-0 sm:pb-24 sm:pt-0">
           <div className="mx-auto max-w-[900px]">
             <div className="mx-auto max-w-[760px] text-center">
               <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
@@ -491,7 +491,7 @@ export default function FlashFireInterview() {
           </div>
         </section>
 
-        <section className="bg-[#fffefd] px-5 py-16 sm:py-24">
+        <section className="bg-[#fffefd] px-5 pb-16 pt-0 sm:pb-24 sm:pt-0">
           <div className="mx-auto max-w-[1080px]">
             <div className="mx-auto max-w-[760px] text-center">
               <h2 className="text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] text-[#0b0b0b] md:text-[2.4rem] xl:text-[46px]">
@@ -629,12 +629,14 @@ function ReadinessCard() {
 function TestimonialVideoSection() {
   return (
     <>
-      <HomePageHappyUsers
-        variant="pricing"
-        heading="See How Job Seekers Improved Their Interview Performance"
-        headingClassName="mb-[560px] max-w-[430px] text-[38px] font-bold leading-[1.1] tracking-[-0.02em] text-white max-[1024px]:mb-[420px] max-[1024px]:text-[32px] max-[768px]:mb-4 max-[768px]:max-w-[360px] max-[768px]:text-[28px] max-[480px]:text-[24px]"
-        ctaLabel="Start Practicing Free"
-      />
+      <div className="mt-[55px] md:mt-[70px]">
+        <HomePageHappyUsers
+          variant="pricing"
+          heading="See How Job Seekers Improved Their Interview Performance"
+          headingClassName="mb-10 max-w-[430px] text-[50px] font-black leading-[1.02] tracking-[-0.02em] text-white max-[1024px]:text-[40px] max-[768px]:mb-4 max-[768px]:max-w-[360px] max-[768px]:text-[34px] max-[480px]:text-[30px]"
+          ctaLabel="Start Practicing Free"
+        />
+      </div>
       <HomePageHappyUsers variant="pricingVideos" />
     </>
   );

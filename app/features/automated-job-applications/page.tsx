@@ -508,7 +508,7 @@ export default function JobApplicationAutomationPage() {
           </div>
         </section>
 
-        <section className="bg-[#fffefd] px-5 pb-14 sm:pb-20">
+        <section className="bg-[#fffefd] px-5 py-14 sm:py-20">
           <div className="mx-auto grid max-w-[1000px] grid-cols-2 gap-4 lg:grid-cols-4">
             {stats.map((stat) => (
               <div

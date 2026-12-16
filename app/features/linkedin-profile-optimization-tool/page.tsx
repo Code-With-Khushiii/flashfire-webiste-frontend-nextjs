@@ -258,17 +258,15 @@ export default function LinkedInOptimizationPage() {
         <div className="mx-auto flex w-full max-w-7xl flex-col items-center gap-10 px-6 lg:min-h-[430px] lg:flex-row lg:justify-between">
 
           {/* LEFT CONTENT */}
-          <div className="hidden min-h-[260px] flex-none lg:block lg:w-[22%]">
-            <div className="ml-14 w-40 rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a]">
+          <div className="hidden flex-none flex-col items-start gap-6 lg:flex lg:w-[22%]">
+            <div className="rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a] shadow-sm">
               Works with free LinkedIn
             </div>
-            <div className="mt-9 w-48 rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a]">
+            <div className="ml-8 rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a] shadow-sm">
               No login required
             </div>
-            <div className="mt-9 ml-36 w-44 rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a]">
-              Visible results in
-              <br />
-              7-14 days
+            <div className="ml-16 rounded-[24px] border border-[#f3eeea] bg-white px-5 py-4 text-center text-sm font-bold text-[#4a4a4a] shadow-sm">
+              Visible results in 7-14 days
             </div>
           </div>
 
@@ -432,33 +430,33 @@ export default function LinkedInOptimizationPage() {
           </div>
 
           {/* RIGHT VISUAL PANEL */}
-          <div className="relative hidden min-h-[300px] flex-none lg:block lg:w-[26%]">
+          <div className="relative hidden flex-none lg:block lg:w-[26%]">
 
             {/* Main Card */}
-            <div className="relative ml-auto mt-2 right-10 min-h-[205px] w-[260px] rounded-[24px] border border-[#f3eeea] bg-white xl:w-[300px]">
+            <div className="relative ml-auto w-full max-w-[300px] rounded-[24px] border border-[#f3eeea] bg-white shadow-sm">
 
               <p className="border-b border-[#f3eeea] px-5 py-5 text-[15px] font-bold leading-tight text-[#0b0b0b]">
                 What recruiters actually see
               </p>
 
-              <div className="space-y-3 px-5 py-4 text-[9px] xl:text-[10px]">
-                <div className="flex min-h-[28px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
+              <div className="space-y-3 px-5 py-4 text-xs">
+                <div className="flex min-h-[34px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
                   <span className="font-medium">Profile ranking</span>
                   <span className="font-bold text-[#ff5a1f]">Top 7%</span>
                 </div>
 
-                <div className="flex min-h-[28px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
+                <div className="flex min-h-[34px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
                   <span className="font-medium">Keyword match</span>
                   <span className="font-bold text-[#ff5a1f]">92%</span>
                 </div>
 
-                <div className="flex min-h-[28px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
+                <div className="flex min-h-[34px] items-center justify-between rounded-lg border border-[#f3eeea] bg-orange-50/30 px-3">
                   <span className="font-medium">Recruiter signals</span>
                   <span className="font-bold text-[#ff5a1f]">Optimized</span>
                 </div>
               </div>
 
-              <div className="absolute -bottom-18 -right-10 w-[285px] rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] px-7 py-5 text-white xl:-right-15 xl:w-[325px]">
+              <div className="relative z-10 -mb-6 ml-6 mr-[-1rem] rounded-[24px] bg-gradient-to-br from-[#ff5a1f] to-[#ff7a33] px-6 py-5 text-white shadow-lg">
                 <p className="text-[12px] font-medium leading-snug">
                   "Profiles optimized with FlashFire receive significantly more
                   recruiter messages within the first few weeks."
@@ -663,7 +661,7 @@ export default function LinkedInOptimizationPage() {
       </section>
 
       {/* ================= WHY THIS WORKS ================= */}
-      <section className="pb-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
+      <section className="py-24 bg-[#fffefd] font-['Satoshi',sans-serif]">
         <div className="mx-auto max-w-5xl px-6 text-center">
           <h2 className="mb-14 text-balance text-[1.75rem] font-bold leading-[1.1] tracking-[-0.035em] md:text-[2.4rem] xl:text-[50.84px] text-[#0b0b0b]">
             Why LinkedIn Optimization Matters
