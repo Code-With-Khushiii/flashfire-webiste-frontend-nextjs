@@ -339,17 +339,19 @@ export default function HowItWorks() {
       <Navbar />
 
       <main className="w-full overflow-hidden pb-9 lg:pb-14">
-        <section className="overflow-hidden rounded-[13px] bg-[#fbe4da] px-5 py-14 sm:px-8 sm:py-16 md:px-12 md:py-20 lg:flex lg:min-h-[720px] lg:items-center lg:px-[54px] lg:py-24 xl:min-h-[780px]">
-          <div className="grid w-full gap-9 lg:grid-cols-2 lg:items-center lg:gap-12">
+        <section className="relative overflow-hidden bg-[#ff4c00] px-5 py-16 text-white sm:px-8 sm:py-20 md:px-12 lg:flex lg:min-h-[690px] lg:items-center lg:px-[8vw] lg:py-24 xl:min-h-[760px]">
+          <div className="pointer-events-none absolute -right-36 -top-40 h-[560px] w-[560px] rounded-full border border-white/15" aria-hidden="true" />
+          <div className="pointer-events-none absolute -right-16 -top-20 h-[400px] w-[400px] rounded-full border border-white/10" aria-hidden="true" />
+          <div className="relative mx-auto grid w-full max-w-[1240px] gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:items-center lg:gap-20">
             <div className="min-w-0">
-              <h1 className="max-w-[540px] text-[2.1rem] font-extrabold leading-[1.08] text-[#111827] sm:text-[2.5rem] lg:text-[3.4rem]">
+              <h1 className="max-w-[600px] text-[2.35rem] font-extrabold leading-[1.02] tracking-[-0.045em] text-white sm:text-[3.1rem] lg:text-[4.35rem]">
                 Land More Interview
                 <br />
                 Without Spending Hours
                 <br />
-                <span className="text-[#ff4c00]">Applying</span>
+                <span className="text-[#fff6f1]">Applying</span>
               </h1>
-              <p className="mt-4 max-w-[540px] text-[0.95rem] font-semibold leading-6 text-[#4f596a]">
+              <p className="mt-6 max-w-[530px] text-[0.98rem] font-medium leading-7 text-white/85 sm:text-[1.05rem]">
                 FlashFire helps you find relevant jobs, optimize your resume, submit high-quality
                 applications, and track every opportunity, so you spend less time applying and more
                 time preparing for interviews.
@@ -359,14 +361,14 @@ export default function HowItWorks() {
                 <button
                   {...getButtonProps()}
                   onClick={() => handleGetStarted("hero_primary")}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[8px] bg-[#ff4c00] px-6 text-sm font-extrabold text-white shadow-[0_12px_20px_rgba(255,76,0,0.22)] transition hover:bg-[#e84400] focus:outline-none focus:ring-2 focus:ring-[#ff4c00] focus:ring-offset-2 sm:min-h-[50px] sm:w-auto sm:px-7 sm:text-base"
+                  className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-extrabold text-[#ff4c00] shadow-[0_12px_25px_rgba(90,24,0,0.2)] transition hover:bg-[#fff1e8] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#ff4c00] sm:w-auto sm:text-base"
                 >
                   Get Started Free
                   <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5" />
                 </button>
                 <button
                   onClick={() => handleTalkToExpertClick("hero_secondary")}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-[8px] bg-white px-6 text-sm font-extrabold text-[#111827] shadow-[0_4px_12px_rgba(0,0,0,0.06)] transition hover:bg-[#fff2ea] sm:min-h-[50px] sm:w-auto sm:px-7 sm:text-base"
+                  className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-7 text-sm font-extrabold text-white transition hover:bg-white/20 sm:w-auto sm:text-base"
                 >
                   Book a Free Career Call
                 </button>
@@ -374,7 +376,7 @@ export default function HowItWorks() {
             </div>
 
             <div className="min-w-0">
-              <div className="relative mx-auto aspect-[4/3.2] w-full max-w-[430px] overflow-hidden rounded-[22px] border border-[#f6c9a8] bg-gradient-to-b from-[#ffc79b] via-[#fff2e8] to-white p-5 shadow-[0_18px_40px_rgba(255,76,0,0.14)] lg:max-w-[480px]">
+              <div className="relative mx-auto aspect-[4/3.2] w-full max-w-[430px] overflow-hidden rounded-[26px] border border-white/70 bg-gradient-to-b from-[#ffc79b] via-[#fff2e8] to-white p-5 shadow-[0_28px_65px_rgba(90,24,0,0.32)] ring-1 ring-white/70 lg:max-w-[520px] lg:rotate-[1deg]">
                 <span className="text-[11px] font-semibold text-[#4b4541]">Application flow</span>
 
                 <span
@@ -463,14 +465,14 @@ export default function HowItWorks() {
                 />
               </div>
 
-              <p className="mx-auto mt-5 max-w-[430px] text-xs font-bold text-[#8b94a3]">
+              <p className="mx-auto mt-5 max-w-[430px] text-xs font-bold text-white/80">
                 No manual searching. No repetitive forms.
               </p>
             </div>
           </div>
         </section>
 
-        <section className="mt-16 bg-white px-4 py-12 sm:px-5 md:py-14">
+        <section className="mt-8 bg-white px-4 py-16 sm:mt-12 sm:px-5 md:py-20">
           <div className="mx-auto max-w-[750px] text-center">
             <h2 className="text-[2rem] font-extrabold leading-[1.1] text-[#111827] sm:text-[2.4rem] md:text-[3rem]">
               How FlashFire Helps
@@ -483,21 +485,22 @@ export default function HowItWorks() {
             </p>
           </div>
 
-          <div className="relative mx-auto mt-9 max-w-[1000px] sm:mt-[64px]">
+          <div className="relative mx-auto mt-10 max-w-[1000px] sm:mt-14">
             <div
-              className="absolute left-[27px] top-2 bottom-2 w-px bg-[#f3c7ae] sm:left-[35px]"
+              className="absolute bottom-2 left-[27px] top-2 w-px bg-[#f3c7ae] sm:left-[35px] lg:hidden"
               aria-hidden="true"
             />
-            <div className="space-y-5 sm:space-y-8">
+            <div className="absolute left-[12.5%] right-[12.5%] top-[35px] hidden h-px bg-[#f3c7ae] lg:block" aria-hidden="true" />
+            <div className="space-y-5 sm:space-y-8 lg:grid lg:grid-cols-4 lg:gap-5 lg:space-y-0">
               {steps.map((step, index) => {
                 const Icon = step.icon;
 
                 return (
-                  <div key={step.heading} className="relative flex items-stretch gap-4 sm:gap-7">
+                  <div key={step.heading} className="relative flex items-stretch gap-4 sm:gap-7 lg:flex-col lg:gap-5">
                     <div className="relative z-10 flex h-[54px] w-[54px] shrink-0 items-center justify-center self-center rounded-[10px] bg-gradient-to-br from-[#ff7a3d] to-[#ff4c00] text-lg font-extrabold text-white shadow-[0_8px_16px_rgba(255,76,0,0.28)] sm:h-[70px] sm:w-[70px] sm:rounded-[14px] sm:text-xl">
                       {String(index + 1).padStart(2, "0")}
                     </div>
-                    <div className="flex min-h-[110px] flex-1 items-center justify-between gap-4 rounded-[10px] border border-[#f6c9a8] bg-[#fbe4da] px-5 py-5 shadow-[0_4px_14px_rgba(255,108,42,0.08)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_12px_26px_rgba(255,76,0,0.14)] sm:min-h-[132px] sm:px-8">
+                    <div className="flex min-h-[110px] flex-1 items-center justify-between gap-4 rounded-[16px] border border-[#f2d4c4] bg-gradient-to-br from-[#fff9f6] to-[#fbe4da] px-5 py-5 shadow-[0_8px_24px_rgba(100,43,15,0.055)] transition-all duration-300 hover:-translate-y-1 hover:border-[#ffb893] hover:shadow-[0_16px_32px_rgba(255,76,0,0.12)] sm:min-h-[132px] sm:px-8 lg:min-h-[320px] lg:flex-col lg:items-start lg:justify-start lg:rounded-[22px] lg:px-6 lg:py-7">
                       <div>
                         <p className="text-[0.68rem] font-bold uppercase tracking-wide text-[#ff4c00] sm:text-[0.72rem]">
                           Step {index + 1} &middot; {step.tag}
@@ -509,7 +512,7 @@ export default function HowItWorks() {
                           {step.description}
                         </p>
                       </div>
-                      <div className="hidden h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white shadow-[0_6px_14px_rgba(255,76,0,0.15)] sm:flex">
+                      <div className="hidden h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white shadow-[0_6px_14px_rgba(255,76,0,0.15)] sm:flex lg:mt-auto">
                         <Icon className="h-8 w-8 text-[#ff4c00]" strokeWidth={2} />
                       </div>
                     </div>
@@ -520,23 +523,25 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="bg-white px-4 py-10 text-center sm:px-5 md:px-8 md:py-[78px]">
-          <h2 className="text-[1.85rem] font-extrabold leading-tight text-[#111827] sm:text-[2.15rem] md:text-[3rem]">
-            See Your Entire Job Search Automated
-          </h2>
-          <p className="mx-auto mt-4 max-w-[330px] text-[0.86rem] font-semibold leading-[1.4] text-[#596273] sm:max-w-[540px] sm:text-[1rem]">
-            Watch how FlashFire finds jobs, customizes applications, submits them automatically,
-            and tracks every opportunity.
-          </p>
-          <button
-            onClick={() => handleTalkToExpertClick("demo_cta")}
-            className="mt-5 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[8px] bg-[#ff4c00] px-6 text-sm font-extrabold text-white shadow-[0_12px_20px_rgba(255,76,0,0.22)] transition hover:bg-[#e84400] focus:outline-none focus:ring-2 focus:ring-[#ff4c00] focus:ring-offset-2 sm:mt-7 sm:min-h-[54px] sm:gap-3 sm:rounded-[9px] sm:px-8 sm:text-base sm:shadow-[0_14px_24px_rgba(255,76,0,0.24)]"
-          >
-            Talk to an Expert
-            <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5" />
-          </button>
-          <div className="mx-auto mt-8 max-w-[1135px] rounded-[16px] bg-[#ff5018] px-3 py-3 shadow-[0_24px_60px_rgba(255,76,0,0.22)] sm:px-6 sm:py-6 md:mt-10 md:px-[54px] md:py-[48px]">
-            <div className="overflow-hidden rounded-[10px] bg-white shadow-[0_10px_30px_rgba(0,0,0,0.18)]">
+        <section className="grid items-center gap-10 bg-[#fffaf7] px-5 py-16 sm:px-8 md:px-12 md:py-24 lg:grid-cols-[0.72fr_1.28fr] lg:gap-14 lg:px-[8vw]">
+          <div className="mx-auto max-w-[520px] text-center lg:text-left">
+            <h2 className="text-[2rem] font-extrabold leading-[1.05] tracking-[-0.04em] text-[#111827] sm:text-[2.5rem] md:text-[3.4rem]">
+              See Your Entire Job Search Automated
+            </h2>
+            <p className="mx-auto mt-4 max-w-[440px] text-[0.9rem] font-semibold leading-[1.6] text-[#596273] sm:text-[1rem] lg:mx-0">
+              Watch how FlashFire finds jobs, customizes applications, submits them automatically,
+              and tracks every opportunity.
+            </p>
+            <button
+              onClick={() => handleTalkToExpertClick("demo_cta")}
+              className="mt-6 inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-7 text-sm font-extrabold text-white shadow-[0_12px_20px_rgba(255,76,0,0.22)] transition hover:bg-[#e84400] focus:outline-none focus:ring-2 focus:ring-[#ff4c00] focus:ring-offset-2 sm:min-h-[54px] sm:gap-3 sm:px-8 sm:text-base"
+            >
+              Talk to an Expert
+              <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5" />
+            </button>
+          </div>
+          <div className="relative mx-auto w-full max-w-[1135px] rounded-[28px] bg-[#fbe4da] p-3 shadow-[0_28px_70px_rgba(100,43,15,0.12)] sm:p-5 lg:rotate-[1deg]">
+            <div className="overflow-hidden rounded-[17px] bg-white shadow-[0_12px_34px_rgba(0,0,0,0.18)] ring-1 ring-white/70">
               <video
                 className="block aspect-video w-full object-cover"
                 controls
@@ -552,27 +557,23 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-14 md:px-8 md:py-[120px]">
-          <h2 className="mx-auto max-w-[500px] text-center text-[2rem] font-extrabold leading-[1.12] text-[#111827] sm:max-w-none sm:text-[2.45rem] md:text-[3.45rem]">
+        <section className="bg-[#fff3f1] px-5 py-16 md:px-8 md:py-24">
+          <h2 className="mx-auto max-w-[760px] text-left text-[2.15rem] font-extrabold leading-[1.05] tracking-[-0.04em] text-[#111827] sm:text-[2.7rem] md:text-[3.6rem]">
             Everything You Need to Land More Interviews
           </h2>
 
-          <div className="mx-auto mt-8 max-w-[1052px] overflow-hidden rounded-[14px] border border-[#e5dcd6] bg-white shadow-[0_16px_40px_rgba(17,24,39,0.06)] sm:mt-14">
-            <div className="grid sm:grid-cols-3">
-              {differentiators.map((item, index) => {
+          <div className="mx-auto mt-10 max-w-[1200px] sm:mt-14">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {differentiators.map((item) => {
                 const Icon = item.icon;
-                const isLastCol = (index + 1) % 3 === 0;
-                const isLastRow = index >= differentiators.length - 3;
 
                 return (
                   <div
                     key={item.title}
-                    className={`border-b border-[#e5dcd6] px-6 py-7 transition-colors duration-300 hover:bg-[#fff8f5] sm:px-8 sm:py-9 ${
-                      !isLastCol ? "sm:border-r" : ""
-                    } ${isLastRow ? "sm:border-b-0" : ""}`}
+                    className="group min-h-[230px] rounded-[20px] border border-[#f0d9cc] bg-white px-6 py-7 shadow-[0_8px_24px_rgba(100,43,15,0.045)] transition-all duration-300 hover:-translate-y-1 hover:border-[#ffb893] hover:shadow-[0_18px_36px_rgba(255,76,0,0.12)] sm:px-8 sm:py-9"
                   >
-                    <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#fff1e8]">
-                      <Icon className="h-6 w-6 text-[#ff4c00]" strokeWidth={2} />
+                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#fff1e8] transition-colors group-hover:bg-[#ff4c00]">
+                      <Icon className="h-6 w-6 text-[#ff4c00] transition-colors group-hover:text-white" strokeWidth={2} />
                     </div>
                     <p className="mt-4 text-[0.85rem] font-extrabold text-[#ff4c00]">{item.num}</p>
                     <p className="mt-1 text-[1rem] font-extrabold leading-[1.25] text-[#1f2a44] sm:text-[1.1rem]">
@@ -598,7 +599,7 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="relative overflow-hidden bg-[#fffaf7] px-5 py-14 md:px-8 md:py-[100px]">
+        <section className="relative overflow-hidden bg-[#fff6f1] px-5 py-16 md:px-8 md:py-24">
           <div
             className="pointer-events-none absolute -top-16 left-[-60px] h-[300px] w-[300px] rounded-full bg-[#ffd9b8]/40 blur-[100px]"
             aria-hidden="true"
@@ -751,7 +752,7 @@ export default function HowItWorks() {
               </div>
             </div>
 
-            <div className="w-full space-y-[10px]">
+          <div className="grid w-full gap-3 sm:grid-cols-2">
               {personas.map((persona, index) => {
                 const isActive = activePersona === index;
 
@@ -759,7 +760,7 @@ export default function HowItWorks() {
                   <button
                     key={persona.num}
                     type="button"
-                    className={`flex min-h-[59px] w-full items-center gap-4 rounded-[8px] border px-4 py-3 text-left transition-all duration-200 ${
+                    className={`flex min-h-[92px] w-full items-start gap-3 rounded-[18px] border px-4 py-4 text-left transition-all duration-200 ${
                       isActive
                         ? "border-[#ff4c00] bg-[#fff3ee] shadow-[0_8px_20px_rgba(255,76,0,0.12)]"
                         : "border-[#e5dcd6] bg-white hover:border-[#ffcdbd] hover:shadow-[0_4px_12px_rgba(0,0,0,0.05)]"
@@ -791,7 +792,7 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="bg-white px-5 py-14 md:px-8 md:py-[90px]">
+        <section className="bg-[#fffaf7] px-5 py-16 md:px-8 md:py-24">
           <h2 className="mx-auto max-w-[600px] text-center text-[2rem] font-extrabold leading-[1.1] text-[#111827] sm:text-[2.4rem] md:text-[3rem]">
             Applying on Your Own vs FlashFire
           </h2>
@@ -805,7 +806,7 @@ export default function HowItWorks() {
                 FlashFire
               </div>
             </div>
-            <div className="space-y-2.5 sm:space-y-3">
+            <div className="space-y-2.5 rounded-[24px] border border-[#f0d9cc] bg-white p-3 shadow-[0_16px_40px_rgba(100,43,15,0.07)] sm:space-y-3 sm:p-5">
               {comparisonRows.map((row) => (
                 <div
                   key={row.alone}
@@ -828,13 +829,13 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="bg-[#fff3f1] px-4 py-14 sm:px-5 md:py-[90px]">
+        <section className="relative overflow-hidden bg-[#ff4c00] px-4 py-16 text-white sm:px-5 md:py-24">
           <div className="mx-auto max-w-[1100px]">
             <div className="text-center">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#ffcdad] bg-white px-4 py-1.5 text-[10px] font-bold uppercase tracking-wide text-[#ff4c00] shadow-[0_4px_12px_rgba(255,76,0,0.08)] sm:text-[11px]">
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-[10px] font-bold uppercase tracking-wide text-white sm:text-[11px]">
                 Real Results
               </span>
-              <h2 className="mt-4 text-[2rem] font-extrabold leading-[1.1] text-[#111827] sm:text-[2.4rem] md:text-[3rem]">
+              <h2 className="mt-4 text-[2rem] font-extrabold leading-[1.08] tracking-[-0.04em] text-white sm:text-[2.4rem] md:text-[3.2rem]">
                 Helping Job Seekers Get More Interviews
               </h2>
             </div>
@@ -847,7 +848,7 @@ export default function HowItWorks() {
                 return (
                   <div
                     key={stat.label}
-                    className="group relative flex flex-col overflow-hidden rounded-[16px] border border-[#e5dcd6] bg-white p-6 shadow-[0_10px_26px_rgba(17,24,39,0.05)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#ffcdad] hover:shadow-[0_18px_36px_rgba(255,76,0,0.14)]"
+                    className="group relative flex flex-col overflow-hidden rounded-[22px] border border-white/60 bg-[#fffaf7] p-6 text-[#111827] shadow-[0_14px_30px_rgba(105,34,0,0.16)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_22px_42px_rgba(105,34,0,0.24)]"
                   >
                     <div className="flex items-center justify-between">
                       <div className="flex h-11 w-11 items-center justify-center rounded-[10px] bg-[#fff1e8] transition-colors duration-300 group-hover:bg-[#ff4c00]">
@@ -858,7 +859,7 @@ export default function HowItWorks() {
                       </p>
                     </div>
 
-                    <div className="mt-6 text-[2.1rem] font-extrabold leading-none text-[#111827] sm:text-[2.3rem]">
+                    <div className="mt-6 text-[2.1rem] font-extrabold leading-none tracking-[-0.04em] text-[#ff4c00] sm:text-[2.5rem]">
                       {stat.value}
                     </div>
                     <div className="mt-2 text-[13px] font-semibold leading-4 text-[#737987]">
@@ -891,7 +892,7 @@ export default function HowItWorks() {
           ctaLabel="Start Your Job Search"
         />
 
-        <section id="faq" className={`${styles.faqSection} !bg-[#fdeee6]`}>
+        <section id="faq" className={`${styles.faqSection} !bg-[#fff6f1]`}>
           <div className="mx-auto max-w-[820px] text-center">
             <h2 className="text-[1.65rem] font-extrabold leading-[1.15] text-[#111827] sm:text-[2.2rem] md:text-[2.7rem]">
               FAQs About Our <span className="text-[#ff4c00]">AI Job Application</span>
@@ -903,14 +904,14 @@ export default function HowItWorks() {
             </p>
           </div>
 
-          <div className={`${styles.faqContainer} mt-9 sm:mt-12`}>
+          <div className={`${styles.faqContainer} !mt-9 !max-w-[1120px] !overflow-visible !border-0 !bg-transparent !shadow-none sm:!mt-12 lg:!grid lg:!grid-cols-2 lg:!gap-3`}>
             {faqs.map((faq, index) => {
               const isActive = activeFaq === index;
 
               return (
                 <div
                   key={faq.q}
-                  className={`${styles.faqItem} ${isActive ? styles.active : ""}`}
+                  className={`${styles.faqItem} !rounded-2xl !border !border-[#f0d9cc] !bg-white !shadow-[0_8px_22px_rgba(100,43,15,0.05)] ${isActive ? styles.active : ""}`}
                 >
                   <button
                     type="button"
@@ -934,24 +935,24 @@ export default function HowItWorks() {
           </div>
         </section>
 
-        <section className="bg-[#fff6f1] px-5 py-16 md:px-8 md:py-24">
-          <div className="relative mx-auto max-w-[900px] overflow-hidden rounded-[24px] bg-[#ff4c00] px-6 py-12 text-center shadow-[0_30px_70px_rgba(255,76,0,0.22)] md:px-14 md:py-16">
+        <section className="bg-[#ff4c00] px-5 py-16 md:px-8 md:py-24">
+          <div className="relative mx-auto max-w-[1100px] overflow-hidden rounded-[32px] bg-[#fff6f1] px-6 py-12 text-center shadow-[0_30px_70px_rgba(90,24,0,0.25)] md:px-14 md:py-16">
             <div
-              className="pointer-events-none absolute -right-10 -top-10 h-[220px] w-[220px] rounded-full border border-white/15"
+              className="pointer-events-none absolute -right-10 -top-10 h-[300px] w-[300px] rounded-full border border-[#ff4c00]/15"
               aria-hidden="true"
             />
             <div
-              className="pointer-events-none absolute -bottom-16 -left-10 h-[180px] w-[180px] rounded-full border border-white/10"
+              className="pointer-events-none absolute -bottom-16 -left-10 h-[220px] w-[220px] rounded-full border border-[#ff4c00]/15"
               aria-hidden="true"
             />
 
-            <span className="relative inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-[10px] font-bold uppercase tracking-wide text-white sm:text-[11px]">
+            <span className="relative inline-flex items-center gap-2 rounded-full bg-[#ff4c00] px-4 py-1.5 text-[10px] font-bold uppercase tracking-wide text-white sm:text-[11px]">
               Start Today
             </span>
-            <h2 className="relative mx-auto mt-5 max-w-[560px] text-[1.9rem] font-extrabold leading-[1.1] text-white md:text-[3rem]">
+            <h2 className="relative mx-auto mt-5 max-w-[700px] text-[2rem] font-extrabold leading-[1.05] tracking-[-0.04em] text-[#111827] md:text-[3.5rem]">
               Ready to Land More Interviews?
             </h2>
-            <p className="relative mx-auto mt-4 max-w-[500px] text-[0.92rem] font-medium leading-6 text-white/80 sm:text-base">
+            <p className="relative mx-auto mt-4 max-w-[560px] text-[0.92rem] font-medium leading-6 text-[#596273] sm:text-base">
               Optimize your resume, automate job applications, track every opportunity, and
               prepare for interviews, all from one platform.
             </p>
@@ -960,14 +961,14 @@ export default function HowItWorks() {
               <button
                 {...getButtonProps()}
                 onClick={() => handleGetStarted("final_cta")}
-                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-[8px] bg-white px-7 text-sm font-extrabold text-[#ff4c00] shadow-[0_14px_28px_rgba(0,0,0,0.18)] transition hover:bg-[#fff1e4] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-[#ff4c00] sm:min-h-[54px] sm:w-auto sm:px-8 sm:text-base"
+                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-full bg-[#ff4c00] px-7 text-sm font-extrabold text-white shadow-[0_14px_28px_rgba(255,76,0,0.2)] transition hover:bg-[#e84400] focus:outline-none focus:ring-2 focus:ring-[#ff4c00] focus:ring-offset-2 sm:min-h-[54px] sm:w-auto sm:px-8 sm:text-base"
               >
                 Get Started Free
                 <ArrowRight className="h-4 w-4 sm:h-5 sm:w-5" />
               </button>
               <button
                 onClick={() => handleTalkToExpertClick("final_cta")}
-                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-[8px] border border-white/40 bg-transparent px-7 text-sm font-extrabold text-white transition hover:bg-white/10 sm:min-h-[54px] sm:w-auto sm:px-8 sm:text-base"
+                className="inline-flex min-h-[50px] w-full items-center justify-center gap-2 rounded-full border border-[#ff4c00]/35 bg-transparent px-7 text-sm font-extrabold text-[#ff4c00] transition hover:bg-[#fff1e8] sm:min-h-[54px] sm:w-auto sm:px-8 sm:text-base"
               >
                 Talk to an Expert
               </button>
@@ -977,9 +978,9 @@ export default function HowItWorks() {
               {["No credit card required", "Free to start", "Quick onboarding"].map((item) => (
                 <span
                   key={item}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/85"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#596273]"
                 >
-                  <Check className="h-3.5 w-3.5 text-white" strokeWidth={3} />
+                  <Check className="h-3.5 w-3.5 text-[#ff4c00]" strokeWidth={3} />
                   {item}
                 </span>
               ))}
