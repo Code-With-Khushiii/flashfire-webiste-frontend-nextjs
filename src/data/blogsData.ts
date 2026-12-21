@@ -28,6 +28,586 @@ export type BlogPost = {
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const blogPosts: BlogPost[] = (([] as any[]).concat([
   {
+    id: 638,
+    slug: "negotiating-a-start-date",
+    title: "Negotiating a start date with the exact email to send",
+    metaTitle: "Negotiating a Start Date: Proven Scripts That Actually Work",
+    metaDescription: "Negotiating a start date works best before you sign. Ask once by email, name a date and one reason, and offer something back. Copy the template.",
+    excerpt: "Negotiating a start date works best after the written offer arrives and before you sign it. Ask once, by email, for one specific date, give one reason, and offer something back. The email below covers most requests for 1 to 3 extra weeks.",
+    date: "Dec 21, 2026",
+    lastUpdated: "Dec 21, 2026",
+    readTime: "13 min",
+    category: "Career Advice",
+    tags: ["Career Advice", "Salary Negotiation", "Job Offer", "Start Date"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/negotiating-a-start-date.webp",
+    categoryColor: "bg-blue-100 text-blue-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'>Subject: Start date for the [Role title] offer</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [Recruiter name],</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thank you again for the offer. I'm excited to join [Company] as [Role title], and I plan to sign as soon as we confirm a start date.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I need to give [Current employer] 2 weeks' notice and hand off [specific project or account], so I'd like to propose [Monday, Month Day] as my first day.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If an earlier date matters for the team, I'm glad to finish onboarding paperwork, the background check and any account setup before then.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Does [Monday, Month Day] work on your end?</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Best,<br>[Your name]</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to negotiate a start date line by line</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Every line in the start date email has a job. If you cut one, the recruiter usually has to write back and ask for it.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Subject line.</strong> Naming the role keeps the email in the right thread during a busy offer week.</li>
+<li><strong>"I plan to sign as soon as."</strong> This shows you are committed. It also keeps your signature as the last thing you give.</li>
+<li><strong>One reason, framed as logistics.</strong> Notice periods and handoffs are reasons a hiring manager has no grounds to argue with.</li>
+<li><strong>A specific date.</strong> "A few more weeks" makes the recruiter guess, and recruiters guess low.</li>
+<li><strong>Something offered back.</strong> Early paperwork costs you an hour and gets their onboarding started sooner.</li>
+<li><strong>The closing question.</strong> It invites a yes or a no, not a long reply.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Some things stay out of the email. Leave out apologies, a second or third reason, how long your vacation is, and "if at all possible." One reason sounds settled. Three reasons sound like a case you are trying to win.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>If the recruiter phones instead, say the date out loud and send the same email within the hour. Recruiters pass start dates to HR, and a date that exists only in a phone call tends to change on the way.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Negotiating a start date before you sign</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The best time to ask is the gap between the written offer and your signature. At that point the company has picked you, the paperwork is still open, and a new date is just one field in the offer letter.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Every step after that makes the ask harder. Once you sign, a new date means a revised letter. Once the background check is running and your laptop has shipped, it means rescheduling other people's work.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The ask can even start before the offer. When an interviewer asks when you can start, give them your constraint, not a date: "I'd give 2 weeks' notice, so about 3 weeks from a signed offer." That sets their expectation early and leaves the exact date for later. Telling them "right away" and asking for a month later is the version that hurts.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Sometimes you are holding one offer while another company runs its final round. In that case, ask only for the time the other process actually needs. A <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> that shows each company's stage and its last contact date tells you that number. Don't give "waiting on another offer" as the reason, because it changes how they treat the rest of your onboarding.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How much extra time to ask for</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A 1 to 2 week extension rarely needs more than one reason. Past 4 weeks, the reason has to be something the employer can plan around.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Situation</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Total gap to ask for</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Reason that holds</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What to offer back</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Standard job change</td><td class="p-3 border-b border-gray-200">2 to 3 weeks</td><td class="p-3 border-b border-gray-200">2 weeks' notice plus a handoff</td><td class="p-3 border-b border-gray-200">Paperwork and background check done early</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Break between jobs</td><td class="p-3 border-b border-gray-200">3 to 4 weeks</td><td class="p-3 border-b border-gray-200">Clean handoff plus a planned week off</td><td class="p-3 border-b border-gray-200">Start on a Monday that matches their onboarding</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Relocation</td><td class="p-3 border-b border-gray-200">4 to 6 weeks</td><td class="p-3 border-b border-gray-200">Lease end, move, school calendar</td><td class="p-3 border-b border-gray-200">Remote onboarding the week before</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Bonus or equity vest at current job</td><td class="p-3 border-b border-gray-200">Through the payout date</td><td class="p-3 border-b border-gray-200">Pay you would forfeit</td><td class="p-3 border-b border-gray-200">A sign-on bonus as the alternative</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Senior or leadership role</td><td class="p-3 border-b border-gray-200">4 to 8 weeks</td><td class="p-3 border-b border-gray-200">Longer notice and succession planning</td><td class="p-3 border-b border-gray-200">Calls with the team before day 1</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to negotiate a later start date by situation</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>To use one of these, replace the middle paragraph of the main email with the matching version below and keep everything else as it is. Each version names a date and gives the recruiter a choice to bring back to the hiring manager.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Waiting on a bonus or equity vest</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A bonus payout or vest date is the strongest reason for a later start date, because it has a dollar figure attached.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>My annual bonus at [Current employer] pays out on [Payout date], and I need to be employed on that date to receive it. I'd like to set my first day as [Proposed date]. If [Original date] matters for the team, I'm open to discussing a sign-on bonus that covers the [Amount] I would forfeit.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Now the recruiter has 2 options to take to the hiring manager instead of 1. Use exact numbers. A vague "upcoming bonus" sounds like a negotiating tactic.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Relocating for the role</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>When you're moving cities, tie the date to a fixed event like a lease end or a school term, not to how long a move feels like it will take.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I'm relocating from [Current city] to [New city], and my lease ends on [Date]. I'd like to start on [Proposed date]. I can complete remote onboarding the week before, including system access, benefits enrollment and any required training.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Send this before the relocation package is finalized, because some packages time temporary housing to your first day.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Honoring a trip you booked before applying</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>With a booked trip, give the employer the choice of dates instead of asking them for a favor.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I have a trip booked for [Dates] that was planned before I applied. I can start on [Date after trip], or I can start on [Original date] and take those days unpaid. Which works better for the team?</p>
+<p style='margin-bottom:12px; line-height:1.7;'>New hires often have no paid time off yet, so the unpaid option matters. Many managers would rather have you in orientation for 2 weeks before the trip than wait a month for you.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Matching your work authorization date</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>On OPT or an H-1B transfer, your start date comes from a document. Write it as a fixed fact, not a preference.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>My work authorization allows me to begin on [Date on EAD or petition start date]. Could we set my first day as [That date or later] so my I-9 and onboarding line up?</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The next section explains how those dates are set.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Holding your date when they want you sooner</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can push back when they want an earlier date. The way you treat your current employer tells the new one how you'll treat them.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>I understand [Original date] is tight for the team. I can't shorten my notice to [Current employer] without leaving [Handoff] unfinished, and I'd rather not start that way with you. I can start on [Proposed date] and join [Kickoff or planning meeting] remotely before then.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Start dates on OPT and H-1B transfers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>For F-1 students on OPT, the earliest possible start date is set by the work permit, not by the employer. The Department of Homeland Security's Study in the States guidance says you can begin OPT only after USCIS approves your Form I-765, you have the card in hand, and the <a href="https://studyinthestates.dhs.gov/students/work/applying-for-practical-training" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">EAD start date</a> has arrived. If the card hasn't come yet, propose a date that depends on it, and tell the recruiter early so HR can plan your I-9.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Once you have a date, ask your Designated School Official (DSO) how the time between your EAD start date and your first day counts toward your OPT unemployment limit. The same DHS guidance also requires you to report your new employer to your DSO or through the SEVP Portal.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>For H-1B workers changing employers, the employer's filing sets the date. USCIS <a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">H-1B portability rules</a> let you start with the new employer once it properly files a non-frivolous Form I-129, or on the start date requested in that petition, whichever is later. So a later start date has to match what the employer's immigration counsel puts on the petition. Settle it with them before they file, not after.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>These are general procedural rules, not legal advice. Grace periods, cap-gap situations and status histories differ from person to person, so confirm your own dates with your DSO or an immigration attorney before you resign.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Negotiating salary and start date in the same conversation</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Ask about salary and the start date in the same reply, with salary first. If you split them into 2 rounds, a simple scheduling request turns into a second negotiation, and recruiters start keeping count.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A 1 to 2 week extension costs the employer almost nothing, so it rarely weakens a salary counter. A 6 week request alongside a counteroffer is different. Decide which one matters more and say so: "The base salary is my priority. On timing, I'm flexible between [Date A] and [Date B]."</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Before you decide which ask to make, put a number on the offer. FlashFire's <a href="https://www.flashfirejobs.com/offer-and-salary" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">offer and salary analysis</a> compares an offer against market benchmarks and breaks out total compensation. That tells you whether the bigger gain is in the pay or in the extra time.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The money and benefits riding on your start date</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Your start date and your last day at your current job together decide when your pay, bonus, equity and health coverage begin and end. Check 4 dates before you propose one:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Bonus payout.</strong> Many plans require you to be employed on the payout date, not just through the bonus year.</li>
+<li><strong>Equity vest.</strong> Unvested RSUs usually stop vesting on your last day. Check your grant agreement for the next vest date.</li>
+<li><strong>PTO payout.</strong> Whether unused vacation is paid out depends on state law and your employer's written policy.</li>
+<li><strong>New health coverage.</strong> Some employers cover you from day 1. Others start on the first of the following month.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If there is a gap in coverage between jobs, you can usually fill it. Under Department of Labor rules, you get a <a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">60-day COBRA election window</a> that starts when your job-based coverage ends or when you receive the election notice, whichever is later. COBRA generally applies to employers with 20 or more employees. The premium can be the full cost of the plan plus a 2% administration fee, so price a 3 week gap before you treat it as free.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Picking your last day can also save money. If your current plan covers you through the end of the month, a last day on the 30th rather than the 2nd can close the gap without COBRA.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">What to do when the employer says no to a later start date</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Before you counter, find out what is behind the date. Fixed start dates usually come from an onboarding cohort, a training class or a project kickoff. Each of those points to a different compromise.</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li><strong>Cohort or training class.</strong> Ask for the date of the next cohort. That is often the real alternative.</li>
+<li><strong>Project kickoff.</strong> Offer to join the kickoff remotely and start full time later.</li>
+<li><strong>No clear driver.</strong> Propose a date halfway between theirs and yours, once.</li>
+<li><strong>Firm date, good offer.</strong> Start on time and ask to take the days you need, unpaid.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Shortening your notice is the last option, not the first. Most US jobs are at-will, which makes 2 weeks' notice a professional norm rather than a legal requirement. An employment contract, though, can set a longer notice period. Leaving early can also cost you a PTO payout or a rehire-eligible status your current employer ties to proper notice.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Never agree to a date you can't meet. Asking for a new date once, politely, before you sign is normal. Asking for a third change after you've signed is how offers get pulled.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Confirm the start date in writing</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A start date is final only when it appears in the revised offer letter or a written confirmation from HR. Do these steps in this order:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Get the agreed date in writing from the recruiter or HR.</li>
+<li>Sign the offer showing that date.</li>
+<li>Check which contingencies are still open, such as the background check, references and I-9 documents.</li>
+<li>Resign so that your notice period ends before the new start date.</li>
+<li>Confirm that the onboarding portal, often Workday or a similar HR system, shows the same date.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Step 3 is the one people skip. Many offers depend on a background check that takes days to clear. If you resign before it clears and something stalls, you have no current job and no confirmed new one.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can a company rescind a job offer if I ask for a later start date?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A company can legally withdraw an offer in most at-will states, but a single polite request for a later start date rarely causes it. Offers usually get pulled for other reasons: repeated changes after signing, a date months away for a role that needs someone now, or a request with no reason given. One ask, one reason and one specific date keeps the risk low.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is negotiating a start date after accepting the offer too late?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Negotiating a start date after accepting is possible, but it costs more goodwill than asking before you sign. Email the recruiter as soon as the conflict appears, explain the new constraint in one sentence, and propose a specific date. Don't call it a negotiation. Present it as a scheduling update with a solution, and offer to keep any onboarding tasks on the original timeline.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How much notice do I have to give my current job in the US?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Most US employees in at-will jobs have no legal minimum notice period, and 2 weeks is the professional norm. An employment contract, a union agreement or a senior role can set a longer requirement. Read your offer letter or handbook from when you were hired, because some employers make PTO payout or rehire eligibility depend on giving full notice.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I get paid for the time off between jobs?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Time off between jobs is usually unpaid by both employers. Your old employer pays through your last day, plus any accrued vacation if your state or company policy requires a payout. Your new employer pays from your first day. Some offers cover a gap through a sign-on bonus, which is why a bonus payout date at your current job makes a strong negotiating reason.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How long should I wait for a reply after asking to change my start date?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Wait 2 business days for a reply to a start date request before following up. Recruiters often need the hiring manager's approval, and managers aren't always quick to answer offer emails. When you follow up, reply in the same thread, repeat the proposed date, and ask whether they need anything else from you to finalize the offer letter.</p>`,
+  },
+  {
+    id: 637,
+    slug: "job-interview-take-home-assignment-example",
+    title: "Job interview take home assignment example and model answer",
+    metaTitle: "Job Interview Take Home Assignment Example Nobody Shows You",
+    metaDescription: "A job interview take home assignment example with the full prompt, a model README and what Stripe, Databricks and Datadog ask. Get the template.",
+    excerpt: "A strong job interview take home assignment example is a 3-hour backend task: build a payment retry service, then submit it with a one-page README that lists your assumptions, trade-offs, test commands and what you would build next. The README matters as much as the code, because it becomes the script for your 45-minute walkthrough call.",
+    date: "Dec 21, 2026",
+    lastUpdated: "Dec 21, 2026",
+    readTime: "12 min",
+    category: "Interview Tips",
+    tags: ["Interview Tips", "Take Home Assignment", "Interview Preparation", "Technical Interview"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/job-interview-take-home-assignment-example.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<p style='margin-bottom:12px; line-height:1.7;'><strong>Take-home exercise: payment retry service</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'>Time box: 3 hours. Use any language. We will review your submission with you in a 45-minute call.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Card charges sometimes fail with transient errors. Build a small HTTP service that records a failed charge, decides whether to retry it, schedules retries with backoff and reports the status of each charge.</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>POST /charges/{id}/failures accepts a failure event with an error code.</li>
+<li>Retry only the error codes marked retryable in the attached config file. Never retry card_declined or fraudulent.</li>
+<li>Allow at most 4 attempts per charge, with exponential backoff starting at 1 minute.</li>
+<li>GET /charges/{id} returns every attempt, the next retry time and the final status.</li>
+<li>Include tests and a README.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Requirements 2 and 3 each hide a trap. If your service retries a hard decline, it fails requirement 2 outright. And "4 attempts" either includes the original charge or it doesn't, and that choice decides how many retries your scheduler books.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>README: payment retry service</strong></p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Time spent:</strong> [2 hours 50 minutes], timed with [a stopwatch app]. I stopped at the time box.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Run it:</strong> make run starts the service on port 8080. make test runs [23] tests in under [2] seconds.</p>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Decisions on unclear requirements</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>"4 attempts" includes the original charge, so the service schedules at most 3 retries.</li>
+<li>Failure events can arrive twice, so the failures endpoint is idempotent on event_id.</li>
+<li>Unknown error codes are treated as non-retryable. A missed retry costs less than a retried fraud block.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>Trade-offs</strong></p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>In-memory store instead of Postgres. Saved about 40 minutes, loses scheduled retries on restart.</li>
+<li>Backoff without jitter. Easier to test, but 5,000 charges failing in the same minute would all retry in the same minute.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>What I would build next, in order</strong></p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>A persisted job queue so retries survive a restart.</li>
+<li>Full jitter on the backoff.</li>
+<li>A retry success rate metric per error code.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'><strong>AI use:</strong> [I used GitHub Copilot for test boilerplate. The retry logic and edge-case tests are my own.]</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Why each section of the README earns points</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Each README section answers a question the reviewer would otherwise spend call time on. Skip a section and you spend the first 10 minutes of your walkthrough defending something you could have settled in writing.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Time spent</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Give your time spent as a real number. It protects you. If you went over, say by how much and why, for example "3 hours 40 minutes, 30 of them on a Docker networking issue." Reviewers weigh your scope against your hours, and an honest overrun reads better than a suspiciously complete 3-hour build.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Decisions on unclear requirements</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Take-home prompts leave gaps, and writing down your call on each gap turns ambiguity into evidence of judgment. Only list the decisions that changed the code. Three lines is plenty.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Trade-offs</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A good trade-off line names what you chose, what it cost and when it would break. "In-memory store, loses state on restart" shows you know the production answer and chose speed to fit the time box. Without that line, the same choice looks like you didn't know better.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What you would build next</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>An ordered list of next steps is how you get credit for work you didn't do. The order matters too. Putting persistence above jitter shows you know which failure would hurt a merchant first, and it hands the interviewer a follow-up you have already thought through.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">AI use</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>One honest sentence about AI tools settles a question that would otherwise hang over the whole review. Name the tool and the part it touched. If the prompt bans AI tools, delete the line and don't use them.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Job interview take home assignment examples by role</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The task changes by role, but the pattern holds: every strong submission pairs the work with a short written explanation of the choices behind it.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Role</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Typical prompt</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Time box worth accepting (hours)</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What reviewers check first</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Backend engineer</td><td class="p-3 border-b border-gray-200">Small API or service with tests</td><td class="p-3 border-b border-gray-200">2 to 4</td><td class="p-3 border-b border-gray-200">Tests that cover failure paths</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Frontend engineer</td><td class="p-3 border-b border-gray-200">One screen built against a mock API</td><td class="p-3 border-b border-gray-200">2 to 4</td><td class="p-3 border-b border-gray-200">Loading, empty and error states</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Data analyst</td><td class="p-3 border-b border-gray-200">3 to 5 business questions from a CSV or SQL dump</td><td class="p-3 border-b border-gray-200">2 to 3</td><td class="p-3 border-b border-gray-200">The query logic and the one chart that answers the question</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Data scientist</td><td class="p-3 border-b border-gray-200">Model or experiment readout from a dataset</td><td class="p-3 border-b border-gray-200">4 to 6</td><td class="p-3 border-b border-gray-200">Problem framing and the metric chosen</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Product manager</td><td class="p-3 border-b border-gray-200">1 to 2 page recommendation from a brief and data</td><td class="p-3 border-b border-gray-200">2 to 3</td><td class="p-3 border-b border-gray-200">A clear decision and what you cut</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Product designer</td><td class="p-3 border-b border-gray-200">Redesign of one flow in Figma, with rationale</td><td class="p-3 border-b border-gray-200">2 to 4</td><td class="p-3 border-b border-gray-200">Rationale tied to a user problem</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Solutions architect</td><td class="p-3 border-b border-gray-200">Small integration plus a customer-facing demo</td><td class="p-3 border-b border-gray-200">3 to 6</td><td class="p-3 border-b border-gray-200">Whether a customer could follow it</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>If you're not applying for a senior role and the time box runs past 6 hours, that's a scope problem. Raise it with the recruiter before you start, not after.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Stripe interview take home assignment</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Stripe take-homes that candidates report look like payments work, not puzzles. In a <a href="https://www.interviewquery.com/guides/stripe-software-engineer/experiences/341" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">March 2026 candidate report</a> on Interview Query, a backend engineer candidate described a Stripe take-home to build a payment retry service. It was followed by coding rounds on a simplified JSON parser and a multi-rule rate limiter, then a system design round on webhook delivery with an at-least-once guarantee.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>When a Stripe take-home asks you to integrate a Stripe API such as Payment Intents or Elements, keep a friction log while you build. A friction log is a written record of every point where a product slowed you down, in the order it happened. Stripe engineers describe the <a href="https://dev.to/stripe/how-we-use-friction-logs-to-improve-products-at-stripe-i6p" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">friction log format</a> as starting with context: who you are as a user, how familiar you are with the feature and what you set out to build. A running stream-of-consciousness log follows.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use Stripe test mode for every path the prompt names. Test card 4242 4242 4242 4242 succeeds and 4000 0000 0000 0002 returns a generic decline, so your decline path gets a real test instead of a mock.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Databricks take home assignment</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The coding assignment is step 4 of 8 in Databricks' published process for Solutions Architect candidates. The April 2025 <a href="https://www.databricks.com/sites/default/files/2025-04/field-engineering-careers-site-interview-prep-april-2025-002.pdf" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Solutions Architect interview guide</a> lists the steps as recruiter screen, hiring manager interview, technical screen, coding assignment, a panel of 2 to 3 interviews, a 1-hour presentation, references and offer. It says the assignment covers problem-solving, feature implementation and DataFrame operations in Python or Scala, and it gives no time limit.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The presentation step should change how you build the Databricks assignment. In that 1-hour session you act as a Solutions Architect with a hypothetical customer, ask discovery questions and pitch a Databricks solution. If you put a markdown cell above each transformation stating the business question it answers, your notebook doubles as your demo script.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Rules for the Databricks coding assignment:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Practice in Databricks Free Edition so the notebook UI isn't new on the day.</li>
+<li>Use built-in DataFrame functions over Python UDFs, and say why in a markdown cell.</li>
+<li>Never call collect() on a full dataset. Show a limit() or a write instead.</li>
+<li>Build on a personal laptop, never on your current employer's machine or with its code.</li>
+</ul>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Datadog take home assignment</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Get the scope from your recruiter before you write any code. Datadog's <a href="https://careers.datadoghq.com/candidate-experience" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">candidate experience page</a> says whether you get a take-home project depends on the role, and that recruiters walk candidates who receive one through its expectations and scope. The page lists 6 stages: initial screen, face-to-face interview, take-home project, executive interview, selection and a post-interview survey.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Bring these questions to the Datadog scoping call:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>How many hours does the team expect, and should you report your time?</li>
+<li>Which language and runtime will the reviewer use to run it?</li>
+<li>Is a minimal UI expected, or is a command-line tool enough?</li>
+<li>Will the review happen live with an engineer?</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>Datadog sells monitoring and observability software, so a submission that handles bad input and reports its own health speaks the company's language. Log malformed lines instead of crashing, and show a count of processed and rejected records. Add 2 README sentences on how you would alert on the service in production.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Questions to ask before a take home assignment interview</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Clarifying questions sent early cost nothing. They settle 4 things that sink submissions: unclear deliverables, unknown time expectations, an unstated AI policy and a surprise live review. Put them all in one email.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [Recruiter name],</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thanks for sending the [Role title] take-home. Before I start, 4 quick questions:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Roughly how many hours should this take, and should I stop at that limit?</li>
+<li>What should the submission include: code only, or a README, slides or a short video?</li>
+<li>Are AI coding assistants allowed, and should I note where I used them?</li>
+<li>Will there be a live review, and who will be in it?</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>I plan to submit by [Day, date, time zone].</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Thanks,<br> [Your name]</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The last line commits you to a date you chose, which beats a deadline the company picks for you. Keep that date, the review call and the recruiter's answers in one place. FlashFire's <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> stores interview notes and recruiter contacts with each application, so take-homes running at 3 companies at once don't blur together.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">AI tools on an interview take home assignment</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Ask about the AI policy before you start, because rules differ by company and breaking a stated ban is the one mistake a strong submission can't recover from. Where AI tools are allowed, use them for boilerplate, test scaffolding and docs, and write the core logic yourself. You'll be asked to change that logic live, and code you didn't write is code you can't change quickly.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">The walkthrough call after you submit</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The walkthrough call is a second interview built on your own code. Expect 3 kinds of question: why you made a choice, what breaks at 100 times the load, and a live change to the requirements.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Prepare these before the call:</p>
+<ul style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>A 3-minute demo of the happy path and one failure path.</li>
+<li>One spoken sentence per README trade-off.</li>
+<li>A plan for the obvious extension, such as per-merchant retry limits.</li>
+<li>2 weak spots in your own code, raised before the reviewer finds them.</li>
+</ul>
+<p style='margin-bottom:12px; line-height:1.7;'>If you name a weakness first, it counts as your finding instead of the reviewer's catch.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">When to push back on a take home assignment</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Every take-home costs hours you could spend on other applications, so price it before you accept. Six hours at each of 4 companies is 24 hours, or 3 full working days, with no guarantee of feedback at any of them. Each take-home is a better bet when the role actually fits, which is what <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> filters for before you apply.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Push back when the time box runs past 6 hours, when the task looks like unpaid work on the company's own product, or when the take-home arrives before anyone has spoken to you. A short counter keeps the door open.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Hi [Name], I'm keen on the [Role title] role and want to give the exercise real attention. With [2] other processes running, I can commit [3] hours. Would a scoped version, or a live session on the same problem, work for the team?</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Frequently asked questions</h2>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Where can I find a job interview take home assignment example to practice with?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The best job interview take home assignment example to practice with is a small slice of your target company's product, built in 3 hours. For Stripe, build a webhook receiver. For Datadog, build a log parser that counts errors per minute. For Databricks, clean up a public dataset with DataFrames. The interview sections on Glassdoor and Blind list prompts by role, but check the dates.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Is it bad to submit a take home assignment early?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Submitting a take home assignment early is fine as long as the work meets every stated requirement and the README explains your choices. Speed doesn't hurt you. A thin submission sent fast does. If you finish a 5-day window in 1 day, review it once more the next morning, then send it with your time spent stated.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can a company use the work from my take home assignment?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Whether a company can use your take home assignment depends on what you agreed to, so read any terms in the prompt before you start. In the US, you generally own the copyright in work you create on your own time unless you sign it over. If the task mirrors a live feature, ask in writing how submissions are used. This is not legal advice.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What should I do if I hear nothing back after submitting a take home assignment?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>If you hear nothing after a take home assignment, send one short follow-up to the recruiter 5 business days after you submitted, asking for a status and a timeline. If a second note a week later gets no answer, mark the process closed and put the hours elsewhere. A company that goes silent at this stage has shown you how it values candidate time.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I put my take home assignment on GitHub after the interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Posting a take home assignment publicly on GitHub is safe only when the prompt allows it. Some companies ask candidates to keep prompts private, so check the instructions or ask the recruiter. When it's allowed, remove the company name and prompt text and keep your README. The repo then works as a portfolio piece you can offer in place of the next take-home.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Why do people on Reddit say to refuse take home assignment interviews?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Reddit complaints about take home assignment interviews come down to tasks that run far past the stated time, rejections with no feedback after hours of work, and prompts that look like unpaid product work. Those are problems with bad assignments, not with the format itself. A scoped, time-boxed take-home with a live review suits people who freeze in whiteboard interviews better than a timed puzzle does.</p>`,
+  },
+  {
+    id: 636,
+    slug: "salesforce-developer-interview-questions",
+    title: "Salesforce developer interview questions and model answers",
+    metaTitle: "Salesforce Developer Interview Questions: 40 Proven Answers",
+    metaDescription: "Salesforce developer interview questions with model answers on Apex, triggers, LWC and integration, plus 6 scenario rounds. Get the full question bank.",
+    excerpt: "Salesforce developer interview questions come from 9 areas: Apex basics, triggers, SOQL, asynchronous Apex, security, Lightning Web Components, integration, testing and Agentforce. Here are 34 questions from those areas, 6 scenario rounds you would code live and a 10-question quiz. Each one comes with the answer an interviewer wants to hear.",
+    date: "Dec 21, 2026",
+    lastUpdated: "Dec 21, 2026",
+    readTime: "26 min",
+    category: "Interview Tips",
+    tags: ["Interview Tips", "Salesforce", "Interview Questions", "Technical Interview"],
+    author: {
+      name: "Riya Sharma",
+      bio: "Job search coach and career writer with a passion for helping freshers break into top companies.",
+    },
+    image: "/images/blog/salesforce-developer-interview-questions.webp",
+    categoryColor: "bg-purple-100 text-purple-600",
+    content: `<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Salesforce developer interview questions on Apex fundamentals</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Apex fundamentals come first in most technical screens. A wrong answer here ends the round early. Interviewers use these questions to check whether you think in transactions and bulk records or in single-record logic.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When should you use an Apex trigger instead of a record-triggered flow?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Use a record-triggered flow for same-record field updates and simple related-record changes that an admin should be able to maintain. Use an Apex trigger when the logic needs complex collections, aggregate queries, careful error handling across hundreds of records, or tight performance on a high-volume object.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The interviewer is checking that you don't default to code. Before-save flows handle same-record updates without an extra DML statement. A developer who writes a trigger to set one field is adding maintenance cost.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between DML statements and Database methods?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A DML statement such as insert accounts is all or nothing. One bad record throws a DmlException and rolls back the whole statement. Database.insert(accounts, false) allows partial success and returns a list of Database.SaveResult objects that you loop through, checking isSuccess() and getErrors().</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use partial success for data loads and integrations where 1 bad row should not block 199 good ones. Mention Database.setSavepoint() and Database.rollback() for multi-step operations that must succeed together.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What are governor limits and why does Salesforce enforce them?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Governor limits are per-transaction caps that Salesforce enforces because every org runs on shared multitenant infrastructure. If one org's code ran away with CPU or database capacity, it would slow down other orgs on the same servers. Hitting a limit throws a System.LimitException, which no catch block can handle.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The asynchronous column below explains why moving heavy work into Queueable or Batch Apex fixes many limit errors.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Limit per transaction</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Synchronous</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Asynchronous</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">SOQL queries issued</td><td class="p-3 border-b border-gray-200">100</td><td class="p-3 border-b border-gray-200">200</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Records retrieved by SOQL</td><td class="p-3 border-b border-gray-200">50,000</td><td class="p-3 border-b border-gray-200">50,000</td></tr>
+<tr><td class="p-3 border-b border-gray-200">DML statements issued</td><td class="p-3 border-b border-gray-200">150</td><td class="p-3 border-b border-gray-200">150</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Records processed by DML</td><td class="p-3 border-b border-gray-200">10,000</td><td class="p-3 border-b border-gray-200">10,000</td></tr>
+<tr><td class="p-3 border-b border-gray-200">CPU time (ms)</td><td class="p-3 border-b border-gray-200">10,000</td><td class="p-3 border-b border-gray-200">60,000</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Heap size (MB)</td><td class="p-3 border-b border-gray-200">10</td><td class="p-3 border-b border-gray-200">25</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Jobs added with System.enqueueJob</td><td class="p-3 border-b border-gray-200">50</td><td class="p-3 border-b border-gray-200">1</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Salesforce's <a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Winter '27 limits reference</a> for API version 68.0 lists heap at 10 MB synchronous and 25 MB asynchronous. Those values were 6 MB and 12 MB in earlier releases. Interviewers who learned from older material still expect the old numbers, so give both and say which release changed them.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you use a Map to avoid nested loops in Apex?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Build a Map keyed by Id straight from a query by passing the SOQL result into the Map constructor. Then look up each related record in constant time inside a single loop. A List keeps order and allows duplicates. A Set holds unique values with no order and is the right container for collecting Ids before a query.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The probe is CPU time. A nested loop over 200 Contacts and 200 Accounts is 40,000 iterations, and a Map lookup turns that into 200.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Apex trigger questions and answers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Trigger questions are where Salesforce developer interviews separate people who have shipped production code from people who have only finished Trailhead modules. Expect at least one follow-up on every answer here.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the Salesforce order of execution?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The order of execution is the fixed sequence Salesforce runs every time a record is saved. The parts interviewers press on are the position of flows relative to triggers and the point where roll-up summaries fire. A condensed version:</p>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Salesforce loads the record and runs system validation on the new values.</li>
+<li>Record-triggered flows configured to run before save execute.</li>
+<li>Before triggers execute.</li>
+<li>System validation runs again, then custom validation rules, then duplicate rules.</li>
+<li>The record is saved to the database but not committed.</li>
+<li>After triggers execute.</li>
+<li>Assignment, auto-response and workflow rules run. A workflow field update fires before and after update triggers one more time.</li>
+<li>Escalation rules, processes and after-save record-triggered flows run.</li>
+<li>Entitlement rules run, and roll-up summary fields recalculate on the parent, which sends the parent through its own save cycle.</li>
+<li>The transaction commits, then post-commit work runs: emails send and async jobs start.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Step 9 is the one candidates forget. Updating a Contact can fire an Account trigger through a roll-up, and that is often where unexplained SOQL usage comes from.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Why must every Apex trigger be bulkified?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Salesforce passes records to a trigger in chunks of up to 200. A query or DML statement inside a loop over Trigger.new therefore runs up to 200 times. At 101 queries, the transaction fails with "Too many SOQL queries: 101".</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A bulkified trigger collects Ids into a Set, runs one query outside the loop, stores the results in a Map and performs one DML statement on a List at the end. Say that sequence out loud in the interview. It is the exact pattern panels listen for.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When do you use a before trigger and when an after trigger?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A before trigger changes fields on the record being saved without a DML statement, and it suits validation through addError(). An after trigger is for anything that needs the record's Id or touches other records, such as creating child records or enqueuing a callout.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The context variables follow from that. Trigger.newMap does not exist in before insert because the records have no Ids yet. Trigger.old does not exist on insert, and Trigger.new does not exist on delete. Records in Trigger.new are read-only in after triggers.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you stop an Apex trigger from running recursively?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Track the Ids you have already processed in a static Set and skip those Ids on re-entry. Don't use a single static Boolean flag.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>This is a known trap. A static Boolean breaks on any load over 200 records, because the second 200-record chunk runs in the same transaction, sees the flag already set to true and skips all of its records. A static Set of Ids blocks only true re-entry.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What does a trigger handler framework solve?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A trigger handler framework keeps 1 trigger per object and moves the logic into an Apex class with methods for each context, such as beforeInsert and afterUpdate. That gives you a predictable execution order and testable methods. It also gives you one place to add a bypass switch, usually driven by Custom Metadata or a Custom Permission so admins can turn logic off during data loads.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Name a framework you have used, or describe your own. Interviewers want to hear why one trigger per object matters: with several triggers on the same object, Salesforce does not guarantee which one runs first.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">SOQL and data model questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>SOQL questions test whether you can get data out of Salesforce without burning limits. Expect at least one question on relationship queries and one on performance.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between SOQL and SOSL?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>SOQL queries one object at a time, along with its related records, using precise filters. It returns lists of sObjects and works in triggers. SOSL runs a text search across several objects at once through the search index and returns a list of lists. Use it for a global search box where you don't know which object holds the match.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you write parent-to-child and child-to-parent SOQL queries?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>For child to parent, use dot notation on the relationship field, such as Account.Name from Contact, or Parent_Object__r.Field__c for custom lookups. For parent to child, use a subquery on the child relationship name. That name is usually the plural for standard objects, such as Contacts, and ends in __r for custom objects.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>A follow-up comes almost every time: each parent-child subquery counts toward query limits as well, so 5 subqueries in a loop add up fast.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What makes a SOQL query selective?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A selective query filters on an indexed field and narrows the result enough for the Lightning Platform query optimizer to use the index instead of a full scan. Standard indexes include Id, Name, OwnerId, CreatedDate, SystemModstamp, RecordTypeId, lookup and master-detail fields, and fields marked External ID or Unique.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Filters that defeat indexes include negative operators such as != and NOT IN, leading wildcards in LIKE, and comparisons against null. On an object with millions of records, a non-selective query in a trigger throws an error that never showed up in a sandbox with 500 rows.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What causes a mixed DML error and how do you fix it?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A mixed DML error happens when one transaction performs DML on a setup object, such as User, Group or PermissionSetAssignment, and on a non-setup object, such as Account. Salesforce blocks the combination because setup changes affect sharing calculations.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The fix in production code is to move one of the operations into a separate transaction through a future method or a Queueable. In test classes, wrap the setup DML in System.runAs().</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Asynchronous Apex questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Async questions check whether you pick the right tool or reach for @future out of habit. Most panels open with a comparison and then push into one tool.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between future, Queueable, Batch and Schedulable Apex?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Each tool trades simplicity for control. Queueable has replaced future methods in most new code.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Async tool</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Accepts sObject parameters</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Chaining</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Best fit</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Future method</td><td class="p-3 border-b border-gray-200">No, primitives only</td><td class="p-3 border-b border-gray-200">Cannot call another future method</td><td class="p-3 border-b border-gray-200">A quick fire-and-forget callout</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Queueable Apex</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">1 child job from a running job</td><td class="p-3 border-b border-gray-200">Callouts and work that needs a job Id</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Batch Apex</td><td class="p-3 border-b border-gray-200">Yes, through the query</td><td class="p-3 border-b border-gray-200">New batch from the finish method</td><td class="p-3 border-b border-gray-200">Millions of records in chunks</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Schedulable Apex</td><td class="p-3 border-b border-gray-200">Yes</td><td class="p-3 border-b border-gray-200">Launches Batch or Queueable jobs</td><td class="p-3 border-b border-gray-200">Work that runs on a cron schedule</td></tr>
+</tbody>
+</table>
+</div>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When would you choose Queueable Apex over a future method?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Choose Queueable when you need to pass sObjects or complex types, track the job through the Id that System.enqueueJob returns, chain a follow-up job, or attach a Finalizer that runs after success or failure. A future method takes only primitives and returns void. It also can't be called from another future method or from Batch Apex.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Mention Finalizers by name. Few candidates do, and a Finalizer is the clean answer to "how do you retry a failed callout job".</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How does Batch Apex work and what does Database.Stateful do?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A Batch Apex class implements Database.Batchable with 3 methods. Start returns a QueryLocator or an Iterable. Execute runs once per scope of records, 200 by default and up to 2,000. Finish runs once at the end. Each execute call gets a fresh set of governor limits.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Database.Stateful keeps instance variables across execute calls, for example a running count of failed records to email from finish. Static variables still reset between chunks. Stateful also increases heap usage, so keep the state small.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you make a callout from an Apex trigger?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can't make a synchronous callout from a trigger, because the database transaction is still open. Enqueue a Queueable that implements Database.AllowsCallouts, or call a method annotated @future(callout=true), from an after trigger.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The probe behind this question is the "You have uncommitted work pending" error, which fires when code performs DML and then attempts a callout in the same transaction. Moving the callout into async work fixes both problems.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Security questions for Salesforce developers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Security questions grew in weight once Salesforce added user-mode database operations. An answer that stops at "use with sharing" reads as dated.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between with sharing, without sharing and inherited sharing?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>These keywords control record-level access only. With sharing enforces the running user's sharing rules. Without sharing ignores them. Inherited sharing takes on the sharing mode of the calling class, and it runs with sharing when the class is the entry point.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The detail that wins the point: none of the 3 keywords enforce object permissions or field-level security. Apex runs in system mode for those unless you enforce them yourself. Leaving the keyword off makes behavior depend on the caller, which is why most teams declare it on every class.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you enforce CRUD and field-level security in Apex?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Add WITH USER_MODE to SOQL, or pass AccessLevel.USER_MODE to Database methods, so the query or DML respects the running user's object permissions, field-level security and sharing. Use Security.stripInaccessible() when you want to silently remove fields the user can't see instead of throwing an exception.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>WITH SECURITY_ENFORCED still works but checks only queried fields and throws on the first violation. Mention user mode first, because it is the current approach.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you prevent SOQL injection?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Use bind variables in static SOQL, such as WHERE Name = :searchTerm. In dynamic SOQL, use Database.queryWithBinds() with a map of bind values. If you have to concatenate a string into a query, run String.escapeSingleQuotes() on the input and allow-list any field or object names that come from the user.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Interviewers often hand you a dynamic query built from a URL parameter and ask what is wrong with it. Point to the concatenation before you discuss anything else.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Lightning Web Components questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>LWC questions decide most front-end-heavy Salesforce roles. Expect a mix of concept questions and "what would this component render" puzzles.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between Lightning Web Components and Aura?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Lightning Web Components are built on browser standards, namely custom elements, shadow DOM and modern JavaScript modules, so they run faster and need less framework code. Aura is Salesforce's older proprietary component framework. An Aura component can contain an LWC, but an LWC can't contain an Aura component, and that constraint drives migration order.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do Lightning Web Components communicate with each other?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A parent passes data down to a child through public properties marked with the @api decorator. A child sends data up by dispatching a CustomEvent that the parent listens for. Components with no parent-child relationship use Lightning Message Service, which also reaches Aura components and Visualforce pages on the same Lightning page.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Know the bubbles and composed flags on CustomEvent. Interviewers ask why an event never reached a grandparent, and the answer is usually composed set to false.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When do you use @wire and when do you call Apex imperatively?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Use @wire for reads that should update automatically when a reactive parameter, prefixed with $, changes. The Apex method must be annotated @AuraEnabled(cacheable=true), so it can't perform DML. Call Apex imperatively for DML, for actions a user triggers with a click, and when you need to control exactly when the call runs.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>After an imperative update, call refreshApex() on the wired result, or the cached data on screen stays stale. Lightning Data Service adapters such as getRecord avoid Apex entirely for single-record reads.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">When do you still need the track decorator in LWC?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Since the Spring '20 release, every field on an LWC class is reactive when you reassign it, so @track is unnecessary in most code. You still need @track to observe changes inside a plain object or array, such as setting one property on an object or pushing to an array without reassigning it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Most teams skip @track and reassign a new copy with the spread operator. Saying that shows you write current LWC rather than code copied from 2019 tutorials.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What are the LWC lifecycle hooks?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The constructor runs first and can't access child elements or public properties. connectedCallback fires when the component is inserted into the DOM, which makes it the usual place for initial data loads. renderedCallback fires after every render, so guard it with a flag to avoid loops. disconnectedCallback handles cleanup, and errorCallback catches errors thrown by child components.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Integration questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Integration questions grow in number as seniority rises. A mid-level candidate should be able to whiteboard one inbound and one outbound integration.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between REST and SOAP APIs in Salesforce?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>The REST API uses JSON over HTTP verbs and is lighter for web and mobile clients. You expose custom REST endpoints with @RestResource. The SOAP API is defined by a WSDL, either the strongly typed Enterprise WSDL or the generic Partner WSDL, and suits enterprise systems that generate client code from it.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Round the answer out with Bulk API 2.0 for large data loads and the Composite API for bundling several REST calls into one round trip.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What are Named Credentials and External Credentials?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A Named Credential stores an endpoint URL. It links to an External Credential, which holds the authentication protocol, such as OAuth 2.0, JWT or custom headers, with access granted through permission sets. Apex references the endpoint as callout:Credential_Name/path, so no secrets or URLs live in code.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>That split between the two arrived in the Winter '23 release. Describing only the older single-object Named Credential signals stale experience.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What is the difference between Platform Events and Change Data Capture?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Platform Events are custom event messages that you define and publish yourself, from Apex with EventBus.publish(), from flows or from external systems. Change Data Capture publishes change events automatically when records on selected objects are created, updated, deleted or undeleted, including which fields changed.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Use Platform Events for business signals, such as "order shipped". Use Change Data Capture to keep an external database in sync without writing triggers.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you test Apex callouts?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Apex tests can't make real HTTP callouts, so you implement the HttpCalloutMock interface and register it with Test.setMock() before calling the code under test. StaticResourceCalloutMock returns a canned response from a static resource. MultiStaticResourceCalloutMock maps several endpoints at once.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Test the failure path too: a 500 response, a timeout, malformed JSON. Panels notice when a candidate only mocks success.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Testing and deployment questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>These questions come up late in the loop and often decide between 2 close candidates. Production deployment rules are not negotiable, so get the numbers exact.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What does Salesforce require before deploying Apex to production?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Salesforce requires at least 75% code coverage across all Apex in the org, at least some coverage on every trigger, and every test passing. Coverage is a gate, not a goal. 75% coverage with no assertions proves only that the code ran without throwing.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you write a good Apex test class?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Create data in an @testSetup method instead of using SeeAllData=true. Wrap the code under test in Test.startTest() and Test.stopTest(), which gives the code a fresh set of limits and runs queued async jobs synchronously at stopTest. Assert outcomes with the Assert class, such as Assert.areEqual().</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Test with at least 200 records to prove bulk safety. Use System.runAs() to test as a user without access, and write at least one negative test per method.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you move changes from a sandbox to production?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Change sets work between connected orgs but can't delete metadata and leave no version history. The Salesforce CLI, using commands such as sf project deploy start, deploys from source control and supports scratch orgs and source tracking. DevOps Center is Salesforce's own pipeline tool and is backed by GitHub.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Name what your last team used and one thing that went wrong with it. A failed deployment story is worth more than a tool list.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Agentforce questions in Salesforce developer interviews</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Agentforce questions now appear in senior Salesforce developer interviews, even for roles that are not AI-focused. The developer's part is usually the actions an agent calls.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do you expose Apex logic to an Agentforce agent?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Write an Apex method annotated @InvocableMethod with a clear label and description. Give every input and output variable a description too, because the agent's reasoning uses those descriptions to decide when to call the action and what to pass. Then add the invocable Apex as an agent action alongside flow and prompt template actions.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">What guardrails do you put on an Apex action an agent calls?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Run the action's queries and DML in user mode so the agent can never see more than the user it serves. Accept a List of inputs so the method stays bulk-safe. Return plain error messages instead of throwing exceptions, and return only the fields the agent needs.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Interviewers are checking that you treat an agent as an untrusted caller. The same instinct that blocks SOQL injection applies here.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Salesforce developer scenario based questions</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Scenario rounds ask you to design or write code live, usually a trigger or an async job. Each skeleton below gives the order to talk through. The interviewer is scoring your edge cases as much as your syntax.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Roll up open Case counts to Account through a lookup</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Write one after trigger on Case for insert, update, delete and undelete.</li>
+<li>Collect AccountIds from Trigger.new and Trigger.old, so a Case moved between Accounts updates both.</li>
+<li>Run one aggregate query that counts open Cases grouped by AccountId for those Ids.</li>
+<li>Set the count to 0 for any Account the query did not return. This is the edge case most candidates miss.</li>
+<li>Update all Accounts in one DML statement.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Mention the alternatives: a record-triggered flow or a roll-up tool such as Declarative Lookup Rollup Summaries (DLRS). Explain why code wins at high volume.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Block duplicate Contacts by email during a 10,000-row load</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Use a before insert trigger and normalize each email with trim and lowercase.</li>
+<li>Catch duplicates inside the incoming chunk itself with a Set, because two rows in the same file never reach the database check.</li>
+<li>Query existing Contacts whose email is in that Set, in one query.</li>
+<li>Call addError() on each duplicate, so Data Loader reports the row and the other rows save.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Then raise the declarative option. Duplicate rules handle fuzzy matching, and a unique custom email field enforces exact matches at the database level with an index.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Sync an Account to an ERP when its status changes</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>In an after update trigger, compare each record against Trigger.oldMap and collect only the Accounts whose status changed.</li>
+<li>Enqueue one Queueable that implements Database.AllowsCallouts and pass it the Ids.</li>
+<li>Call the ERP through a Named Credential, never a hardcoded URL or token.</li>
+<li>Log every response to a custom object and use a Finalizer to retry or flag failures.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>At senior level, offer Change Data Capture with middleware such as MuleSoft as the decoupled design, and explain when its cost is worth it.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Fix a batch job failing with "Apex heap size too large"</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Query only the fields the job uses. Wide queries on long text fields fill the heap fastest.</li>
+<li>Lower the scope size from 200 to 50 and measure with Limits.getHeapSize().</li>
+<li>Remove large collections held in Database.Stateful variables and clear lists inside execute.</li>
+<li>Avoid deserializing large JSON payloads into untyped maps.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>The Winter '27 heap increase to 25 MB asynchronous buys room. It doesn't fix a job that holds the whole dataset in memory.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Show 50,000 records in an LWC table</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Never load all 50,000 rows. That alone hits the 50,000-row SOQL limit.</li>
+<li>Use lightning-datatable with enable-infinite-loading and fetch the next page in the onloadmore handler.</li>
+<li>Paginate with keyset logic, filtering for Id greater than the last Id loaded and ordering by Id with a LIMIT of 50. SOQL OFFSET caps at 2,000 rows, so OFFSET pagination breaks halfway through.</li>
+<li>Mark the Apex method cacheable and add server-side filters, so users rarely scroll that far.</li>
+</ol>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Diagnose "Too many SOQL queries: 101" after a data load</h3>
+<ol style='margin-left:20px; margin-bottom:12px; line-height:1.6;'>
+<li>Open a debug log at FINEST for Apex and find the repeating SOQL line.</li>
+<li>Check for queries inside loops in triggers, handlers and utility methods those handlers call.</li>
+<li>Check flows on the same object. A Get Records element inside a Loop element counts against the same 100-query limit.</li>
+<li>Check for recursion through workflow field updates or roll-up summaries re-firing triggers.</li>
+</ol>
+<p style='margin-bottom:12px; line-height:1.7;'>Fix the loop with the collect, query once, map, update pattern, then add a 200-record test that would have caught it.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Salesforce developer quiz with answers</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>The quiz below tests recall. Missing more than 2 means you need another pass on the sections above before a live round.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Question</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Answer</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">How many SOQL queries can a synchronous transaction issue?</td><td class="p-3 border-b border-gray-200">100</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Can a before insert trigger read Trigger.newMap?</td><td class="p-3 border-b border-gray-200">No, the records have no Ids yet</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Which runs first, a before-save flow or a before trigger?</td><td class="p-3 border-b border-gray-200">The before-save flow</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Can a future method take an Account as a parameter?</td><td class="p-3 border-b border-gray-200">No, primitives and collections of primitives only</td></tr>
+<tr><td class="p-3 border-b border-gray-200">What is the maximum Batch Apex scope size?</td><td class="p-3 border-b border-gray-200">2,000 records</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Which decorator makes an LWC property public?</td><td class="p-3 border-b border-gray-200">@api</td></tr>
+<tr><td class="p-3 border-b border-gray-200">What does Test.stopTest() do to queued async jobs?</td><td class="p-3 border-b border-gray-200">Runs them synchronously</td></tr>
+<tr><td class="p-3 border-b border-gray-200">What org-wide coverage does a production deployment need?</td><td class="p-3 border-b border-gray-200">75%</td></tr>
+<tr><td class="p-3 border-b border-gray-200">What is the maximum SOQL OFFSET?</td><td class="p-3 border-b border-gray-200">2,000 rows</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Which SOQL clause enforces the running user's FLS and sharing?</td><td class="p-3 border-b border-gray-200">WITH USER_MODE</td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">Salesforce developer projects for resume</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>A project earns a resume line only if it proves a skill these interview questions test. Build each one in a free Developer Edition org and push the source to a public GitHub repository, because a reviewer reads code faster than a description.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The table pairs 4 projects with the interview topic each one covers and a resume line to fill in.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Project</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Interview topic it covers</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Resume line</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Trigger framework on Account and Contact with a Custom Metadata bypass</td><td class="p-3 border-b border-gray-200">Bulkification, recursion, testing</td><td class="p-3 border-b border-gray-200">Built a bulk-safe trigger framework tested at [number] records with [percentage]% coverage</td></tr>
+<tr><td class="p-3 border-b border-gray-200">LWC dashboard using @wire, Lightning Message Service and Jest tests</td><td class="p-3 border-b border-gray-200">Component communication, caching</td><td class="p-3 border-b border-gray-200">Shipped [number] Lightning Web Components with [number] Jest tests</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Queueable integration with a public API through a Named Credential</td><td class="p-3 border-b border-gray-200">Callouts, mocks, error logging</td><td class="p-3 border-b border-gray-200">Integrated Salesforce with [API name] through Queueable Apex and HttpCalloutMock tests</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Scheduled Batch Apex job that cleans stale Leads</td><td class="p-3 border-b border-gray-200">Batch design, Database.Stateful</td><td class="p-3 border-b border-gray-200">Automated cleanup of [number] records weekly with scheduled Batch Apex</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Use the same nouns as the job posting. If it says "Lightning Web Components", don't write only "LWC". FlashFire's free <a href="https://www.flashfirejobs.com/features/resume-optimizer" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ATS resume optimizer</a> compares your resume against a pasted job description and flags missing keywords, which catches that mismatch before a recruiter's search does.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How the Salesforce developer interview loop runs</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most Salesforce developer loops have 3 to 5 stages, and the coding stage is almost always trigger-based. Glassdoor holds more than 5,200 <a href="https://www.glassdoor.com/Interview/salesforce-developer-interview-questions-SRCH_KO0,20.htm" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">candidate-shared interview questions</a> for the role. In them, an Infosys candidate in April 2023 reported a first round on flows followed by a round of coding 2 trigger scenarios. An Amazon candidate in April 2025 reported writing a roll-up summary trigger and answering questions on execution order and calling Apex from LWC.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>The stages vary by employer, so prepare by what each stage tests rather than by its name.</p>
+<div class="overflow-x-auto">
+<table class="w-full border-collapse text-sm">
+<thead>
+<tr><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>Stage as candidates report it</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>What it tests</strong></th><th class="bg-blue-600 text-white font-semibold p-3 text-left"><strong>How to prepare</strong></th></tr>
+</thead>
+<tbody>
+<tr><td class="p-3 border-b border-gray-200">Recruiter screen</td><td class="p-3 border-b border-gray-200">Years on the platform, clouds used, certification, work authorization</td><td class="p-3 border-b border-gray-200">A 2-line summary of each project with objects and record volumes</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Technical Q&A</td><td class="p-3 border-b border-gray-200">Apex, SOQL, triggers, sharing, LWC concepts</td><td class="p-3 border-b border-gray-200">Answer the 34 questions above out loud in under 90 seconds each</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Live coding or take-home</td><td class="p-3 border-b border-gray-200">A bulk-safe trigger or Apex class written on screen</td><td class="p-3 border-b border-gray-200">Write the 6 scenarios above from memory in a Developer Edition org</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Design round, mid and senior roles</td><td class="p-3 border-b border-gray-200">Integration pattern, data model, async choice</td><td class="p-3 border-b border-gray-200">Whiteboard one integration you built from trigger to external system</td></tr>
+<tr><td class="p-3 border-b border-gray-200">Hiring manager round</td><td class="p-3 border-b border-gray-200">Ownership, production incidents, working with admins</td><td class="p-3 border-b border-gray-200">2 stories: a limit error you fixed and a deployment that failed</td></tr>
+</tbody>
+</table>
+</div>
+<p style='margin-bottom:12px; line-height:1.7;'>Running 4 or 5 of these loops at once is where preparation slips. A <a href="https://www.flashfirejobs.com/features/job-tracker" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">job tracker</a> that records the round each company is at stops you from rehearsing LWC for a manager conversation.</p>
+<h2 class="text-2xl font-bold text-gray-900 mt-10 mb-3">How to become a Salesforce developer</h2>
+<p style='margin-bottom:12px; line-height:1.7;'>Most Salesforce developers start in one of 3 ways: from a computer science degree, from a Salesforce admin role, or from Java, C# or JavaScript work. Apex syntax is close to Java, so the platform rules take longer to learn than the language.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Skills and certification to start with</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Sign up for a free Developer Edition org and work through the Trailhead modules on Apex, SOQL and Lightning Web Components in that order. Learn enough modern JavaScript for LWC, then build the 4 resume projects above.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>Salesforce now lists its entry developer exam on its <a href="https://trailhead.salesforce.com/en/credentials/platformdeveloperi" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Platform Developer credential page</a> as Salesforce Certified Platform Developer. Recruiters still call it PD1 or Platform Developer I, so put both names on your resume.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How to get a Salesforce developer job on OPT or H-1B</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Salesforce consulting partners, such as Accenture, Deloitte, Capgemini, Cognizant, TCS and Infosys, hire Salesforce developers in volume, and so do in-house teams at companies running Sales Cloud or Service Cloud. Sponsorship policy varies by employer and sometimes by role, so check each posting's work authorization language before you spend an evening on a take-home.</p>
+<p style='margin-bottom:12px; line-height:1.7;'>FlashFire's <a href="https://www.flashfirejobs.com/features/precision-targeting" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">precision targeting</a> filters applications toward companies that sponsor or consider visa holders and ranks roles by skill match. That keeps your applications to the Salesforce roles where your Apex and LWC experience actually ranks.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Frequently asked questions</h3>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Do I need a certification to get a Salesforce developer job?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A certification is not required for a Salesforce developer job, but it helps most when you have no Salesforce work history. Salesforce Certified Platform Developer gets an entry-level resume past recruiter keyword filters. Experienced developers get hired on project depth, and a certification rarely makes up for an interview where you can't bulkify a trigger.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Can I become a Salesforce developer without a computer science degree?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>You can become a Salesforce developer without a computer science degree, and many developers moved over from Salesforce admin roles. Interviewers judge what you can build in Apex, SOQL and LWC. A public GitHub repository with bulk-safe triggers, tested callouts and Jest-tested components carries more weight with a hiring panel than a degree in an unrelated field.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How do I answer governor limit questions if I have never worked in a production org?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Answer governor limit questions from a Developer Edition org by breaking limits on purpose. Load 300 records through a trigger that queries inside a loop, capture the "Too many SOQL queries" error, then fix it and show the debug log before and after. Describing an error you caused and fixed is a real experience, and interviewers accept it as one.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Should I still learn Aura components for a Salesforce developer interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Learn Aura well enough to read it, but build new work in Lightning Web Components. Many older orgs still run Aura components, so maintenance roles ask how Aura events and attributes work. Interviewers at most companies want to hear that you would build new components in LWC and know that an LWC can't contain an Aura component.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">How is a Salesforce developer interview different from a Salesforce admin interview?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>A Salesforce developer interview tests code and transaction behavior. An admin interview tests configuration, security models and declarative automation. Developer panels still ask about flows, sharing and validation rules, because developers need to know when not to write code. Admin panels rarely ask for Apex. Expect a live coding round only in the developer loop.</p>
+<h3 class="text-lg font-semibold text-gray-800 mb-1">Where can I practice Salesforce developer interview questions with real code?</h3>
+<p style='margin-bottom:12px; line-height:1.7;'>Practice Salesforce developer interview questions in a free Developer Edition org, where you can write triggers, run tests and read debug logs at no cost. Rebuild each scenario round from scratch without notes, then time yourself explaining the code aloud. Trailhead superbadges add structured, graded challenges on Apex and LWC that resemble take-home assignments.</p>`,
+  },
+  {
     id: 635,
     slug: "adobe-interview-process",
     title: "Adobe interview process stages, rounds and timeline",
