@@ -17,6 +17,7 @@ import { tagToSlug } from "@/src/utils/blogCategoryUtils";
 import { toIsoDate, toIsoDateTime } from "@/src/utils/blogDates";
 import { classifyOrderedLists, headingListsToHeadings, normalizeLinkTargets } from "@/src/utils/blogContent";
 import { extractFaqItems, removeLeadingTitleHeading } from "@/src/utils/blogFaq";
+import { pickLeadMagnet } from "@/src/utils/blogLeadMagnet";
 
 type BlogPost = {
   id: number;
@@ -78,6 +79,7 @@ export default function BlogsPageView({
 
   // Written by the content team; posts published before that field existed fall back to the excerpt
   const overviewText = post.summary?.trim() || post.excerpt || "";
+  const leadMagnet = pickLeadMagnet(post);
 
   // Split overview into paragraphs for first 3 blogs (deterministic, no client-side checks)
   const overviewParagraphs = useMemo(() => {
@@ -694,10 +696,14 @@ export default function BlogsPageView({
 
             {/* === LEAD MAGNET === */}
             <div className={styles.leadMagnet}>
-              <p className={styles.leadMagnetTitle}>Free ATS Resume Check</p>
-              <p>See how your resume scores against applicant tracking systems before you apply.</p>
-              <Link href="/ats-score-checker" className={styles.ctaButton}>
-                Check my resume
+              <p className={styles.leadMagnetTitle}>{leadMagnet.title}</p>
+              <p>{leadMagnet.blurb}</p>
+              <Link
+                href={leadMagnet.href}
+                className={styles.ctaButton}
+                onClick={() => posthog.capture?.("blog_lead_magnet_click", { tool: leadMagnet.id, blog_slug: post.slug })}
+              >
+                {leadMagnet.cta}
               </Link>
             </div>
             </div>
