@@ -10,7 +10,7 @@
  * hard-coding `"/en-ca"` checks, so adding a locale stays a one-line change.
  */
 
-export type Locale = "us" | "ca" | "uk" | "au" | "eu";
+export type Locale = "us" | "ca" | "uk" | "au" | "eu" | "gulf";
 
 export const CANADA_PREFIX = "/en-ca";
 export const UK_PREFIX = "/en-gb";
@@ -66,24 +66,32 @@ export const EU_TREES = [
   { prefix: "/en-rs", country: "RS", hreflang: "en-RS", name: "Serbia" },
   { prefix: "/en-sm", country: "SM", hreflang: "en-SM", name: "San Marino" },
   { prefix: "/en-ua", country: "UA", hreflang: "en-UA", name: "Ukraine" },
-  // The Gulf (GCC). Same pages and pricing as the Europe trees for now; each has its own canonical and hreflang.
-  { prefix: "/en-ae", country: "AE", hreflang: "en-AE", name: "United Arab Emirates" },
-  { prefix: "/en-sa", country: "SA", hreflang: "en-SA", name: "Saudi Arabia" },
-  { prefix: "/en-qa", country: "QA", hreflang: "en-QA", name: "Qatar" },
-  { prefix: "/en-kw", country: "KW", hreflang: "en-KW", name: "Kuwait" },
-  { prefix: "/en-bh", country: "BH", hreflang: "en-BH", name: "Bahrain" },
-  { prefix: "/en-om", country: "OM", hreflang: "en-OM", name: "Oman" },
+] as const;
+
+/**
+ * Gulf (GCC) country trees — each has its own currency and pricing.
+ * AE=AED, SA=SAR, QA=QAR, KW=KWD, BH=BHD, OM=OMR
+ */
+export const GULF_TREES = [
+  { prefix: "/en-ae", country: "AE", hreflang: "en-AE", name: "United Arab Emirates", currency: "AED" },
+  { prefix: "/en-sa", country: "SA", hreflang: "en-SA", name: "Saudi Arabia",          currency: "SAR" },
+  { prefix: "/en-qa", country: "QA", hreflang: "en-QA", name: "Qatar",                  currency: "QAR" },
+  { prefix: "/en-kw", country: "KW", hreflang: "en-KW", name: "Kuwait",                 currency: "KWD" },
+  { prefix: "/en-bh", country: "BH", hreflang: "en-BH", name: "Bahrain",                currency: "BHD" },
+  { prefix: "/en-om", country: "OM", hreflang: "en-OM", name: "Oman",                   currency: "OMR" },
 ] as const;
 
 export type EUPrefix = (typeof EU_TREES)[number]["prefix"];
+export type GulfPrefix = (typeof GULF_TREES)[number]["prefix"];
 
 export const EU_PREFIXES: readonly EUPrefix[] = EU_TREES.map((tree) => tree.prefix);
+export const GULF_PREFIXES: readonly GulfPrefix[] = GULF_TREES.map((tree) => tree.prefix);
 
 /**
  * Every non-default locale prefix. Matching is on segment boundaries (see
  * getLocalePrefix), so order does not matter: `/en-ca` never matches `/en-cash`.
  */
-export const LOCALE_PREFIXES = [CANADA_PREFIX, UK_PREFIX, AU_PREFIX, ...EU_PREFIXES] as const;
+export const LOCALE_PREFIXES = [CANADA_PREFIX, UK_PREFIX, AU_PREFIX, ...EU_PREFIXES, ...GULF_PREFIXES] as const;
 
 export type LocalePrefix = (typeof LOCALE_PREFIXES)[number] | "";
 
@@ -144,8 +152,15 @@ export function getLocale(pathname: string | null | undefined): Locale {
   if (prefix === CANADA_PREFIX) return "ca";
   if (prefix === UK_PREFIX) return "uk";
   if (prefix === AU_PREFIX) return "au";
+  if ((GULF_PREFIXES as readonly string[]).includes(prefix)) return "gulf";
   if ((EU_PREFIXES as readonly string[]).includes(prefix)) return "eu";
   return "us";
+}
+
+/** Returns the Gulf currency code for a given pathname, or null if not a Gulf path. */
+export function getGulfCurrency(pathname: string | null | undefined): string | null {
+  const prefix = getLocalePrefix(pathname);
+  return GULF_TREES.find((tree) => tree.prefix === prefix)?.currency ?? null;
 }
 
 /**
@@ -164,6 +179,7 @@ const COUNTRY_BY_PREFIX: Record<Exclude<LocalePrefix, "">, string> = {
   [UK_PREFIX]: "GB",
   [AU_PREFIX]: "AU",
   ...(Object.fromEntries(EU_TREES.map((tree) => [tree.prefix, tree.country])) as Record<EUPrefix, string>),
+  ...(Object.fromEntries(GULF_TREES.map((tree) => [tree.prefix, tree.country])) as Record<GulfPrefix, string>),
 };
 
 /** Country name for the page copy of an EU tree ("France"), or null outside the EU trees. */
@@ -236,6 +252,7 @@ const HREFLANG_TREES: ReadonlyArray<readonly [string, string]> = [
   ["en-GB", UK_PREFIX],
   ["en-AU", AU_PREFIX],
   ...EU_TREES.map((tree) => [tree.hreflang, tree.prefix] as const),
+  ...GULF_TREES.map((tree) => [tree.hreflang, tree.prefix] as const),
 ];
 
 /**

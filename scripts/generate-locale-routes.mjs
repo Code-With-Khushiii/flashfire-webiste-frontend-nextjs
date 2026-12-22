@@ -70,14 +70,15 @@ fs.writeFileSync(
 // The middleware checks this before geo-redirecting so it never sends a
 // visitor to a URL that does not exist.
 
-import { EU_PREFIXES } from "./locale";
+import { EU_PREFIXES, GULF_PREFIXES } from "./locale";
 
-/** Every EU prefix is served by the same app/[country] tree. */
+/** Every EU and Gulf prefix is served by the same app/[country] tree. */
 const EU_ROUTES: ReadonlySet<string> = ${setLiteral(euRoutes, "")};
 
 export const LOCALE_ROUTES: Record<string, ReadonlySet<string>> = {
 ${body}
   ...Object.fromEntries(EU_PREFIXES.map((prefix) => [prefix, EU_ROUTES])),
+  ...Object.fromEntries(GULF_PREFIXES.map((prefix) => [prefix, EU_ROUTES])),
 };
 
 /** True when \`subPath\` (e.g. "/pricing") has a page under \`prefix\` (e.g. "/en-gb"). */
@@ -90,5 +91,5 @@ export function localeHasRoute(prefix: string, subPath: string): boolean {
 
 console.log(
   `generated ${path.relative(root, OUT)}: ` +
-    [...entries.map(([p, l]) => `${p}=${l.length}`), `EU trees=${euRoutes.length}`].join(", ")
+    [...entries.map(([p, l]) => `${p}=${l.length}`), `EU trees=${euRoutes.length}`, `Gulf trees=${euRoutes.length}`].join(", ")
 );

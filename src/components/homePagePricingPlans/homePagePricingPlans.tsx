@@ -4,8 +4,8 @@ import { useState, useMemo, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import PricingCard from "./pricingCard";
 import Image from "next/image";
-import { usPricingPlans, canadaPricingPlans, ukPricingPlans, euPricingPlans, australiaPricingPlans, type PricingPlan } from "@/src/data/pricingData";
-import { getLocale } from "@/src/utils/locale";
+import { usPricingPlans, canadaPricingPlans, ukPricingPlans, euPricingPlans, australiaPricingPlans, aedPricingPlans, sarPricingPlans, qarPricingPlans, kwdPricingPlans, bhdPricingPlans, omrPricingPlans, type PricingPlan } from "@/src/data/pricingData";
+import { getLocale, getGulfCurrency } from "@/src/utils/locale";
 
 /** A plan shown in the "Upgrade Plan" panel, priced as the delta from the current tier. */
 type UpgradeOption = PricingPlan & {
@@ -83,11 +83,21 @@ export default function HomePagePricingPlans() {
   const locale = getLocale(pathname);
   const isCanadaContext = locale === "ca";
   const isEUContext = locale === "eu";
-  // Europe shares the UK checkouts, upgrade and booster prices (£) until EUR plans exist.
   const isUKContext = locale === "uk" || isEUContext;
-  // Australia is billed in USD via the US checkouts, labelled "US$".
   const isAustraliaContext = locale === "au";
-  const pricingPlans = isEUContext
+  const isGulfContext = locale === "gulf";
+  const gulfCurrency = isGulfContext ? getGulfCurrency(pathname) : null;
+
+  const gulfPricingPlans = gulfCurrency === "SAR" ? sarPricingPlans
+    : gulfCurrency === "QAR" ? qarPricingPlans
+    : gulfCurrency === "KWD" ? kwdPricingPlans
+    : gulfCurrency === "BHD" ? bhdPricingPlans
+    : gulfCurrency === "OMR" ? omrPricingPlans
+    : aedPricingPlans; // AED default
+
+  const pricingPlans = isGulfContext
+    ? gulfPricingPlans
+    : isEUContext
     ? euPricingPlans
     : isUKContext
     ? ukPricingPlans
@@ -106,7 +116,12 @@ export default function HomePagePricingPlans() {
   const shouldScrollBoosterRef = useRef<boolean>(false);
   const shouldScrollUpgradeRef = useRef<boolean>(false);
 
-  const currencySymbol = isEUContext ? "€" : isUKContext ? "£" : isCanadaContext ? "CA$" : isAustraliaContext ? "US$" : "$";
+  const currencySymbol = isGulfContext ? (gulfCurrency ?? "AED") + " "
+    : isEUContext ? "€"
+    : isUKContext ? "£"
+    : isCanadaContext ? "CA$"
+    : isAustraliaContext ? "US$"
+    : "$";
 
   const openCheckout = (paymentUrl?: string) => {
     if (!paymentUrl || typeof window === "undefined") {
@@ -228,7 +243,9 @@ export default function HomePagePricingPlans() {
           ? upgradePriceConfig?.ukPaymentUrl ?? upgradePriceConfig?.paymentUrl
           : isCanadaContext
             ? upgradePriceConfig?.canadaPaymentUrl ?? upgradePriceConfig?.paymentUrl
-            : upgradePriceConfig?.paymentUrl;
+            : isGulfContext
+              ? upgradePriceConfig?.paymentUrl
+              : upgradePriceConfig?.paymentUrl;
 
         return {
           ...plan,
@@ -236,7 +253,7 @@ export default function HomePagePricingPlans() {
           upgradePaymentUrl: upgradePaymentUrl,
         };
       });
-  }, [selectedPlanForUpgrade, pricingPlans, isCanadaContext, isUKContext]);
+  }, [selectedPlanForUpgrade, pricingPlans, isCanadaContext, isUKContext, isGulfContext]);
 
   const handleUpgradeClick = (planTitle: string, planIndex: number) => {
     if (selectedPlanForUpgrade === planTitle) {
@@ -308,7 +325,7 @@ export default function HomePagePricingPlans() {
   const boosterOptions = useMemo(() => {
     if (!selectedPlanForBooster) return [];
     
-    const country = isUKContext ? "UK" : isCanadaContext ? "CA" : "US";
+    const country = isUKContext ? "UK" : isCanadaContext ? "CA" : isGulfContext ? "US" : "US";
     const planBoosterOptions: Record<string, Record<string, Array<{
       applications: number;
       price: number;
