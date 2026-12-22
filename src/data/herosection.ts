@@ -1,0 +1,143 @@
+import { HeroSectionData } from "../types/heroSectionData";
+export const heroSectionData: HeroSectionData = {
+  badges: ["GET HIRED IN 90 DAYS", "50 USERS LANDED JOB"],
+  headlineMain: "Land 15+ Interview Calls with",
+  headlineHighlight: "Flashfire",
+  headlineSuffix: "AI Copilot",
+  description: [
+    "A dedicated team of real people applies to 1,200  jobs for you in 60 days, with your resume tailored to every role.",
+    
+  ],
+  cta: { label: "Get Started →", href: "/contact-us" },
+  trustText: "Trusted by 1000+ Users",
+  universityHeading:
+    "Trusted by students and graduates from top global universities.",
+  universities: [
+    { name: "Harvard University", domain: "harvard.edu" },
+    { name: "Stanford University", domain: "stanford.edu" },
+    { name: "UC Berkeley", domain: "berkeley.edu" },
+    { name: "Carnegie Mellon University", domain: "cmu.edu" },
+    { name: "University of Michigan", domain: "umich.edu" },
+    { name: "Princeton University", domain: "princeton.edu" },
+    { name: "Yale University", domain: "yale.edu" },
+    { name: "Columbia University", domain: "columbia.edu" },
+    { name: "Cornell University", domain: "cornell.edu" },
+    { name: "University of Pennsylvania", domain: "upenn.edu" },
+    { name: "Duke University", domain: "duke.edu" },
+    { name: "Northwestern University", domain: "northwestern.edu" },
+    { name: "University of Chicago", domain: "uchicago.edu" },
+    { name: "Caltech", domain: "caltech.edu" },
+  ],
+};
+
+export const heroSectionDataUK: HeroSectionData = {
+  badges: ["GET HIRED IN 90 DAYS", "50 USERS LANDED JOB"],
+  headlineMain: "Land 15+ Interview Calls with",
+  headlineHighlight: "Flashfire",
+  headlineSuffix: "AI Copilot",
+  description: [
+    "A dedicated team of real people applies to 1,200 UK jobs for you in 60 days, with your resume tailored to every role.",
+  ],
+  cta: { label: "Get Started →", href: "/contact-us" },
+  trustText: "Trusted by 1000+ Users",
+  universityHeading:
+    "Trusted by students and graduates from top global universities.",
+  universities: [
+    { name: "University of Oxford", domain: "ox.ac.uk" },
+    { name: "University of Cambridge", domain: "cam.ac.uk" },
+    { name: "Imperial College London", domain: "imperial.ac.uk" },
+    { name: "London School of Economics", domain: "lse.ac.uk" },
+    { name: "University College London", domain: "ucl.ac.uk" },
+    { name: "University of Edinburgh", domain: "ed.ac.uk" },
+    { name: "University of Manchester", domain: "manchester.ac.uk" },
+    { name: "King's College London", domain: "kcl.ac.uk" },
+    { name: "University of Warwick", domain: "warwick.ac.uk" },
+    { name: "University of Bristol", domain: "bristol.ac.uk" },
+    { name: "Delft University of Technology", domain: "tudelft.nl" },
+    { name: "ETH Zurich", domain: "ethz.ch" },
+    { name: "Technical University of Munich", domain: "tum.de" },
+    { name: "Trinity College Dublin", domain: "tcd.ie" },
+  ],
+};
+
+export const heroSectionDataEU: HeroSectionData = {
+  badges: ["GET HIRED IN 90 DAYS", "50 USERS LANDED JOB"],
+  headlineMain: "Land 15+ Interview Calls with",
+  headlineHighlight: "Flashfire",
+  headlineSuffix: "AI Copilot",
+  description: [
+    "A dedicated team of real people applies to 1,200 European jobs for you in 60 days, with your resume tailored to every role.",
+  ],
+  cta: { label: "Get Started →", href: "/contact-us" },
+  trustText: "Trusted by 1000+ Users",
+  universityHeading:
+    "Trusted by students and graduates from top global universities.",
+  universities: [
+    { name: "University of Oxford", domain: "ox.ac.uk" },
+    { name: "University of Cambridge", domain: "cam.ac.uk" },
+    { name: "Imperial College London", domain: "imperial.ac.uk" },
+    { name: "London School of Economics", domain: "lse.ac.uk" },
+    { name: "University College London", domain: "ucl.ac.uk" },
+    { name: "University of Edinburgh", domain: "ed.ac.uk" },
+    { name: "University of Manchester", domain: "manchester.ac.uk" },
+    { name: "King's College London", domain: "kcl.ac.uk" },
+    { name: "University of Warwick", domain: "warwick.ac.uk" },
+    { name: "University of Bristol", domain: "bristol.ac.uk" },
+    { name: "Delft University of Technology", domain: "tudelft.nl" },
+    { name: "ETH Zurich", domain: "ethz.ch" },
+    { name: "Technical University of Munich", domain: "tum.de" },
+    { name: "Trinity College Dublin", domain: "tcd.ie" },
+  ],
+};
+
+export const heroSectionDataCA: HeroSectionData = {
+  badges: ["GET HIRED IN 90 DAYS", "50 USERS LANDED JOB"],
+  headlineMain: "Land 15+ Interview Calls with",
+  headlineHighlight: "Flashfire",
+  headlineSuffix: "AI Copilot",
+  description: [
+    "A dedicated team of real people applies to 1,200 Canada jobs for you in 60 days, with your resume tailored to every role.",
+  ],
+  cta: { label: "Get Started →", href: "/contact-us" },
+  trustText: "Trusted by 1000+ Users",
+  universityHeading:
+    "Trusted by students and graduates from top global universities.",
+  universities: [
+    { name: "University of Toronto", domain: "utoronto.ca" },
+    { name: "McGill University", domain: "mcgill.ca" },
+    { name: "University of British Columbia", domain: "ubc.ca" },
+    { name: "University of Waterloo", domain: "uwaterloo.ca" },
+    { name: "McMaster University", domain: "mcmaster.ca" },
+    { name: "University of Alberta", domain: "ualberta.ca" },
+    { name: "Université de Montréal", domain: "umontreal.ca" },
+    { name: "Queen's University", domain: "queensu.ca" },
+    { name: "University of Calgary", domain: "ucalgary.ca" },
+    { name: "Western University", domain: "uwo.ca" },
+  ],
+};
+
+export const heroSectionDataAU: HeroSectionData = {
+  badges: ["GET HIRED IN 90 DAYS", "50 USERS LANDED JOB"],
+  headlineMain: "Land 15+ Interview Calls with",
+  headlineHighlight: "Flashfire",
+  headlineSuffix: "AI Copilot",
+  description: [
+    "A dedicated team of real people applies to 1,200 Australian jobs for you in 60 days, with your resume tailored to every role.",
+  ],
+  cta: { label: "Get Started →", href: "/contact-us" },
+  trustText: "Trusted by 1000+ Users",
+  universityHeading:
+    "Trusted by students and graduates from top global universities.",
+  universities: [
+    { name: "University of Melbourne", domain: "unimelb.edu.au" },
+    { name: "University of Sydney", domain: "sydney.edu.au" },
+    { name: "UNSW Sydney", domain: "unsw.edu.au" },
+    { name: "Monash University", domain: "monash.edu" },
+    { name: "Australian National University", domain: "anu.edu.au" },
+    { name: "University of Queensland", domain: "uq.edu.au" },
+    { name: "University of Western Australia", domain: "uwa.edu.au" },
+    { name: "University of Adelaide", domain: "adelaide.edu.au" },
+    { name: "University of Technology Sydney", domain: "uts.edu.au" },
+    { name: "RMIT University", domain: "rmit.edu.au" },
+  ],
+};
