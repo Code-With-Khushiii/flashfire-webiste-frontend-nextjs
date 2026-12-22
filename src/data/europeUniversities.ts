@@ -2,8 +2,15 @@ import type { HeroSectionData } from "@/src/types/heroSectionData";
 
 type University = HeroSectionData["universities"][number];
 
-// Local institutions shown on each European country landing page.
+// Local institutions shown on each European and Gulf country landing page.
 export const europeanUniversities: Record<string, University[]> = {
+  // Gulf: every domain here returns a real logo from the favicon service (some only on "www."). Keep names short; lines over 20 characters render tiny.
+  AE: [{ name: "United Arab Emirates University", domain: "uaeu.ac.ae" }, { name: "NYU Abu Dhabi", domain: "nyuad.nyu.edu" }, { name: "American University of Sharjah", domain: "aus.edu" }, { name: "American University in Dubai", domain: "aud.edu" }, { name: "MBZUAI", domain: "mbzuai.ac.ae" }],
+  SA: [{ name: "King Saud University", domain: "ksu.edu.sa" }, { name: "KAUST", domain: "kaust.edu.sa" }, { name: "King Abdulaziz University", domain: "kau.edu.sa" }, { name: "Umm Al-Qura University", domain: "uqu.edu.sa" }, { name: "Al Yamamah University", domain: "yu.edu.sa" }],
+  QA: [{ name: "Hamad Bin Khalifa University", domain: "hbku.edu.qa" }, { name: "Carnegie Mellon Qatar", domain: "qatar.cmu.edu" }, { name: "Georgetown Qatar", domain: "qatar.georgetown.edu" }, { name: "Weill Cornell Medicine-Qatar", domain: "qatar-weill.cornell.edu" }, { name: "UDST", domain: "www.udst.edu.qa" }],
+  KW: [{ name: "Kuwait University", domain: "ku.edu.kw" }, { name: "American University of Kuwait", domain: "auk.edu.kw" }, { name: "GUST", domain: "gust.edu.kw" }, { name: "AUM", domain: "aum.edu.kw" }, { name: "AIU Kuwait", domain: "aiu.edu.kw" }],
+  BH: [{ name: "University of Bahrain", domain: "www.uob.edu.bh" }, { name: "Ahlia University", domain: "ahlia.edu.bh" }, { name: "Applied Science University", domain: "asu.edu.bh" }, { name: "American University of Bahrain", domain: "aubh.edu.bh" }, { name: "Kingdom University", domain: "ku.edu.bh" }],
+  OM: [{ name: "National University Oman", domain: "nu.edu.om" }, { name: "Dhofar University", domain: "du.edu.om" }, { name: "Sohar University", domain: "su.edu.om" }, { name: "UTAS Oman", domain: "utas.edu.om" }, { name: "Muscat University", domain: "muscatuniversity.edu.om" }],
   IE: [{ name: "Trinity College Dublin", domain: "tcd.ie" }, { name: "University College Dublin", domain: "ucd.ie" }, { name: "University of Galway", domain: "universityofgalway.ie" }, { name: "University College Cork", domain: "ucc.ie" }, { name: "Maynooth University", domain: "mu.ie" }],
   DE: [{ name: "LMU Munich", domain: "lmu.de" }, { name: "Technical University of Munich", domain: "tum.de" }, { name: "Heidelberg University", domain: "uni-heidelberg.de" }, { name: "Humboldt University of Berlin", domain: "hu-berlin.de" }, { name: "University of Freiburg", domain: "uni-freiburg.de" }],
   NL: [{ name: "Delft University of Technology", domain: "tudelft.nl" }, { name: "University of Amsterdam", domain: "uva.nl" }, { name: "Utrecht University", domain: "uu.nl" }, { name: "Leiden University", domain: "leidenuniv.nl" }, { name: "Erasmus University Rotterdam", domain: "eur.nl" }],
