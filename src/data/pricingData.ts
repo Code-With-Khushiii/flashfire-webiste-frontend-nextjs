@@ -457,7 +457,7 @@ export const kwdPricingPlans: PricingPlan[] = [
     ],
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/bJe00l5deeTgaasc8v3AY39",
+    paymentLink: "https://buy.stripe.com/14A00l6hi6mKeqIfkH3AY3l",
   },
   {
     title: "IGNITE",
@@ -468,7 +468,7 @@ export const kwdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_IGNITE,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/00w6oJdJK5iG96o6Ob3AY3a",
+    paymentLink: "https://buy.stripe.com/fZu3cx2125iGbewb4r3AY3m",
   },
   {
     title: "PROFESSIONAL",
@@ -481,7 +481,7 @@ export const kwdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_PROFESSIONAL,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/8x24gBcFGbH4eqI2xV3AY3b",
+    paymentLink: "https://buy.stripe.com/dRm00lbBCbH46Yga0n3AY3n",
   },
   {
     title: "EXECUTIVE",
@@ -494,7 +494,7 @@ export const kwdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_EXECUTIVE,
     addOn: true,
     highlight: true,
-    paymentLink: "https://buy.stripe.com/00w28t7lm6mK0zSa0n3AY3c",
+    paymentLink: "https://buy.stripe.com/28EeVf8pqcL8aasa0n3AY3o",
   },
 ];
 
@@ -514,7 +514,7 @@ export const bhdPricingPlans: PricingPlan[] = [
     ],
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/00w5kFeNOcL81DWegD3AY3d",
+    paymentLink: "https://buy.stripe.com/7sY9AV7lmdPc96o7Sf3AY3p",
   },
   {
     title: "IGNITE",
@@ -525,7 +525,7 @@ export const bhdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_IGNITE,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/eVq5kF3563ay6Yg7Sf3AY3e",
+    paymentLink: "https://buy.stripe.com/00w4gB7lm26u1DW4G33AY3q",
   },
   {
     title: "PROFESSIONAL",
@@ -538,7 +538,7 @@ export const bhdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_PROFESSIONAL,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/4gM5kFgVWdPcciAfkH3AY3f",
+    paymentLink: "https://buy.stripe.com/3cI14pdJKeTg82k1tR3AY3r",
   },
   {
     title: "EXECUTIVE",
@@ -551,7 +551,7 @@ export const bhdPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_EXECUTIVE,
     addOn: true,
     highlight: true,
-    paymentLink: "https://buy.stripe.com/14A14pgVWh1o0zSgoL3AY3g",
+    paymentLink: "https://buy.stripe.com/6oU5kF6hi6mK1DWegD3AY3s",
   },
 ];
 
@@ -571,7 +571,7 @@ export const omrPricingPlans: PricingPlan[] = [
     ],
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/00wdRbaxy26u2I07Sf3AY3h",
+    paymentLink: "https://buy.stripe.com/00w00l2125iGciAb4r3AY3t",
   },
   {
     title: "IGNITE",
@@ -582,7 +582,7 @@ export const omrPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_IGNITE,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/cNi4gBfRSh1ociAa0n3AY3i",
+    paymentLink: "https://buy.stripe.com/4gMaEZ9tueTg4Q81tR3AY3u",
   },
   {
     title: "PROFESSIONAL",
@@ -595,7 +595,7 @@ export const omrPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_PROFESSIONAL,
     addOn: true,
     highlight: false,
-    paymentLink: "https://buy.stripe.com/bJebJ3356dPc82kegD3AY3j",
+    paymentLink: "https://buy.stripe.com/cNibJ30WY3ayeqI7Sf3AY3v",
   },
   {
     title: "EXECUTIVE",
@@ -608,7 +608,7 @@ export const omrPricingPlans: PricingPlan[] = [
     features: GULF_FEATURES_EXECUTIVE,
     addOn: true,
     highlight: true,
-    paymentLink: "https://buy.stripe.com/9B65kF49a6mKfuMa0n3AY3k",
+    paymentLink: "https://buy.stripe.com/fZu00lcFG8uSaas1tR3AY3w",
   },
 ];
 
