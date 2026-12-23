@@ -85,17 +85,17 @@ export default function PricingCard({
     });
   }, [title, allPlans]);
 
-  // Parse base price from string (handles "$199", "CA$279", "US$199" or "£149")
+  // Parse base price from string (handles "$199", "CA$279", "US$199", "£149", "SAR 1,319")
   const basePrice = useMemo(() => {
-    const priceMatch = price.match(/[\d.]+/);
-    return priceMatch ? parseFloat(priceMatch[0]) : 0;
+    const priceMatch = price.match(/[\d,]+/);
+    return priceMatch ? parseFloat(priceMatch[0].replace(/,/g, "")) : 0;
   }, [price]);
 
   // Parse old price
   const oldBasePrice = useMemo(() => {
     if (!oldPrice) return 0;
-    const match = oldPrice.match(/[\d.]+/);
-    return match ? parseFloat(match[0]) : 0;
+    const match = oldPrice.match(/[\d,]+/);
+    return match ? parseFloat(match[0].replace(/,/g, "")) : 0;
   }, [oldPrice]);
 
   // Calculate discount percentage
@@ -105,12 +105,17 @@ export default function PricingCard({
     return Math.round(discount);
   }, [oldBasePrice, basePrice]);
 
-  // Get currency symbol. Check the multi-character prefixes first so "CA$" and
-  // "US$" are not matched as a plain "$".
+  // Get currency symbol. Check multi-character prefixes first.
   const currencySymbol = useMemo(() => {
     if (price.includes("CA$")) return "CA$";
     if (price.includes("US$")) return "US$";
     if (price.includes("AUD$")) return "AUD$";
+    if (price.includes("SAR")) return "SAR ";
+    if (price.includes("AED")) return "AED ";
+    if (price.includes("QAR")) return "QAR ";
+    if (price.includes("KWD")) return "KWD ";
+    if (price.includes("BHD")) return "BHD ";
+    if (price.includes("OMR")) return "OMR ";
     if (price.includes("£")) return "£";
     if (price.includes("€")) return "€";
     if (price.includes("$")) return "$";
@@ -122,9 +127,9 @@ export default function PricingCard({
     return basePrice;
   }, [basePrice]);
 
-  // Format price with currency
+  // Format price with currency — use locale separators for large Gulf amounts
   const formattedPrice = useMemo(() => {
-    return `${currencySymbol}${displayedPrice.toFixed(0)}`;
+    return `${currencySymbol}${displayedPrice >= 1000 ? displayedPrice.toLocaleString("en-US") : displayedPrice.toFixed(0)}`;
   }, [displayedPrice, currencySymbol]);
 
   // Get payment URL: use original paymentLink
