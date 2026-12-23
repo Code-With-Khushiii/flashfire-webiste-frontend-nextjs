@@ -23,6 +23,7 @@ const cities: Record<string, City> = {
   italy: { x: 507, y: 104, name: "Italy" },
   poland: { x: 526, y: 78, name: "Poland" },
   sweden: { x: 514, y: 50, name: "Sweden" },
+  uae: { x: 623, y: 155, name: "United Arab Emirates", label: { dx: -80, dy: 16, code: "UAE" } },
   aus: { x: 844, y: 292, name: "Australia", label: { dx: -92, dy: -34, code: "AU" } },
 };
 
@@ -32,6 +33,7 @@ const arcs: [string, string][] = [
   ["usa", "spain"],
   ["canada", "germany"],
   ["usa", "ireland"],
+  ["uk", "uae"],
   ["uk", "aus"],
   ["germany", "aus"],
 ];
